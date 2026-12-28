@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:31:23.439607+00:00",
+  "generated_at": "2026-12-28T13:49:38.337348+00:00",
   "themes": {
     "politique_nationale": "Politique nationale",
     "politique_internationale": "Politique internationale",
@@ -12,21 +12,254 @@
   },
   "articles": [
     {
-      "title": "Why Sheikh Hasina’s potential return could destabilise Bangladesh’s political future",
-      "summary": "The former prime minister’s latest pledge to return from exile in India could reignite violence in her country, test the new government’s authority, and determine whether her banned political party can survive without her, writes Namita Singh",
-      "link": "https://www.independent.co.uk/asia/south-asia/sheikh-hasina-bangladesh-india-exile-b3108798.html",
+      "title": "EN DIRECT - Attaques à La Havane : l’ambassade américaine à Cuba demande à tous ses ressortissants de «se mettre à l’abri»",
+      "summary": "Les États-Unis ont frappé des cibles militaires dans le port de La Havane en pleine nuit, cherchant à éliminer un «important programme de drones», a annoncé lundi Donald Trump, avant que le gouvernement cubain n’assure qu’il «répondra avec force» à toute nouvelle agression.",
+      "link": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 14:48:02 +0100"
+    },
+    {
+      "title": "Trump offers blunt five-word assessment of his Cuba strike decision",
+      "summary": "Airstrikes on Cuba come ten months to the day that Trump started his ill-fated war with Iran",
+      "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-military-strike-response-b3109138.html",
       "source": "The Independent",
       "lang": "en",
       "country": "Royaume-Uni",
       "themes": [
-        "politique_nationale"
+        "geopolitique"
       ],
-      "pubDate": "Sun, 27 Dec 2026 11:28:50 GMT"
+      "pubDate": "Mon, 28 Dec 2026 13:45:22 GMT"
     },
     {
-      "title": "Intrusion de drones dans l’espace aérien européen : trois drones détectés en Moldavie",
-      "summary": "Intrusion de drones dans l’espace aérien européen : trois drones détectés en Moldavie\n\n\t\n  \n  Le ministre ukrainien des Affaires étrangères observant un drone kamikaze russe à longue portée Geran-2 en août 2026. D’après les Affaires étrangères moldaves, les fragments de drone retrouvés ce 27 décembre ressemblent à ceux d’un drone de type Geran. - AFP.  \n\n\tL’espace aérien du nord de la Moldavie a é",
-      "link": "http://www.lesoir.be/790487/article/2026-12-27/intrusion-de-drones-dans-lespace-aerien-europeen-trois-drones-detectes-en",
+      "title": "US attack carried out under ‘false’ pretext and Cuba has no ‘offensive weapons’, says country’s president – live updates",
+      "summary": "US president says military facility and naval shipyard in Port of Havana were targeted as Miguel Díaz-Canel warns Americans against ‘another war that will cause massive loss of life’US launches ‘precision strike’ against Cuba, Trump saysCongresswoman Pramila Jayapal, who visited Cuba in April, has spoken out against Trump’s strike on the Communist nation.Posting on X, she’s written:Cuba poses abso",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:37:31 GMT"
+    },
+    {
+      "title": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
+      "summary": "Dans un entretien paru ce lundi dans «Le Grand Continent», le candidat Nouvelle Énergie à l’élection présidentielle formule plusieurs propositions visant à réformer les institutions. À commencer par la fonction de président de la République.",
+      "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 14:34:35 +0100"
+    },
+    {
+      "title": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
+      "summary": "El presidente de EEUU dice haber eliminado el programa de drones y misiles del régimen y amenaza con un golpe \"mucho más potente\" si hay respuesta&nbsp;Leer",
+      "link": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 14:27:19 +0100"
+    },
+    {
+      "title": "Mapped: US launches ‘precision strike’ on targets in Cuba",
+      "summary": "The military action comes after heightened tensions between the two nations",
+      "link": "https://www.independent.co.uk/news/world/americas/cuba-trump-us-attack-bombed-strike-havana-mapped-b3109111.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:24:55 GMT"
+    },
+    {
+      "title": "US-Cuba strikes latest: Cuban military ready to respond after Trump launches strikes, says president",
+      "summary": "‘Homeland or Death. We will prevail!’ wrote President Miguel Diaz-Canel",
+      "link": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:24:03 GMT"
+    },
+    {
+      "title": "Agroalimentaire: la balance Maroc–UE se rééquilibre",
+      "summary": "L’Union européenne engrange un excédent agroalimentaire record sur dix mois, mais son commerce avec le Maroc raconte une autre histoire : ses ventes au Royaume reculent de 286 millions d’euros, quand ses achats y progressent de 67 millions.\nThe post Agroalimentaire: la balance Maroc–UE se rééquilibre appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/business/agroalimentaire-la-balance-maroc-ue-se-reequilibre.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:23:48 +0000"
+    },
+    {
+      "title": "Voices: Trump’s war on Cuba will further destroy American power",
+      "summary": "What Trump has done, as he did in Venezuela, is continue to support Vladimir Putin’s claims on Ukraine by his own actions, writes World Affairs Editor Sam Kiley",
+      "link": "https://www.independent.co.uk/news/world/americas/trump-war-cuba-destroy-us-power-b3109009.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:17:04 GMT"
+    },
+    {
+      "title": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+      "summary": "Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.",
+      "link": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 14:15:24 +0100"
+    },
+    {
+      "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+      "summary": "(Self-released)Released on Instagram, this untitled lo-fi number is every bit the match of the run of classics he ended in 2020For some people, Christmas genuinely is the most wonderful time of the year: noses are unironically lifted up to the smell of roasting chestnuts or pine needles, and Last Christmas is hollered like a terrace anthem. But along with new year and the time-dissolving “betwixtm",
+      "link": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:14:58 GMT"
+    },
+    {
+      "title": "Is it safe to travel to Cuba? Airspace restricted after Trump launches US strikes on Havana",
+      "summary": "The UK Foreign Office and US Embassy in Cuba have added travel warnings since Trump’s trikes on Havana",
+      "link": "https://www.independent.co.uk/travel/news-and-advice/cuba-is-it-safe-travel-us-strikes-airspace-b3109045.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:07:44 GMT"
+    },
+    {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in BangladeshBangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile.A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that ",
+      "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:06:30 GMT"
+    },
+    {
+      "title": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+      "summary": "PORTRAIT - Ami de 15 ans du candidat Nouvelle Énergie, le truculent publicitaire se targue d’avoir levé une armée de 500 «créatifs» pour porter la «marque Lisnard». Un «coup» tel qu’il les a multipliés depuis les années 1990, au gré des campagnes présidentielles.",
+      "link": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 14:06:22 +0100"
+    },
+    {
+      "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+      "summary": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened positionIn The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empire. The mounting violence of the Cuban revolution forms the backdrop to his efforts to cut deals with the corrupt Batista regime. Today, another gang o",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:05:23 GMT"
+    },
+    {
+      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+      "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeedAt Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, mindfulness comes with a side order of monkeys. Hundreds of rhesus macaques, a species of old world monkey, peer out from behind stupas, fea",
+      "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:00:21 GMT"
+    },
+    {
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the",
+      "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:00:20 GMT"
+    },
+    {
+      "title": "Years into New Hampshire's youth detention scandal, dozens of victims have died waiting for justice",
+      "summary": "More than 2,200 people have come forward since 2019 claiming they were abused as children at New Hampshire’s youth detention center and other state facilities",
+      "link": "https://www.independent.co.uk/news/new-hampshire-manchester-legislature-justice-cops-b3109129.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:00:08 GMT"
+    },
+    {
+      "title": "Bousculade mortelle au concert de Tiakola au Cameroun : une “billetterie parallèle” pointée du doigt",
+      "summary": "Au moins 21 personnes sont mortes et 31 autres ont été blessées avant le concert du rappeur français Tiakola, samedi 26 décembre, à Yaoundé. Selon les dernières informations, des tensions avec le service d’ordre et l’afflux provoqué par une billetterie parallèle pourraient être à l’origine du drame. Alors que les organisateurs ont été appréhendés dans le cadre de l’enquête, l’artiste a annoncé met",
+      "link": "https://www.courrierinternational.com/article/societe-bousculade-mortelle-au-concert-de-tiakola-au-cameroun-une-billetterie-parallele-pointee-du-doigt_298359",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:42:21 +0100"
+    },
+    {
+      "title": "L’Union au sommet, le Sporting de Charleroi sur le podium : voici le classement de la Jupiler Pro League en 2026",
+      "summary": "L’Union au sommet, le Sporting de Charleroi sur le podium : voici le classement de la Jupiler Pro League en 2026\n\n\t\n  \n  L’Union Saint-Gilloise n’a été dominée par Bruges qu’au moment le plus important, durant les Playoffs 1. - Photo News  \n\n  \n\n\n\n        \n    \n    \n\n\n\n\tAnd the winner is… l’Union Saint-Gilloise. Avec 86 points au compteur, engrangés tout au long d’une année 2026 bouclée samedi soi",
+      "link": "http://www.lesoir.be/790634/article/2026-12-28/lunion-au-sommet-le-sporting-de-charleroi-sur-le-podium-voici-le-classement-de",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:42:13 +0000"
+    },
+    {
+      "title": "Frappe américaine à Cuba : le monde réagit",
+      "summary": "Frappe américaine à Cuba : le monde réagit\n\n\t\n  \n  Parmi les réactions à l’international, Emmanuel Macron a notamment condamné une « action militaire (…) menée en violation du droit international ». - BELGA.  \n\n\tL’annonce par Donald Trump d’une frappe « de précision » sur la Havane, à Cuba, ce lundi matin, a provoqué une vague de contestation à l’international, de nombreux pays jugeant que cette o",
+      "link": "http://www.lesoir.be/790633/article/2026-12-28/frappe-americaine-cuba-le-monde-reagit",
       "source": "Le Soir",
       "lang": "fr",
       "country": "Belgique",
@@ -35,31 +268,1090 @@
         "politique_internationale",
         "geopolitique"
       ],
-      "pubDate": "Sun, 27 Dec 2026 11:09:52 +0000"
+      "pubDate": "Mon, 28 Dec 2026 12:40:19 +0000"
     },
     {
-      "title": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
-      "summary": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département.",
-      "link": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
+      "title": "Frappe américaine à Cuba : la Belgique appelle « à la retenue et au dialogue »",
+      "summary": "Frappe américaine à Cuba : la Belgique appelle « à la retenue et au dialogue »\n\n\t\n  \n  Maxime Prévot. - Dominique Duchesnes.  \n\n\tLe ministre belge des Affaires étrangères, Maxime Prévot, appelle lundi les Etats-Unis et Cuba à privilégier le dialogue plutôt que la violence après le bombardement américain sur le port de La Havane.\n  \n\n\n\n        \n    \n    \n« La Belgique suit avec une grande préoccupa",
+      "link": "http://www.lesoir.be/790632/article/2026-12-28/frappe-americaine-cuba-la-belgique-appelle-la-retenue-et-au-dialogue",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:32:43 +0000"
+    },
+    {
+      "title": "UPN confirma al Rey su voto a favor de Feijóo, a quien pedirá \"reconsiderar\" el recorte de subvenciones a los grupos de la Cámara",
+      "summary": "Cristina Ibarrola telefoneará al futuro presidente del Gobierno para reclamarle que dé marcha atrás en una medida que asfixiará a las formaciones más pequeñas del Hemiciclo&nbsp;Leer",
+      "link": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 13:26:34 +0100"
+    },
+    {
+      "title": "Les prix du pétrole restent stables",
+      "summary": "Les prix du pétrole restent stables\n\n\tLe cours du baril de Brent, pour livraison en mars, a augmenté d'environ 0,3%, pour atteindre 88,5 dollars. Les contrats pour février ont un cours un peu plus élevé, aux alentours de 91 dollars.    Les contrats à terme sur le pétrole américain WTI pour février se négociaient quant à eux à un peu plus de 81 dollars le baril, soit une hausse d'environ 0,3 %.   L",
+      "link": "http://www.lesoir.be/790631/article/2026-12-28/les-prix-du-petrole-restent-stables",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:25:20 +0000"
+    },
+    {
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administrationUS attacks Cuba - live updatesDonald Trump has said the US military launched a “precision strike” against Cuba, marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
+      "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:15:53 GMT"
+    },
+    {
+      "title": "Rencontre avec le chef argentin tri-étoilé Mauro Colagreco",
+      "summary": "Rencontre avec le chef argentin tri-étoilé Mauro Colagreco\n\n\t\n  \n  Rutger Pauw  \n\n\tAmsterdam, novembre 2026. Au congrès des Maisons Relais & Châteaux, nous avons rendez-vous avec le souriant chef argentin, premier chef étranger à avoir obtenu trois étoiles Michelin en France et dont l’établissement, le Mirazur, fut couronné « Meilleur Restaurant du Monde » en 2019. Pionnier de la gastronomie circu",
+      "link": "http://www.lesoir.be/790630/article/2026-12-28/rencontre-avec-le-chef-argentin-tri-etoile-mauro-colagreco",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "politique_internationale",
+        "environnement_climat",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:04:48 +0000"
+    },
+    {
+      "title": "L’édito de Benoît Franchimont : 2026 dans le rétro, les Fagnes…",
+      "summary": "L’édito de Benoît Franchimont : 2026 dans le rétro, les Fagnes…\n\n\t\n  \n  BELGAIMAGE - BRUNO FAHY  \n\n\tÀ quelques encablures du Nouvel An, je me joins à toute l’équipe de « Soir mag » pour vous souhaiter déjà une bonne année. Que 2027 soit moins anxiogène que 2026 ! Avec sa guerre en Ukraine qui s’éternise, ses tensions internationales incessantes, ses cyberattaques permanentes ou sa crise politique ",
+      "link": "http://www.lesoir.be/790629/article/2026-12-28/ledito-de-benoit-franchimont-2026-dans-le-retro-les-fagnes",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "geopolitique",
+        "environnement_climat"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:00:23 +0000"
+    },
+    {
+      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+      "summary": "Former prime minister vows to try again next month despite facing death sentence",
+      "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:58:30 GMT"
+    },
+    {
+      "title": "À la prison des Baumettes, des femmes cassent les fenêtres pour un peu d’air",
+      "summary": "Matelas au sol, cellules à trois, fenêtres «antibruit» qui s’ouvrent à peine: à Marseille, la maison d’arrêt pour femmes est occupée à 149%. En visite surprise mi-décembre, le sénateur écologiste Guy Benarroche a constaté que ces fenêtres, dénoncées dès 2021, sont toujours en place.",
+      "link": "https://www.mediapart.fr/journal/france/281226/la-prison-des-baumettes-des-femmes-cassent-les-fenetres-pour-un-peu-d-air",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:54:12 +0100"
+    },
+    {
+      "title": "Conformité des Entreprises: la facture cachée des réformes",
+      "summary": "Fiscalité, délais de paiement, traçabilité des transactions, normes environnementales, gouvernance... Au fil des réformes, les entreprises marocaines doivent mobiliser davantage de ressources pour satisfaire aux exigences réglementaires.\nThe post Conformité des Entreprises: la facture cachée des réformes appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/maroc/conformite-des-entreprises-la-facture-cachee-des-reformes.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:53:44 +0000"
+    },
+    {
+      "title": "De la Silicon Valley à Gaza, les géants de la tech et les armes",
+      "summary": "La forme la plus rentable de l’IA est celle qui équipe des armes mortelles en cours de déploiement partout dans le monde, et notamment sur deux terrains de guerre: l’Ukraine et Gaza. Interventions et échanges entre la chercheuse Laure de Roucy-Rochegonde et le vidéaste palestinien Mahmoud Alhaj.",
+      "link": "https://www.mediapart.fr/journal/culture-et-idees/281226/de-la-silicon-valley-gaza-les-geants-de-la-tech-et-les-armes",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:51:42 +0100"
+    },
+    {
+      "title": "«La patrie ou la mort, nous vaincrons!» : un haut responsable cubain affiche sa fermeté face aux attaques américaines",
+      "summary": "Alors que les tensions entre Cuba et les États-Unis s’intensifient, le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, a affiché la détermination du régime à défendre sa souveraineté face aux menaces de Donald Trump.",
+      "link": "https://www.lefigaro.fr/international/la-patrie-ou-la-mort-nous-vaincrons-un-haut-responsable-cubain-affiche-sa-fermete-face-aux-attaques-americaines-20261228",
       "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:51:02 +0100"
+    },
+    {
+      "title": "«Le Temps» a aussi été victime d’une cyberattaque",
+      "summary": "Des données d’utilisateurs des plateformes du «Temps» ont été volées dans la matinée de dimanche à la suite d’une cyberattaque. Aucun mot de passe ou adresse postale n’est concernéA l’image de nombre d’entreprises, le groupe Le Temps subit une recrudescence d’attaques informatiques en cette fin d’année 2026. Depuis une semaine, le volume élevé de ces offensives a poussé les équipes techniques du m",
+      "link": "https://www.letemps.ch/cyber/cybersecurite/le-temps-a-aussi-ete-victime-d-une-cyberattaque",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:44:47 +0100"
+    },
+    {
+      "title": "En Andalousie, les secrets et les mystères d’Al-Andalus",
+      "summary": "Durant 800 ans, sur la péninsule Ibérique, les musulmans ont régné sur un vaste territoire appelé “Al-Andalus”. De cette époque, achevée avec la reconquête de Grenade par les catholiques, il ne resterait plus rien que des monuments. Mais est-ce vrai ? En Andalousie, les gestes du quotidien et les mémoires familiales racontent une autre histoire, écrit dans “New Lines Magazine” la journaliste franc",
+      "link": "https://www.courrierinternational.com/long-format/espagne-en-andalousie-les-secrets-et-les-mysteres-d-al-andalus_244844_1",
+      "source": "Courrier International",
       "lang": "fr",
       "country": "France",
       "themes": [
         "politique_internationale"
       ],
-      "pubDate": "Sun, 27 Dec 2026 12:04:45 +0100"
+      "pubDate": "Mon, 28 Dec 2026 12:41:43 +0100"
     },
     {
-      "title": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
-      "summary": "Traditional ideas of aid as charity are collapsing amid cuts and a rejection by the people who most need it, reports world affairs editor Sam Kiley from South Sudan",
-      "link": "https://www.independent.co.uk/news/world/africa/refugees-africa-aid-uk-trump-us-b3048124.html",
-      "source": "The Independent",
+      "title": "EN DIRECT, Cuba : le Congrès américain n’a pas été consulté avant l’attaque ; Donald Trump doit s’exprimer cet après-midi",
+      "summary": "L’armée américaine a détruit lundi une installation militaire et un chantier naval dans le port de La Havane, selon Donald Trump. Le président américain menace Cuba d’une « attaque beaucoup plus puissante » en cas de riposte.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:35:17 +0100"
+    },
+    {
+      "title": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+      "summary": "Confrontés à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastique des récoltes.",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 12:30:08 +0100"
+    },
+    {
+      "title": "EdTech Innovation Week : L’ESEF de Berrechid place l’IA au cœur de la réflexion sur l’avenir de l’enseignement",
+      "summary": "Première édition : L’École supérieure de l’éducation et de la formation (ESEF) de Berrechid, relevant de l’Université Hassan 1er de Settat, a organisé, du 22 au 25 décembre 2026, la première édition de l’EdTech Innovation Week, placée sous le thème «Quelle gouvernance de l’enseignement, de la recherche et de l’innovation à l’ère de l’intelligence artificielle?». [&#8230;]",
+      "link": "https://aujourdhui.ma/societe/edtech-innovation-week-lesef-de-berrechid-place-lia-au-coeur-de-la-reflexion-sur-lavenir-de-lenseignement",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:15:40 +0000"
+    },
+    {
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader interventionUS attacks Cuba – latest updatesDonald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961.And d",
+      "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:09:04 GMT"
+    },
+    {
+      "title": "Cuba : les États-Unis annoncent avoir largué 32 bombes de précision sur La Havane",
+      "summary": "Image : capture d&#8217;&#233;cran Les tensions entre Washington et La Havane ont franchi un nouveau seuil apr&#232;s l&#8217;annonce par le pr&#233;sident am&#233;ricain Donald Trump d&#8217;une op&#233;ration militaire contre Cuba, lundi 28 d&#233;cembre 2026. Selon le locataire de la Maison-Blanche, les forces am&#233;ricaines auraient largu&#233; 32 bombes guid&#233;es de pr&#233;cision sur de",
+      "link": "https://www.lapresse.tn/2026/12/28/cuba-les-etats-unis-annoncent-avoir-largue-32-bombes-de-precision-sur-la-havane/",
+      "source": "La Presse (Tunisie)",
+      "lang": "fr",
+      "country": "Tunisie",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:08:50 +0000"
+    },
+    {
+      "title": "Washington frappe des cibles militaires à La Havane",
+      "summary": "Le gouvernement cubain a assuré qu’il « répondra avec force » à toute nouvelle agression.",
+      "link": "https://www.ledevoir.com/monde/ameriques/1035053/washington-frappe-cibles-militaires-havane",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:05:00 -0500"
+    },
+    {
+      "title": "L’ambition est d’accroître leur contribution au PIB : Le Maroc compte plus de 70.000 coopératives",
+      "summary": "Nouvelle stratégie : Le Maroc compte désormais plus de 70.000 coopératives regroupant quelque 830.000 membres. L’Office du développement de la coopération (ODCO) mettra en œuvre une nouvelle stratégie pour la période 2027-2031. L’objectif étant de renforcer la viabilité économique des coopératives, à améliorer les revenus de leurs membres et à accroître de deux points la [&#8230;]",
+      "link": "https://aujourdhui.ma/economie/lambition-est-daccroitre-leur-contribution-au-pib-le-maroc-compte-plus-de-70-000-cooperatives",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:04:00 +0000"
+    },
+    {
+      "title": "‘Bondage, war, migration and resilience’: two centuries of Michelle Obama’s family history explored",
+      "summary": "A new exhibition tracing the former first lady’s genealogy reveals lesser-known facets of the Black experienceIt began, recalls Dawn Chitty, more than a dozen years ago when a Black family approached her seeking information about their relative, named on a memorial wall for African Americans who fought in the civil war.At first Chitty, who works at a nearby museum, was unable to help. Then she rea",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/michelle-obama-history-genealogy",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:00:18 GMT"
+    },
+    {
+      "title": "Ligue 1 : huit rencontres au programme de la 13e journée",
+      "summary": "La 13e journ&#233;e de Ligue 1 se disputera les 2 et 3 janvier 2027, avec huit affiches programm&#233;es &#224; 14h00. Un week-end important dans la course au sommet, notamment avec les d&#233;placements des principaux pr&#233;tendants. Le samedi, l&#8217;Esp&#233;rance Sportive de Tunis accueillera le CA Bizertin &#224; Rad&#232;s, tandis que le Club Africain se d&#233;placera &#224; [&#8230;]\nL’",
+      "link": "https://www.lapresse.tn/2026/12/28/ligue-1-huit-rencontres-au-programme-de-la-13e-journee/",
+      "source": "La Presse (Tunisie)",
+      "lang": "fr",
+      "country": "Tunisie",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:52:29 +0000"
+    },
+    {
+      "title": "Stéphanie Genand, l’historienne des idées qui libère la parole de Germaine de Staël, plus exaltante que jamais",
+      "summary": "L’universitaire française consacre à cette Européenne éprise de liberté une biographie flamboyante. Parole d’une amoureuse des LumièresSi Germaine de&nbsp;Staël (1766-1817) pouvait revenir dans son cher Paris, elle ne manquerait pas de se coucher sur le divan de sa biographe, Stéphanie Genand. Championne toutes catégories de la liberté, autrice capitale de tant d’ouvrages, elle s’épancherait sur s",
+      "link": "https://www.letemps.ch/culture/stephanie-genand-l-historienne-des-idees-qui-libere-la-parole-de-germaine-de-stael-plus-exaltante-que-jamais",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:52:26 +0100"
+    },
+    {
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public servicesUS attacks Cuba – latest updatesDonald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme.The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far ",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "source": "The Guardian",
       "lang": "en",
       "country": "Royaume-Uni",
       "themes": [
         "geopolitique"
       ],
-      "pubDate": "Sun, 27 Dec 2026 11:03:06 GMT"
+      "pubDate": "Mon, 28 Dec 2026 10:49:45 GMT"
+    },
+    {
+      "title": "Serbia’s student movement faces ideological reckoning after presidential election",
+      "summary": "Nationalist views of president-elect Radomir Saičić raise questions about future of movement that helped end Aleksandar Vučić’s 14-year ruleThe Guardian view on Serbia’s new political era: a generational opportunity must not be wastedA soft-spoken chemistry professor, devout Orthodox Christian and veteran of the wars of the 1990s, Radomir Saičić has been elected as Serbia’s next president after a ",
+      "link": "https://www.theguardian.com/world/2026/dec/28/serbia-student-movement-president-radomir-saicic-election",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:32:18 GMT"
+    },
+    {
+      "title": "Filière oléicole : Une rencontre axée sur les enjeux  de la valorisation",
+      "summary": "Défi : Le Centre régional d’investissement Béni Mellal-Khénifra, en collaboration avec la wilaya de la région Béni Mellal-Khénifra, le conseil régional de Béni Mellal-Khénifra, la Chambre d’agriculture de la région Béni Mellal-Khénifra et la direction régionale de l’agriculture de Béni Mellal-Khénifra, organise une rencontre régionale sous le thème «Filière oléicole: du défi de la production [&#82",
+      "link": "https://aujourdhui.ma/economie/filiere-oleicole-une-rencontre-axee-sur-les-enjeux-de-la-valorisation",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:24:17 +0000"
+    },
+    {
+      "title": "Aucagne, Rayasi... L'équipe type de la 13e journée de Top 14",
+      "summary": "L'équipe type de la 13e journée récompense les avants Vannetais, les bonnes opérations de l'UBB et de Montpellier, mais fait aussi une place à un Clermontois et à un Lyonnais, qui ont ramené un bonus défensif en déplacement.",
+      "link": "https://www.lequipe.fr/Rugby/Actualites/Aucagne-rayasi-l-equipe-type-de-la-13e-journee-de-top-14/1753495#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:21:56 +0100"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine",
+      "summary": "Les installations ukrainiennes de production et de distribution d’énergie ont été prises pour cibles une centaine de fois au cours de la semaine dernière, selon Artem Nekrassov, premier vice-ministre de l’énergie. Des coupures d’électricité sont nécessaires dans la plupart des 24 oblasts, ainsi qu’à Kiev, pour procéder aux réparations.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 11:03:16 +0100"
+    },
+    {
+      "title": "Patrimoine: la Douane inaugure son nouveau musée",
+      "summary": "Le ministre de l’Économie, des Finances et de la Performance publique, Fouzi Lekjaa, a inauguré, vendredi à Rabat, le nouveau musée de l’Administration des douanes et impôts indirects (ADII), réaménagé au sein de son siège central.\nThe post Patrimoine: la Douane inaugure son nouveau musée appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/maroc/patrimoine-la-douane-inaugure-son-nouveau-musee.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "politique_nationale",
+        "economie",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:23:41 +0000"
+    },
+    {
+      "title": "Suzanne Noël, le destin hors norme d’une pionnière de la chirurgie esthétique [1/2]",
+      "summary": "Sa vie aurait pu inspirer un roman. Ni les guerres ni les drames intimes n’ont entamé sa volonté. Avant-gardiste dans un monde d’hommes, elle a très tôt compris le poids de l’apparence dans la vie sociale. Comment cette femme, qui a consacré sa vie aux autres, est-elle devenue une quasi-inconnue ? Portrait de Suzanne Noël, dermatologue et chirurgienne de la deuxième moitié du XXe siècle.",
+      "link": "https://www.rfi.fr/fr/connaissances/20261228-suzanne-no%C3%ABl-le-destin-hors-norme-d-une-pionni%C3%A8re-de-la-chirurgie-esth%C3%A9tique-1-2",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:21:22 GMT"
+    },
+    {
+      "title": "Donald Trump épingle encore une fois la Suisse dans une charge contre les taux directeurs de la Fed",
+      "summary": "Le président américain a une nouvelle fois visé la banque centrale américaine et sa politique monétaire, la qualifiant de plus grand ennemi des Etats-Unis. Dans un message sur Truth Social, Donald Trump a également repris l’exemple de la SuisseC’est devenu une thématique récurrente pour le président américain. Sur sa plateforme Truth Social, Donald Trump s’en est une nouvelle fois pris à la Banque",
+      "link": "https://www.letemps.ch/economie/finance/donald-trump-epingle-encore-une-fois-la-suisse-dans-une-charge-contre-les-taux-directeurs-de-la-fed",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "geopolitique",
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:17:14 +0100"
+    },
+    {
+      "title": "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
+      "summary": "Son prix sera revalorisé de « 6 centimes d’euros » pour les industriels, « sans augmentation de prix pour le patient », a assuré le ministre délégué à l’industrie.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:14:31 +0100"
+    },
+    {
+      "title": "Guerre au Moyen-Orient : L’Iran affirme que les États-Unis veulent entamer des négociations directes",
+      "summary": "« Des contacts directs doivent être établis dans les prochains jours si les deux parties veulent éviter une escalade et sortir du statu quo », ont écrit le vice-président américain J.D. Vance et le secrétaire au Trésor Scott Bessent",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:10:26 GMT"
+    },
+    {
+      "title": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
+      "summary": "DÉCRYPTAGE - Le candidat libéral a déclaré vouloir mettre en place un système de quotas avec l’objectif de diviser «par huit» le nombre de titres de séjour accordés et de booster l’économie. Pour ce faire, il prend Ottawa pour exemple.",
+      "link": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 10:01:53 +0100"
+    },
+    {
+      "title": "En direct – Les Etats-Unis ont frappé une installation militaire à Cuba",
+      "summary": "Ce lundi matin (heure suisse), Donald Trump a annoncé que son armée a opéré une «frappe de précision» près de La Havane. Les réactions pleuvent. Notre suiviNotre récents articles\nDémonstration de force ou derniers préparatifs avant une opération militaire? La pression américaine sur Cuba monte encore d’un cranDonald Trump va-t-il précipiter la fin du régime cubain?Les Etats-Unis inculpent Raúl Cas",
+      "link": "https://www.letemps.ch/monde/ameriques/les-etats-unis-ont-frappe-une-installation-militaire-a-cuba",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:57:45 +0100"
+    },
+    {
+      "title": "En Iran, «la population a été sacrifiée», déplore Fariba Hachtroudi, un an après les manifestations",
+      "summary": "Il y a un an jour pour jour, les commerçants du grand bazar de Téhéran, poumon économique de la capitale iranienne, baissaient leurs rideaux, excédés par l'inflation. Ils lançaient ainsi le plus grand mouvement de contestation populaire contre les autorités de la République islamique depuis son avènement en 1979. Un mouvement aussi le plus durement réprimé : les 8 et 9 janvier, plusieurs milliers ",
+      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261228-en-iran-la-population-a-%C3%A9t%C3%A9-sacrifi%C3%A9e-d%C3%A9plore-fariba-hachtroud-un-an-apr%C3%A8s-les-manifestations",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_internationale",
+        "geopolitique",
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:48:44 GMT"
+    },
+    {
+      "title": "D’Eddy Merckx à Tadej Pogačar: Ernesto Colnago, «père du cyclisme», est mort",
+      "summary": "L’Italien, décédé samedi à 94 ans, était plus que le créateur de la mythique marque de vélos à son nom: un faiseur de rois pendant 70 ans. Incarnation d’une certaine idée de son sport, à la fois artistique, humaniste et nourri de combinesVoler un vélo Colnago, c’est dérober un Van Gogh, un Renoir, un Rembrandt. C’est piquer un fantasme, une époque rêvée et morte. La machine ultralégère d’Eddy Merc",
+      "link": "https://www.letemps.ch/sport/cyclisme/d-eddy-merckx-a-tadej-pogacar-ernesto-colnago-pere-du-cyclisme-est-mort",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:43:29 +0100"
+    },
+    {
+      "title": "Cuba: presque 70 ans de tentatives américaines pour faire tomber le régime",
+      "summary": "Alors que le président des États-Unis, Donald Trump, multiplie les menaces à l'encontre de Cuba et annonce avoir lancé des frappes « de précision », retour sur plus d'un demi-siècle de tentatives de Washington pour déloger le pouvoir communiste à La Havane. Opérations clandestines, projets d'assassinat, sanctions économiques : depuis la révolution de 1959, les États-Unis ont multiplié les stratégi",
+      "link": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261228-cuba-presque-70-ans-de-tentatives-am%C3%A9ricaines-pour-faire-tomber-le-r%C3%A9gime",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:30:11 GMT"
+    },
+    {
+      "title": "En frappant le Hezbollah, Israël s’invite au cœur de la crise politique libanaise",
+      "summary": "La frappe lancée par l’Etat hébreu, samedi 26 décembre, qui a tué Mohammed Ali Charaf, le chef militaire du Hezbollah, non loin de Beyrouth, survient alors que le parti-milice chiite fait monter la pression sur le gouvernement libanais et intensifie son mouvement de contestation.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 09:23:09 +0100"
+    },
+    {
+      "title": "Cuba says US attack ‘violates’ international law",
+      "summary": "US said overnight strike destroyed military facility and naval shipyard in Havana",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:22:18 GMT"
+    },
+    {
+      "title": "Haïti fait un nouveau pas vers les élections et publie des listes provisoires des candidats autorisés",
+      "summary": "En Haïti, le processus électoral avance, alors que le pays est appelé à voter en juillet pour la première fois depuis 10 ans. Dans une nouvelle étape franchie, le Conseil électoral provisoire, chargé d’organiser les élections, a publié la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation. Pour la présidentielle, sur les 31 candidats inscrits, 19 ont été retenus. ",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:13:11 GMT"
+    },
+    {
+      "title": "How to survive the limbo between Christmas and new year? Never, ever try to change a ‘festive tradition’ | Emma Brockes",
+      "summary": "From ripping your teens away from their screens to a hundredth viewing of The Great Escape, just embrace the rituals we all moan aboutWhat are the things you force on your family at Christmas because they were forced on you and you can’t let them go? The walk on Boxing Day is the obvious big one, imposed on sluggish children against their will and amid much loud complaining, which is now as much p",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/28/christmas-new-year-limbo-festive-tradition-teens-screens",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:00:14 GMT"
+    },
+    {
+      "title": "EN DIRECT Guerre en Ukraine : Trois morts dans une frappe russe à Zaporijjia...",
+      "summary": "Suivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce 28 décembre 2026",
+      "link": "https://www.20minutes.fr/monde/russie/4272372-20261228-direct-guerre-ukraine-trois-morts-frappe-russe-zaporijjia?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 07:50:35 GMT"
+    },
+    {
+      "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+      "summary": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:39:37 +0100"
+    },
+    {
+      "title": "Les Etats-Unis ont lancé une «frappe de précision» contre Cuba",
+      "summary": "Donald Trump affirme qu’une installation militaire a été détruite. Il menace l’île d’une «attaque bien plus puissante» si elle répondLe président américain Donald Trump déclare ce lundi que les États-Unis ont mené une frappe «de précision» contre Cuba, détruisant une installation militaire dans la capitale, La&nbsp;Havane.«Nous avons détruit l’installation militaire et le chantier naval du port de",
+      "link": "https://www.letemps.ch/monde/ameriques/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:32:32 +0100"
+    },
+    {
+      "title": "DIRECT - Frappes américaines sur Cuba: le président cubain dénonce une «attaque injustifiée»",
+      "summary": "Le président ⁠états-unien Donald Trump a annoncé lundi que l'armée ⁠américaine ​a mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit ne pas prévoir d'autres frappes, en cas d'absence de réponse de Cuba, le président cubain, Miguel Diaz-Canel, a dénoncé un « prétexte calomnieux et mensonger » utilisé par les",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 07:27:36 GMT"
+    },
+    {
+      "title": "Le climat et la disparition d'habitats pèsent sur les animaux en Suisse",
+      "summary": "A l'heure de son rapport annuel sur la faune, le WWF relève que les espèces appréciant la chaleur ont profité des températures élevées cette année. A l'inverse, les poissons, notamment, ont souffertLe réchauffement climatique et la disparition des habitats ont continué de peser sur la faune suisse cette année. Alors que les poissons d’eau froide et les oiseaux souffrent, les insectes thermophiles ",
+      "link": "https://www.letemps.ch/sciences/environnement/le-climat-et-la-disparition-d-habitats-pesent-sur-les-animaux-en-suisse",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 08:09:41 +0100"
+    },
+    {
+      "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+      "summary": "From teenage hell-raisers to an LSD-taking vampire, plus blood-boiling documentaries and groundbreaking true crime, it’s time to catch the shows that got awayJaws dropped when this adaptation of Anne Rice’s classic vampire novel returned for a third season – taking a new, musical form and telling the story of how Lestat became a glamrock vamp. Sam Reid was magnetic as the shirtless, LSD-taking blo",
+      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 07:00:15 GMT"
+    },
+    {
+      "title": "The Best Year: In 1979 eras were changing, and each week seemed to bring more revelatory music than the last | Phil Mongredien",
+      "summary": "Post-punk, disco and synths fought it out in the charts, and an astonishing number of the year’s No 1s – from Heart of Glass to I Will Survive – have entered the pop canon“Everyone knows rock attained perfection in 1974 – it’s a scientific fact.” So declared that behemoth of cultural criticism Homer Simpson. But was he – for once – right?Pick any year from the past century and you can find a wealt",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/28/1979-music-eras-revelatory-punk-funk-synth",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 07:00:14 GMT"
+    },
+    {
+      "title": "L’IA suisse, une bataille perdue d’avance?",
+      "summary": "HEIDI.NEWS - Notre consultante chinoise imaginaire se rend à un sommet sur l’IA à Zurich et découvre la puissance modérée de la souveraineté suisse en la matière. Néanmoins, avec Apertus, l'honneur est sauf",
+      "link": "https://www.letemps.ch/heidi/l-ia-suisse-une-bataille-perdue-d-avance",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 07:49:13 +0100"
+    },
+    {
+      "title": "Pour Trump, le pire ennemi des Etats-Unis n’est ni la Russie, ni la Chine, mais sa propre banque centrale",
+      "summary": "Le président américain s’en prend régulièrement à la banque centrale de son pays, un organisme indépendant qui lui résiste",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:39:11 GMT"
+    },
+    {
+      "title": "Ebola: «Nous ne sommes pas encore suffisamment organisés pour prévenir» les épidémies, regrette Michel Sidibé",
+      "summary": "C'était il y a plus de sept mois, le 15 mai dernier : en République démocratique du Congo, une épidémie d'Ebola était officiellement déclarée. C'est la souche Bundibugyo qui est à l'origine de l'épidémie actuelle. À ce jour, elle a fait plus de 6 000 morts, selon les autorités sanitaires. A-t-on progressé dans la gestion des épidémies ? Dans un contexte de baisse de l'aide internationale, alors qu",
+      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261228-ebola-nous-ne-sommes-pas-encore-suffisamment-organis%C3%A9s-pour-pr%C3%A9venir-les-%C3%A9pid%C3%A9mies-regrette-michel-sidib%C3%A9",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:36:27 GMT"
+    },
+    {
+      "title": "Zambie: la société civile se mobilise contre la suppression de la limite des mandats présidentiels",
+      "summary": "Une motion adoptée le 22 décembre par le Parlement appelle le gouvernement à engager une réforme constitutionnelle qui pourrait permettre au président Hakainde Hichilema de briguer un troisième mandat. Face à cette initiative, des organisations de la société civile cherchent à mobiliser. Mais les conditions sont moins favorables qu’en 2001, lorsque la tentative de Frederick Chiluba avait échoué.",
+      "link": "https://www.rfi.fr/fr/afrique/20261228-zambie-la-soci%C3%A9t%C3%A9-civile-se-mobilise-contre-la-suppression-de-la-limite-des-mandats-pr%C3%A9sidentiels",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:09:22 GMT"
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice HuangSingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations former executive Alice Huang – who is alleged to be a Chinese spy – had",
+      "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:00:34 GMT"
+    },
+    {
+      "title": "The 10 most anticipated video games of 2027",
+      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon• More from the 2027 culture previewFrom the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and fiv",
+      "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "jeux_video",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:00:12 GMT"
+    },
+    {
+      "title": "En direct, guerre contre l’Ukraine – Le premier ministre slovaque Robert Fico se rend à Moscou pour rencontrer Vladimir Poutine",
+      "summary": "Le premier ministre slovaque pro-russe Robert Fico est à Moscou où il devrait rencontrer le président russe Vladimir Poutine. Trois personnes ont été tuées par une frappe russe à Zaporijjia dans le sud de l’Ukraine dans la nuit de dimanche à lundi. Notre suiviRetrouvez ici&nbsp;tous nos articles sur la guerre en Ukraine",
+      "link": "https://www.letemps.ch/monde/en-direct-guerre-contre-l-ukraine-le-premier-ministre-slovaque-robert-fico-se-rend-a-moscou-pour-rencontrer-vladimir-poutine",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:46:17 +0100"
+    },
+    {
+      "title": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
+      "summary": "Depuis l’investiture du nouveau gouvernement, rendue possible par le soutien des formations politiques arabes, les agressions se multiplient en marge des manifestations de la droite radicale. Une stratégie de la tension assumée par le camp de l’ancien premier ministre Benyamin Nétanyahou.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:00:20 +0100"
+    },
+    {
+      "title": "The photographs that defined 2026 – and the stories behind them",
+      "summary": "As the fallout from the Epstein files led to arrests, fires raged through Europe and the conflicts in Gaza and Ukraine continued. Still, there was joy and wonder to be found. Here, photographers recall the moments they took these era-defining imagesA diver hangs suspended in the water among the limestone formations of an underwater cave\n  Álvaro Herrero (Mekan) Continue reading...",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:00:11 GMT"
+    },
+    {
+      "title": "China puts brakes on infrastructure spending splurge",
+      "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+      "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:00:02 GMT"
+    },
+    {
+      "title": "La solidité de la coopération entre l’UE et la Suisse en 2026 incite à l’optimisme pour la nouvelle année",
+      "summary": "OPINION. Acier, machines, échanges records: Bruxelles traite la Suisse comme un partenaire privilégié malgré les tensions, écrit l’ambassadeur de l’Union européenne en Suisse et pour la Principauté du Liechtenstein, Andreas KünneOn a beaucoup parlé des bilatérales III ces derniers jours. A juste titre, car elles ont été le sujet phare de l’année 2026 et revêtent une importance capitale pour la sta",
+      "link": "https://www.letemps.ch/opinions/la-solidite-de-la-cooperation-entre-l-ue-et-la-suisse-en-2026-incite-a-l-optimisme-pour-la-nouvelle-annee",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 06:00:01 +0100"
+    },
+    {
+      "title": "Avec ses lunettes, Meta nous place sous surveillance",
+      "summary": "CHRONIQUE. La justice néerlandaise vient d’interdire la commercialisation de ces appareils permettant de filmer des inconnus à leur insu. Une décision salutaireFaudra-t-il bientôt, avant d’entamer une conversation avec un inconnu, examiner sa paire de lunettes pour s’assurer qu’il ne nous filme pas? Cette question est au cœur d’une décision de justice majeure rendue le 24&nbsp;décembre aux Pays-Ba",
+      "link": "https://www.letemps.ch/opinions/avec-ses-lunettes-meta-nous-place-sous-surveillance",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:52:31 +0100"
+    },
+    {
+      "title": "“Armée de gentils”, “dîner de la paix”, “bancs de l’amitié” : notre tour du monde du vivre-ensemble",
+      "summary": "Devant la polarisation accrue de nos sociétés, la presse internationale porte une attention particulière aux initiatives qui tordent le cou à l’idée d’un repli sur soi inévitable. Des États-Unis à l’Inde, du Portugal au Zimbabwe, petit tour d’horizon des initiatives (réussies) pour rapprocher les individus et souder les communautés.",
+      "link": "https://www.courrierinternational.com/article/humanite-armee-de-gentils-diner-de-la-paix-bancs-de-l-amitie-notre-tour-du-monde-du-vivre-ensemble_292106",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:31:04 +0100"
+    },
+    {
+      "title": "Christoph Aeschlimann, directeur de Swisscom: «Nous faisons face à une explosion des cyberattaques, et nous n’en voyons pas la fin»",
+      "summary": "Le directeur général de l’opérateur décrit «un niveau d’alerte très élevé» face à la vague de cyberattaques qui secoue actuellement les entreprises suisses. Il évoque également l’impact de l’intelligence artificielle sur l’emploi, la souveraineté numérique et l’évolution des tarifsComme de si nombreuses entreprises helvétiques, Swisscom fait face à une «véritable explosion des cyberattaques». Dans",
+      "link": "https://www.letemps.ch/cyber/cybersecurite/christoph-aeschlimann-directeur-de-swisscom-nous-faisons-face-a-une-explosion-des-cyberattaques-et-nous-n-en-voyons-pas-la-fin",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:30:10 +0100"
+    },
+    {
+      "title": "Affaire Nvidia: l’entreprise Megaspeed inculpée à Singapour",
+      "summary": "La justice singapourienne a inculpé lundi Megaspeed International pour infractions financières, en vertu de la loi contre le blanchiment d’argent. La société est soupçonnée d’avoir aidé des entreprises chinoises à contourner les restrictions américaines sur les puces d’IA NvidiaLe parquet de Singapour a inculpé lundi d’infractions financières Megaspeed International, l’entreprise soupçonnée d’avoi",
+      "link": "https://www.letemps.ch/cyber/affaire-nvidia-l-entreprise-megaspeed-inculpee-a-singapour",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "ia_tech"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 05:17:32 +0100"
+    },
+    {
+      "title": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
+      "summary": "L'ex-Première ministre du Bangladesh dit s'être vu refuser l'entrée sur le territoire ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'exposait à une arrestation immédiate à son arrivée. Sheikh Hasina a affirmé vouloir retenter de traverser la frontière « le mois prochain ». La perspective de son retour a ravivé les tensions entre factions politiq",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 03:27:58 GMT"
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+      "summary": "President says domestically built cruise and ballistic missiles used in electronics factory attack; 11 killed across Ukraine. What we know on day 1,769Ukrainian president Volodymyr Zelenskyy has hailed an “important” strike inside Russia using only domestically built cruise and ballistic missiles. He said Ukrainian-made missiles targeted the Elektrodetal factory, which makes electronic components ",
+      "link": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 02:12:43 GMT"
+    },
+    {
+      "title": "Javier Fesser: \"El cine es una forma preciosa de pensar en los demás, por eso nos tienen tanto miedo los reaccionarios que sólo piensan en sí mismos\"",
+      "summary": "Es parte de la generación de directores sin prejuicios que revolucionó el cine español y, desde entonces, el público y los Goya le acompañan: \"Hacer una película en los 90 era más difícil, pero también más relevante\"&nbsp;Leer",
+      "link": "https://www.elmundo.es/papel/2026/12/28/6b2a4d5021efa03c478b45a8.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 02:35:23 +0100"
+    },
+    {
+      "title": "La madre de una de las víctimas de la T-4, 20 años después: \"Me duele ver cómo tienen el homenaje a mi hijo\"",
+      "summary": "Jaqueline Sivisapa, madre de Diego Armando Estacio, uno de los dos ecuatorianos fallecidos en el atentado con el que ETA rompió el diálogo con Zapatero, rompe su silencio para pedir dignidad para su monumento&nbsp;Leer",
+      "link": "https://www.elmundo.es/espana/2026/12/27/6b314a75e85ece622c8b4579.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 02:32:36 +0100"
+    },
+    {
+      "title": "Rosalía, la estrella mundial que ha cambiado la música sin renunciar a sus raíces: \"Dentro de 50  años, recordaremos el nombre de Rosalía\"",
+      "summary": "Hace una década que Rosalía apareció en el panorama cultural y, desde entonces, ha renovado el flamenco, ha transformado la música latina y ahora es un icono del pop mundial con una propuesta rompedora que no renuncia a sus raíces.&nbsp;Leer",
+      "link": "https://www.elmundo.es/cultura/musica/2026/12/27/6b2c08b621efa0a1388b45ac.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 02:32:04 +0100"
+    },
+    {
+      "title": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal",
+      "summary": "El PP critica el hermetismo del vicepresidente primero en funciones con el Marco Financiero Plurianual de la UE  y en el Gobierno, la agresividad del responsable económico 'popular'&nbsp;Leer",
+      "link": "https://www.elmundo.es/economia/2026/12/28/6b314d20fc6c8322348b4579.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Mon, 28 Dec 2026 01:45:16 +0100"
+    },
+    {
+      "title": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
+      "summary": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités, alors que le gouvernement avait annoncé des opérations de recherche des corps. Si plusieurs facteurs, dont le changement climatique, expliquent l'intensité de ces p",
+      "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale",
+        "environnement_climat"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 23:04:00 GMT"
+    },
+    {
+      "title": "Cuba : Trump met la pression, les élus vent debout contre une intervention militaire",
+      "summary": "Les élus majoritairement démocrates, mais aussi quelques républicains, dénoncent un éventuel « énième conflit militaire anticonstitutionnel et irréfléchi », à Cuba",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 22:16:13 GMT"
+    },
+    {
+      "title": "L'UE veut réduire les amendes contre les États contrevenant à leurs engagements économiques",
+      "summary": "L’Union européenne souhaite sanctionner moins sévèrement ses États membres. Dès ce lundi 28 décembre, elle prévoit de revoir les amendes imposées aux pays qui ne respectent leurs engagements économiques. L’objectif est simple : réduire ce montant de ces amendes, pour véritablement les faire payer.",
+      "link": "https://www.rfi.fr/fr/europe/20261227-l-ue-veut-r%C3%A9duire-les-amendes-contre-les-%C3%A9tats-contrevenants-%C3%A0-leurs-engagements-%C3%A9conomiques",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 20:49:47 GMT"
+    },
+    {
+      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+      "summary": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could launch a military operation.",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
+      "source": "The Washington Post",
+      "lang": "en",
+      "country": "États-Unis",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 20:30:00 +0000"
+    },
+    {
+      "title": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
+      "summary": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Le candidat récolte 84,75 % des suffrages. Une élection qui confirme la percée du mouvement étudiant aux dernières législatives du 25 octobre dernier. Le scrutin après une campagne électorale endeuillée par une série d'explosions encore inexpli",
+      "link": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 20:29:26 GMT"
+    },
+    {
+      "title": "Serbie : Le candidat des étudiants Radomir Saicic élu président",
+      "summary": "Radomir Saicic, le candidat de la Liste étudiante qui contrôle le parlement serbe depuis novembre, a remporté 86,6 % des voix à cette élection présidentielle",
+      "link": "https://www.20minutes.fr/monde/4272221-20261227-serbie-candidat-etudiants-radomir-saicic-elu-president?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 20:25:53 GMT"
+    },
+    {
+      "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
+      "summary": "Le bilan de la bousculade survenue peu avant le concert du rappeur franco-congolais Tiakola samedi 26 décembre à Yaoundé s'est alourdi. Il est désormais de 21 morts et 31 blessés, selon un bilan provisoire. Les autorités se sont réunies autour du Premier ministre au cours d’une réunion de crise. Dans la capitale camerounaise, les blessés quittent progressivement les hôpitaux. Les spectateurs font ",
+      "link": "https://www.rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 19:59:32 GMT"
+    },
+    {
+      "title": "FICA 2026 / Un monde sans guerres : Quand les crayons dessinent l’espoir",
+      "summary": "Ils viennent de différents pays, parlent des langues différentes et portent chacun un regard singulier sur les tragédies de notre temps. Mais ils partagent une même conviction : la paix est un combat qui mérite d’être mené, y compris à coups de crayon. Réunis à Agadir, du 13 au 15 novembre 2026, à l’occasion de [&#8230;]",
+      "link": "https://lecanardlibere.ma/a-la-une/fica-2026-un-monde-sans-guerres-quand-les-crayons-dessinent-lespoir/",
+      "source": "Le Canard Libéré",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 19:28:45 +0000"
+    },
+    {
+      "title": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
+      "summary": "D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne. Aujourd’hui, Mélenchon s’en prend à Donald Trump sur Cuba et Teddy Riner tente de relancer sa campagne en Guadeloupe",
+      "link": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 19:18:54 GMT"
+    },
+    {
+      "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+      "summary": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to vandalism and clashes with police and civilians.",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+      "source": "The Washington Post",
+      "lang": "en",
+      "country": "États-Unis",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 19:00:00 +0000"
+    },
+    {
+      "title": "Guerre en Ukraine : Frappes meurtrières en plein jour, Kiev revendique un tir de missile balistique en Russie",
+      "summary": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce dimanche, de nouvelles frappes meurtrières ont touché l’Ukraine et la Russie, Kiev a revendiqué un tir de missile balistique et trois drones ont été détectés en Moldavie",
+      "link": "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 18:06:11 GMT"
+    },
+    {
+      "title": "La maison du général de Gaulle classée monument historique avec l’accord de ses héritiers",
+      "summary": "Le domaine de La Boisserie accueille entre 35 000 et 40 000 visiteurs chaque année.",
+      "link": "https://www.ledevoir.com/culture/1034966/maison-general-gaulle-classee-monument-historique-accord-heritiers",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 12:50:00 -0500"
+    },
+    {
+      "title": "«Une révolution se fait avec des kalachnikovs»: plongée dans les manuels qui forment les militants néonazis d’Audace Lyon",
+      "summary": "\"\"«Mediapart» a eu accès aux textes doctrinaux de ce groupuscule violent, dont était proche le militant Quentin Deranque. Antisémitisme obsessionnel, appel à la guerre raciale, culte assumé du IIIe Reich: ces écrits ne restent pas théoriques, l’un de ses militants s’étant constitué un arsenal d’armes lourdes.",
+      "link": "https://www.mediapart.fr/journal/politique/271226/une-revolution-se-fait-avec-des-kalachnikovs-plongee-dans-les-manuels-qui-forment-les-militants-neonazi",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 18:17:37 +0100"
+    },
+    {
+      "title": "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
+      "summary": "Hezbollah said Hajj Abu Issa, referred to by the Israeli military as Bilal Abu Issa, died in an attack in Mount Lebanon.",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
+      "source": "The Washington Post",
+      "lang": "en",
+      "country": "États-Unis",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Les manifestations dégénèrent à nouveau en Israël : “C’était le bruit de la guerre”",
+      "summary": "Les manifestations d’extrême droite organisées samedi 26 décembre ont dégénéré en affrontements violents avec la police à Tel-Aviv. La presse israélienne recueille les témoignages d’habitants choqués par ces événements. Elle décrit également un défi de taille imposé par l’ancien Premier ministre Benyamin Nétanyahou à son successeur Gadi Eisenkot.",
+      "link": "https://www.courrierinternational.com/article/politique-les-manifestations-degenerent-a-nouveau-en-israel-c-etait-le-bruit-de-la-guerre_298224",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 16:39:58 +0100"
+    },
+    {
+      "title": "La lenteur de l’État face aux pollutions d’une méga-usine d’œufs",
+      "summary": "Dans les Deux-Sèvres, une usine d’œufs contrôlée par le géant Terrena a laissé des eaux souillées s’infiltrer vers une nappe phréatique, dans l’aire d’alimentation d’un captage d’eau potable. Averti dès juillet 2025, l’État n’a inspecté le site qu’en juin 2026, sans prononcer de sanction.",
+      "link": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 15:01:48 +0100"
+    },
+    {
+      "title": "Comment les voyages de Mark Carney sont-ils devenus un enjeu en 2026",
+      "summary": "Le premier ministre du Canada a effectué 28 voyages dans 31 pays au cours de ses 22 premiers mois au pouvoir.",
+      "link": "https://www.ledevoir.com/politique/canada/1034939/comment-voyages-mark-carney-sont-ils-devenus-enjeu-2026",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 08:12:46 -0500"
+    },
+    {
+      "title": "My secret tip for getting into the Christmas spirit? Listen to some German kosmische musik | John Harris",
+      "summary": "At this time of year, it’s important to keep the world’s sense of all-consuming dread at bay. Let these songs help you with thatDifferent people inevitably mark the first stirrings of the festive spirit in their own different ways. Reflecting the fact that I happily and snugly fit the dictionary definition of a person of a certain age who still loves pop music, my own Christmas kick-off consists o",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/27/secret-tip-christmas-spirit-german-kosmische-music",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 12:00:49 GMT"
     },
     {
       "title": "«L’esprit critique» expositions: des feux, des fleurs et des habits",
@@ -74,382 +1366,6 @@
       "pubDate": "Sun, 27 Dec 2026 12:02:46 +0100"
     },
     {
-      "title": "Flight tracker shows US Air Force refuelling jets heading to Florida amid Cuba strike fears after Trump warning",
-      "summary": "Flightradar24 posted a timelapse video that it said showed the US Air Force moving multiple aerial refuelling aircraft towards Florida.",
-      "link": "https://www.independent.co.uk/tv/news/cuba-trump-florida-military-flight-tracker-video-b3108789.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:02:31 GMT"
-    },
-    {
-      "title": "3 drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
-      "summary": "Plus de 120 incidents impliquant des missiles ou des drones ont été enregistrés depuis le début de la guerre en Ukraine, dont 20 pour le seul mois de novembre.",
-      "link": "https://www.lefigaro.fr/international/3-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme-20261227",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 12:00:56 +0100"
-    },
-    {
-      "title": "Six mois de rêve et un dernier devoir réussi à Bruges : le Sporting de Charleroi a bien mérité ses vacances",
-      "summary": "Six mois de rêve et un dernier devoir réussi à Bruges : le Sporting de Charleroi a bien mérité ses vacances\n\n\t\n  \n  Freddy Mbemba a encore été un artisan du bon résultat des Carolos et sera scruté ces prochaines semaines. - Photo News  \n\n\tIl y a quelque chose de particulièrement révélateur du chemin parcouru par le Sporting de Charleroi ces six derniers mois dans le sentiment qui animait les Carol",
-      "link": "http://www.lesoir.be/790486/article/2026-12-27/six-mois-de-reve-et-un-dernier-devoir-reussi-bruges-le-sporting-de-charleroi",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:00:42 +0000"
-    },
-    {
-      "title": "Titou Lecoq : « La masculinité est éminemment féministe »",
-      "summary": "Titou Lecoq : « La masculinité est éminemment féministe »\n\n\t\n  \n  Chloé Vollmer-Lo  \n\n\tAlors qu’Anthony vient d’être recruté au service communication de la mairie de Gabarny, il est confronté à des situations des plus farfelues. Mais gérer une attaque de sanglier ou la rumeur d’un monstre nécrophage lui semble dérisoire au regard de la montée de l’extrême droite qui menace sa commune.D’où provient",
-      "link": "http://www.lesoir.be/790485/article/2026-12-27/titou-lecoq-la-masculinite-est-eminemment-feministe",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:00:27 +0000"
-    },
-    {
-      "title": "Thousands of gallons of diesel seized from Cuba amid concern Trump is planning military action",
-      "summary": "Increased US military action in the area is sparking concern that Trump is planning intervention",
-      "link": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:58:56 GMT"
-    },
-    {
-      "title": "US warship seen off coast of Cuba as fears of strike mount",
-      "summary": "",
-      "link": "https://www.independent.co.uk/bulletin/news/trump-cuban-military-us-navy-hershel-woody-williams-b3108762.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:58:45 GMT"
-    },
-    {
-      "title": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
-      "summary": "L’armée israélienne avait annoncé samedi soir avoir visé Bilal Abou Issa, présenté comme «le chef d’état-major» du mouvement islamiste pro-iranien, «afin d’éliminer une menace immédiate», sans confirmer sa mort.",
-      "link": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:57:49 +0100"
-    },
-    {
-      "title": "Ruth Jones details past fallout with James Corden: ‘I will never speak to you again’",
-      "summary": "Corden ‘apologised profusely’ after upsetting close friend following awards ceremony",
-      "link": "https://www.independent.co.uk/arts-entertainment/tv/news/ruth-jones-james-corden-gavin-and-stacey-b3108782.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:56:40 GMT"
-    },
-    {
-      "title": "Ukraine-Russia war latest: Zelensky says Putin used North Korean missiles to hit Kyiv and warns of ‘massive’ attacks",
-      "summary": "The Russian strikes left thousands without heating in Kyiv in cold temperatures, Zelensky said",
-      "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:51:41 GMT"
-    },
-    {
-      "title": "Paris, avec la fermeture définitive du Bazar de l’Hôtel de Ville, une page se tourne",
-      "summary": "Les deux sites du Bazar de l’Hôtel de Ville, dont le siège historique au Marais, ferment ce dimanche soir, pour ne plus rouvrir. L’institution datait de 1856. Des choix discutables et une accumulation de dettes l'ont couléeUn chapitre de l’histoire de Paris se tourne avec la fermeture du Bazar de l’Hôtel de Ville (BHV). Il y a même deux fermetures: Le BHV Marais, l’emblématique grand magasin paris",
-      "link": "https://www.letemps.ch/monde/france/paris-avec-la-fermeture-definitive-du-bazar-de-l-hotel-de-ville-une-page-se-tourne",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:51:27 +0100"
-    },
-    {
-      "title": "Bolivie: la vague de chaleur liée au phénomène El Niño fait au moins 13 morts en trois jours",
-      "summary": "Les températures extrêmes associées à la vague de chaleur qui sévit dans le sud de la Bolivie ont fait 13 morts ces trois derniers jours, a déploré samedi 26 décembre le président Rodrigo Paz, qui a mis en cause l'intensité du phénomène climatique El Niño, désormais appelé « Super El Niño ».",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "environnement_climat"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:45:43 GMT"
-    },
-    {
-      "title": "Dans «La Fête» de Lucy Fricke, l’échec comme supplément de vie",
-      "summary": "Dans son dernier roman, l’autrice allemande met en scène deux amis, au mitan de leur vie, entre désillusions et espoirsEllen et Jakob sont amis depuis trente ans, à défaut d’être amants. «Nous avons été amoureux l’un de l’autre, à plusieurs reprises, tour à tour, jamais en même temps. En trois décennies, nous avions eu le temps de nous rater.» Forte de cette amitié singulière, Ellen veut fêter com",
-      "link": "https://www.letemps.ch/culture/livres/dans-la-fete-de-lucy-fricke-l-echec-comme-supplement-de-vie",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:43:37 +0100"
-    },
-    {
-      "title": "Mapped: Blustery conditions to hit UK as flood warnings remain in place",
-      "summary": "Multiple flood warnings remain in place across England and Scotland",
-      "link": "https://www.independent.co.uk/news/uk/home-news/uk-weather-map-forecast-flood-warnings-met-office-b3108791.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:43:08 GMT"
-    },
-    {
-      "title": "Pro-Netanyahu protest in Israel erupts into ‘severe violence’",
-      "summary": "The demonstrations against prime minister Gadi Eisenkot’s government have included strong anti-Arab sentiments",
-      "link": "https://www.independent.co.uk/news/world/middle-east/israel-anti-arab-protests-eisenkot-netanyahu-tel-aviv-b3108754.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:38:34 GMT"
-    },
-    {
-      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-      "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat.No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-ol",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:34:07 GMT"
-    },
-    {
-      "title": "Des ONG accusent l’UE de contribuer à une exposition excessive aux polluants dans les aliments",
-      "summary": "Et si des aliments conformes aux normes contribuaient malgré tout à une exposition excessive aux polluants toxiques comme le cadmium, les PFAS ou encore le mercure ? C'est ce que dénoncent trois responsables d'ONG dans une tribune publiée par le Monde samedi 26 décembre. Cela notamment en raison de la méthodologie de calcul des polluants employée par l’Union européenne : les éléments dangereux les",
-      "link": "https://www.rfi.fr/fr/europe/20261227-des-ong-accusent-l-ue-de-contribuer-%C3%A0-une-exposition-excessive-aux-polluants-dans-les-aliments",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:29:45 GMT"
-    },
-    {
-      "title": "Bourse de Tunis : forte demande pour Taysir Microfinance, les résultats définitifs attendus le 29 décembre",
-      "summary": "Le d&#233;pouillement de l&#8217;offre sur les actions de la soci&#233;t&#233; Taysir Microfinance, effectu&#233; vendredi 25 d&#233;cembre 2026, fait ressortir que l&#8217;Offre &#224; Prix Ouvert (OPO), centralis&#233;e par la Bourse de Tunis et portant sur 157 800 actions, a &#233;t&#233; souscrite 18,77 fois par 2 023 souscripteurs, a annonc&#233; r&#233;cemment la Bourse de Tunis, pr&#233;cis",
-      "link": "https://www.lapresse.tn/2026/12/27/bourse-de-tunis-forte-demande-pour-taysir-microfinance-les-resultats-definitifs-attendus-le-29-decembre/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:18:11 +0000"
-    },
-    {
-      "title": "Marché financier tunisien : les critères ESG gagnent du terrain, mais des progrès restent à accomplir",
-      "summary": "La majorit&#233; des soci&#233;t&#233;s faisant appel public &#224; l&#8217;&#233;pargne (121 entreprises &#233;valu&#233;es) int&#232;grent des informations relatives aux crit&#232;res environnementaux, sociaux et de gouvernance (ESG) dans leurs &#233;tats financiers au titre de l&#8217;exercice 2025, avec un niveau moyen de maturit&#233; de ces informations estim&#233;es &#224; 1,9 sur 5, selon ",
-      "link": "https://www.lapresse.tn/2026/12/27/marche-financier-tunisien-les-criteres-esg-gagnent-du-terrain-mais-des-progres-restent-a-accomplir/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "environnement_climat"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:18:07 +0000"
-    },
-    {
-      "title": "Guerre en Ukraine : le hurdleur Viktor Solianov tué au front à l'âge de 29 ans",
-      "summary": "La Fédération ukrainienne d'athlétisme a annoncé le décès du hurdleur Viktor Solianov, 29 ans, tué au front. Il avait notamment participé aux Championnats d'Europe en salle en 2021.",
-      "link": "https://www.lequipe.fr/Athletisme/Actualites/Guerre-en-ukraine-le-hurdleur-viktor-solianov-tue-au-front-a-l-age-de-29-ans/1753373#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:17:28 +0100"
-    },
-    {
-      "title": "Investissements agricoles en Tunisie : quels secteurs et quelles régions attirent le plus de capitaux ?",
-      "summary": "Les investissements priv&#233;s approuv&#233;s dans le secteur de l&#8217;agriculture et de la p&#234;che ont atteint 438,128 millions de dinars (MD) &#224; la fin du mois de novembre 2026, marquant une progression de 3% par rapport &#224; la m&#234;me p&#233;riode de l&#8217;ann&#233;e 2025, selon les statistiques publi&#233;es par l&#8217;Observatoire national de l&#8217;agriculture (ONAGRI). En",
-      "link": "https://www.lapresse.tn/2026/12/27/investissements-agricoles-en-tunisie-quels-secteurs-et-quelles-regions-attirent-le-plus-de-capitaux/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:16:42 +0000"
-    },
-    {
-      "title": "Des statistiques peu flatteuses mais un rôle déterminant : Fred Warner, l'invisible clé de voûte de la défense des 49ers",
-      "summary": "Si San Francisco - qui affronte les Kansas City Chiefs ce dimanche (22h25, à suivre sur la chaîne L'Équipe) - a le meilleur bilan de toute la NFL cette saison, c'est autant grâce à son attaque flamboyante qu'à sa défense guidée par l'indispensable Fred Warner. Si ses statistiques ne le mettent pas en valeur, il a tout pour être élu défenseur de l'année.",
-      "link": "https://www.lequipe.fr/Football-americain/Actualites/Des-statistiques-peu-flatteuses-mais-un-role-determinant-fred-warner-l-invisible-cle-de-voute-de-la-defense-des-49ers/1753353#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 11:11:00 +0100"
-    },
-    {
-      "title": "ARTS VISUELS, MUSIQUE ET ENGAGEMENT SOCIAL À SOUSSE: Objectifs de développement durable",
-      "summary": "Apr&#232;s trois jours d&#8217;ateliers artistiques et une rencontre entre cr&#233;ation et engagement citoyen, l&#8217;initiative internationale de ZeeArts Gallery a inaugur&#233;, le 19 d&#233;cembre, une exposition collective &#224; l&#8217;Institut fran&#231;ais de Sousse. R&#233;unissant 17 &#339;uvres inspir&#233;es des 17 Objectifs de d&#233;veloppement durable des Nations unies, le projet ",
-      "link": "https://www.lapresse.tn/2026/12/27/arts-visuels-musique-et-engagement-social-a-sousse-objectifs-de-developpement-durable/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:01:26 +0000"
-    },
-    {
-      "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
-      "summary": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedyWhen Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was reprinted twice. With future print runs upped to 40,000, an eager public paid a shilling a copy.Reviews of the book, published later, were mixed. “Dull",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:00:47 GMT"
-    },
-    {
-      "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-      "summary": "Israeli Prime Minister Gadi Eisenkot says Israel will respond forcefully to violent protests in Tel Aviv",
-      "link": "https://www.independent.co.uk/news/hezbollah-israel-beirut-tel-aviv-benjamin-netanyahu-b3108781.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:55:59 GMT"
-    },
-    {
-      "title": "Big Tech: le danger démocratique et les moyens d’y résister",
-      "summary": "Comment contourner la prégnance des géants du numérique dans nos vies quotidiennes? Échange entre la chercheuse Anne Bellon et les chercheurs Olivier Alexandre et Dominique Cardon.",
-      "link": "https://www.mediapart.fr/journal/culture-et-idees/271226/big-tech-le-danger-democratique-et-les-moyens-d-y-resister",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:52:08 +0100"
-    },
-    {
-      "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-      "summary": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military",
-      "link": "https://www.independent.co.uk/news/drone-ukraine-polish-kyiv-finland-b3108780.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:50:13 GMT"
-    },
-    {
-      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-      "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin NetanyahuIsrael’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu.Netanyahu, who lost power ",
-      "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:45:53 GMT"
-    },
-    {
-      "title": "Majorité simple ou double majorité? Les modalités du vote pour les Bilatérales III créent des remous au PLR",
-      "summary": "Les présidents des sections romandes du PLR reprochent à la direction du parti de ne pas tenir compte de l’avis des délégués. Ils ont fait part de leur mécontentement dans un courrierC’est un enjeu crucial du scrutin sur les Bilatérales III. Quel type de référendum doit avoir lieu? L’avis du peuple peut-il s’exprimer à la majorité simple sur ce sujet brûlant ou le vote des cantons est-il également",
-      "link": "https://www.letemps.ch/suisse/majorite-simple-ou-double-majorite-les-modalites-du-vote-pour-les-bilaterales-iii-creent-des-remous-au-plr",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_internationale",
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:38:02 +0100"
-    },
-    {
-      "title": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-      "summary": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\", y que seguirá \"actuando a través de los canales diplomáticos e internacionales, en coordinación con las partes pertinentes, para proteger al Líbano y a su pueblo, así como para salvaguardar su seguridad y estabilidad\"&nbsp;Leer",
-      "link": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:31:46 +0100"
-    },
-    {
-      "title": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police",
-      "summary": "Pour la deuxième semaine d’affilée, un rassemblement contre le nouveau premier ministre, Gadi Eisenkot, a dégénéré samedi 26 décembre. La police annonce 31 blessés dans ses rangs et une centaine d’arrestations. Des slogans racistes contre les Arabes ont été scandés.",
-      "link": "https://www.mediapart.fr/journal/international/271226/des-milliers-de-manifestants-tel-aviv-contre-le-gouvernement-violents-heurts-avec-la-police",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:25:58 +0100"
-    },
-    {
-      "title": "À la Une: Palestine et Israël, la Terre Sainte et ses conflits",
-      "summary": "",
-      "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261227-%C3%A0-la-une-palestine-et-isra%C3%ABl-la-terre-sainte-et-ses-conflits",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:23:03 GMT"
-    },
-    {
       "title": "Paris : Clap de fin ce dimanche pour le mythique grand magasin BHV",
       "summary": "Faute de repreneurs, le BHV ferme ses portes après 170 ans d’existence. Entre difficultés financières et tensions avec son propriétaire, le grand magasin parisien n’a pas trouvé d’issue",
       "link": "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
@@ -460,45 +1376,6 @@
         "geopolitique"
       ],
       "pubDate": "Sun, 27 Dec 2026 09:22:52 GMT"
-    },
-    {
-      "title": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police",
-      "summary": "Des milliers de partisans de Benyamin Netanyahou ont à nouveau manifesté contre le gouvernement de Gadi Eisenkot. Le nouveau Premier ministre a convoqué en urgence le Conseil de sécurité nationale",
-      "link": "https://www.20minutes.fr/monde/israel/4272193-20261227-milliers-manifestants-tel-aviv-contre-gouvernement-violents-heurts-police?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:14:04 GMT"
-    },
-    {
-      "title": "2026, l’année où Infomaniak est entré dans une nouvelle dimension",
-      "summary": "L’entreprise informatique est passée sous le contrôle d’une fondation, est entrée en bourse et a vu sa croissance s’accélérer. Sans parler de ses investissements dans un nouveau centre de données à BulleQuelle année pour Infomaniak! Pendant longtemps, l’entreprise genevoise s’était profilée comme un «simple» hébergeur de sites web, avec l’essentiel de ses clients en Suisse, et quelques-uns en Belg",
-      "link": "https://www.letemps.ch/economie/2026-l-annee-ou-infomaniak-est-entre-dans-une-nouvelle-dimension",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 10:03:40 +0100"
-    },
-    {
-      "title": "« Halo » et « Warcraft » : Xbox et Skydance misent sur le jeu vidéo pour conquérir le cinéma et les séries",
-      "summary": "Après « Minecraft » et « Fallout », Xbox prépare un film « Halo » et une série « Warcraft » avec Skydance, et compte bien transformer deux licences historiques du jeu vidéo en nouveaux rendez-vous pour le grand public",
-      "link": "https://www.20minutes.fr/gaming/jeux_video/4271617-20261227-halo-warcraft-xbox-skydance-misent-jeu-video-conquerir-cinema-series?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique",
-        "jeux_video",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:02:36 GMT"
     },
     {
       "title": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
@@ -514,93 +1391,6 @@
       "pubDate": "Sun, 27 Dec 2026 09:00:00 +0000"
     },
     {
-      "title": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
-      "summary": "Al lugar acudieron dos grupos de especialistas de la sección de rescate e intervención en montaña de la Guardia Civil de Granada con equipos terrestres y en helicóptero&nbsp;Leer",
-      "link": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:57:32 +0100"
-    },
-    {
-      "title": "France: le BHV, emblématique grand magasin parisien, ferme définitivement ses portes",
-      "summary": "Le Bazar de l'Hôtel de Ville (BHV) et ses deux locaux – l'emblématique magasin du Marais ainsi que sa succursale BHV Parly 2, située dans les Yvelines – ferment définitivement leurs portes dimanche 27 décembre à 19h (18h TU), après 170 ans d’existence. Après d'importantes difficultés économiques et faute de repreneur, l’enseigne s’apprête à être placée en liquidation judiciaire, poussant 660 salar",
-      "link": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:54:58 GMT"
-    },
-    {
-      "title": "«La Quête de la Toison d'Argent» de William Du Bois: «un roman tolstoïen»",
-      "summary": "Précurseur de Martin Luther King, de Malcolm X et du mouvement de la négritude, l’Américain William (W. E. B.) Du Bois (1868-1963) a consacré sa vie à la lutte contre le racisme et à la défense de la dignité noire. Son œuvre monumentale, composée d’essais sociologiques et historiques, mais aussi de fictions et de récits autobiographiques proches de la poésie en prose, frappe par la modernité sidér",
-      "link": "https://www.rfi.fr/fr/culture/20261227-la-qu%C3%AAte-de-la-toison-d-argent-de-william-du-bois-un-roman-tolsto%C3%AFen",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:50:40 GMT"
-    },
-    {
-      "title": "Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
-      "summary": "Transferts massifs d’avions en Floride, « base flottante » au large de La Havane et blocus pétrolier… L’armée américaine muscle sa présence autour de l’île communiste, tandis que Donald Trump laisse planer le doute sur une éventuelle opération",
-      "link": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:47:54 GMT"
-    },
-    {
-      "title": "DIRECT - Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
-      "summary": "L'armée israélienne a procédé dimanche 27 décembre à au moins une frappe dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Il s'agit des premières opérations israéliennes de ce type depuis septembre au Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la ",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:20:34 GMT"
-    },
-    {
-      "title": "Avec «The Legend of Zelda: Ocarina of Time», Nintendo fait renaître l’un des meilleurs jeux de tous les temps",
-      "summary": "L’éditeur japonais marque le 40e anniversaire de sa série «Zelda» par un remake de son titre le plus légendaire. Un défi de taille, relevé avec brioPour célébrer le 40e anniversaire de sa série Zelda, l’éditeur Nintendo a sorti en cette fin d’année The Legend of Zelda: Ocarina of Time, un remake pour sa console Nintendo Switch 2 du cinquième opus de la saga. Un choix logique, mais aussi un défi: r",
-      "link": "https://www.letemps.ch/cyber/jeux-video/avec-the-legend-of-zelda-ocarina-of-time-nintendo-fait-renaitre-l-un-des-meilleurs-jeux-de-tous-les-temps",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "jeux_video",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:11:41 +0100"
-    },
-    {
-      "title": "Philippe Dutoit, photographe: «J’ai eu une chance fantastique de pouvoir montrer certaines atrocités, c’est une forme de dénonciation»",
-      "summary": "Coup d’œil rétrospectif et commenté des images qui ont marqué le photographe de presse romand Philippe DutoitDe conflits armés en opérations humanitaires, en passant par le glamour du Montreux Jazz, les courses de voile et les faits divers, Philippe Dutoit a tout vu – ou presque. Aujourd’hui, il veille sur ses négatifs, rassemblés et sélectionnés dans un gros volume retraçant 60&nbsp;ans de photoj",
-      "link": "https://www.letemps.ch/en-images/philippe-dutoit-photographe-j-ai-eu-une-chance-fantastique-de-pouvoir-montrer-certaines-atrocites-c-est-une-forme-de-denonciation",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:07:19 +0100"
-    },
-    {
       "title": "Les vingt films qui vont donner envie d’aller au cinéma en 2027",
       "summary": "2026 a offert son lot de bons films et 2027 s’annonce déjà riche en découvertes",
       "link": "https://www.20minutes.fr/arts-stars/cinema/4271448-20261227-vingt-films-vont-donner-envie-aller-cinema-2027?at_medium=display&at_campaign=149",
@@ -611,118 +1401,6 @@
         "culture"
       ],
       "pubDate": "Sun, 27 Dec 2026 08:02:36 GMT"
-    },
-    {
-      "title": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
-      "summary": "Unesco added Iceland’s swimming pool culture to its list of intangible cultural heritage in December 2025. Photographer Jonathan Browning documented how this looks in reality at public pools, tourist lagoons and a natural spring in the hills At half past six on an October morning, Vesturbæjarlaug in Reykjavík is already thick with steam and small talk. A group of regulars are first through the doo",
-      "link": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:00:46 GMT"
-    },
-    {
-      "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
-      "summary": "Cinematographers and colourists explain how changing technology, visual fashions and a desire for realism have shaped what we see on screenWhen the first trailer for HBO’s new Harry Potter series was released, viewers were quick to point out one thing: how much gloomier the series appeared to be than the original films.The series’ arrival this Christmas comes amid growing scrutiny of the way films",
-      "link": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "ia_tech",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:00:46 GMT"
-    },
-    {
-      "title": "Basket, tennis de table et boxe au cinéma, « halftime show » et champions primés pour leurs ouvrages : en 2026, la culture a joué la carte sport",
-      "summary": "Timothée Chalamet pongiste sur grand écran, Madonna et Shakira en concert à la mi-temps de la finale de la Coupe du monde, Enzo Lefort primé pour son livre, les débuts d'Adil Rami au théâtre... la culture a encore joué la carte sport en 2026.",
-      "link": "https://www.lequipe.fr/Tous-sports/Article/Basket-tennis-de-table-et-boxe-au-cinema-halftime-show-et-champions-primes-pour-leurs-ouvrages-en-2026-la-culture-a-joue-la-carte-sport/1750912#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 09:00:00 +0100"
-    },
-    {
-      "title": "Ignazio Cassis annonce un accord sur la présidence de l’OSCE",
-      "summary": "Seule instance dans laquelle siègent la Russie et l’Ukraine, l’Organisation pour la sécurité et la coopération en Europe se déchirait concernant le tournus de sa présidence. Un compromis a été trouvéMalgré leurs divisions sur la guerre en Ukraine, les pays de L’Organisation pour la sécurité et la coopération en Europe (OSCE) se sont finalement accordés sur les prochaines présidences de l’organisat",
-      "link": "https://www.letemps.ch/monde/europe/ignazio-cassis-annonce-un-accord-sur-la-presidence-de-l-osce",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:56:04 +0100"
-    },
-    {
-      "title": "Washington resserre son emprise sur l’économie cubaine, sur fond de menaces militaires",
-      "summary": "Donald Trump agite la perspective d’une intervention militaire et prive l’île de ses fournisseurs de pétrole. Dans le même temps, les États-Unis sont devenus son premier partenaire commercial, en misant sur un secteur privé en plein essor. Les inégalités, elles, se creusent.",
-      "link": "https://www.mediapart.fr/journal/international/271226/washington-resserre-son-emprise-sur-l-economie-cubaine-sur-fond-de-menaces-militaires",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:43:47 +0100"
-    },
-    {
-      "title": "Mirra Andreeva remporte le tournoi exhibition « The Six » en Corée du Sud face à Aryna Sabalenka",
-      "summary": "Mirra Andreeva a remporté samedi soir la première édition du tournoi exhibition « The Six » en Corée du Sud face à Aryna Sabalenka (6-3, 6-2), empochant 500 000 dollars.",
-      "link": "https://www.lequipe.fr/Tennis/Actualites/Mirra-andreeva-remporte-le-tournoi-exhibition-the-six-en-coree-du-sud-face-a-aryna-sabalenka/1753359#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:37:50 +0100"
-    },
-    {
-      "title": "L'historien Frank Trentmann: «Une partie de la population allemande n'a jamais adhéré à une conception libérale, pluraliste et démocratique de la société»",
-      "summary": "Professeur à la London University et auteur du livre «Les Allemands», l'historien analyse la conquête par l'AfD du pouvoir en Saxe-Anhalt et sa montée en puissance dans le pays comme le fruit d'une double mémoire historique défaillante, à l'Est comme à l'Ouest du paysL’Allemagne a connu une année 2026 tourmentée sur le plan politique. Le parti d’extrême droite Alternative pour l’Allemagne a réalis",
-      "link": "https://www.letemps.ch/monde/europe/l-historien-frank-trentmann-une-partie-de-la-population-allemande-n-a-jamais-adhere-a-une-conception-liberale-pluraliste-et-democratique-de-la-societe",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:23:23 +0100"
-    },
-    {
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming.Hasina, who faces a death sentence for crimes against humanity, ",
-      "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:15:17 GMT"
-    },
-    {
-      "title": "Le «SonntagsBlick» paraît ce dimanche pour la dernière fois après 57 ans",
-      "summary": "Le plus ancien journal dominical de Suisse publie son ultime numéro ce jour. Ringier le remplace par un titre paraissant le samediLe SonntagsBlick, le plus ancien journal dominical de Suisse, est paru dimanche pour la dernière fois, après 57&nbsp;ans d’existence. Son éditeur Ringier lancera le 9&nbsp;janvier un nouveau titre de fin de semaine, qui paraîtra le samedi, sans suppression de postes.«Ad",
-      "link": "https://www.letemps.ch/economie/le-sonntagsblick-parait-ce-dimanche-pour-la-derniere-fois-apres-57-ans",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:06:08 +0100"
     },
     {
       "title": "Jeux vidéo : 2026, l’année des records… et de quelques casseroles",
@@ -737,360 +1415,6 @@
       "pubDate": "Sun, 27 Dec 2026 07:02:37 GMT"
     },
     {
-      "title": "Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap",
-      "summary": "It's that odd time between Christmas and new year: nobody knows what day it is, the whole family is on the sofa and someone has to choose what to watch. Carys and Lanre each bring a contender, and Lanre has three rules for getting it right.First up is Coming to America, the 1988 comedy starring Eddie Murphy and Arsenio Hall. Is it peak Murphy? And has it aged well? Then, Lanre tries Korean reality",
-      "link": "https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:00:46 GMT"
-    },
-    {
-      "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-      "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were",
-      "link": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:00:45 GMT"
-    },
-    {
-      "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
-      "summary": "From Mike Tyson to Melania Trump, Larry David in a powdered wig and Claudia Winkleman’s ill-fated chatshow, here are the biggest TV turkeys of 2026We all know what a talented writer and performer Larry David is. That made this historical sketch show all the more disappointing. It’s basically the comedy aesthetic of Curb Your Enthusiasm (excruciating embarrassment, boredom and awkwardness), only dr",
-      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:00:44 GMT"
-    },
-    {
-      "title": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
-      "summary": "Dans une tribune au « Monde », Jacques David et Jean-Pierre Raynaud, responsables d’associations défendant la mémoire des morts de la Résistance, s’indignent de la présence du RN lors de l’hommage national à Ginette Kolinka. Ils demandent que les associations d’anciens combattants et de victimes de guerre puissent refuser la venue de certaines personnalités aux cérémonies qu’elles organisent.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 08:00:07 +0100"
-    },
-    {
-      "title": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
-      "summary": "Tras dos años midiendo cada palabra, Ucrania acusa al presidente de EEUU de estar del lado de Putin. Servicios secretos europeos han decidido no envían sus informes sobre ataques rusos a la Casa Blanca por si acaban en el Kremlin&nbsp;Leer",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2c086de4d4d86e168b4578.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:52:43 +0100"
-    },
-    {
-      "title": "André Malraux, conscience paradoxale du patrimoine universel",
-      "summary": "OPINION. L’héritage de Malraux résonne face aux destructions en Ukraine, en Palestine, en Syrie ou en Iran: la création s’accumule et se métamorphose, elle ne se bâtit jamais sur le néant, écrit Jean-François Roseau, écrivain et directeur des relations européennes et internationales de la Bibliothèque nationale de FranceCinquante ans après sa mort, Malraux continue de rôder, comme un spectre indét",
-      "link": "https://www.letemps.ch/opinions/andre-malraux-conscience-paradoxale-du-patrimoine-universel",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:44:56 +0100"
-    },
-    {
-      "title": "Au Cameroun, des morts dans une bousculade avant un concert de Tiakola",
-      "summary": "Au moins neuf personnes sont décédées dans une gigantesque bousculade samedi soir avant un concert du rappeur TiakolaAu moins neuf personnes sont mortes dans une bousculade samedi soir à Yaoundé alors que des spectateurs tentaient d’accéder à un concert du rappeur français Tiakola, selon la radio publique camerounaise (CRTV). L’artiste de 27&nbsp;ans devait se produire dans un stade.Il n’est final",
-      "link": "https://www.letemps.ch/monde/afrique/au-cameroun-des-morts-dans-une-bousculade-avant-un-concert-de-tiakola",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:40:20 +0100"
-    },
-    {
-      "title": "Jeux vidéo, films, séries… Les lunettes Ray Neo GT veulent enterrer les casques VR",
-      "summary": "Ces lunettes d’un usage simplissime simulent un écran de cinéma d’une diagonale proche de six mètres",
-      "link": "https://www.20minutes.fr/high-tech/4271732-20261227-jeux-video-films-series-lunettes-ray-neo-gt-veulent-enterrer-casques-vr?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "jeux_video",
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 06:32:36 GMT"
-    },
-    {
-      "title": "Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »",
-      "summary": "Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie économique et culturelle, suscite des projets collectifs et place même la commune aux avant-postes de l’écoconstruction en France.",
-      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 07:30:04 +0100"
-    },
-    {
-      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irreleva",
-      "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 06:00:43 GMT"
-    },
-    {
-      "title": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
-      "summary": "Nadiia Nehra reveals that Russian soldiers dressed as women to evade drones and describes her dramatic evacuationDuring the early months of occupation, Nadiia Nehra remembers the Russian soldiers who arrived in her town of Oleshky as polite. They would queue up in the supermarket. When residents waved yellow and blue Ukrainian flags in the main square, shortly after Vladimir Putin’s invasion, they",
-      "link": "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 06:00:43 GMT"
-    },
-    {
-      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-      "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadershipThe Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership.Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel ",
-      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:40:00 GMT"
-    },
-    {
-      "title": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
-      "summary": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement dominé par la Liste étudiante, formation anticorruption et pro-démocratie, et un nouveau gouvernement attendu en janvier, cette présidentielle constitue une éta",
-      "link": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:28:32 GMT"
-    },
-    {
-      "title": "Les romans préférés des lecteurs du « Monde » en 2026",
-      "summary": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 06:00:23 +0100"
-    },
-    {
-      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-      "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-      "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT"
-    },
-    {
-      "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-      "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-      "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT"
-    },
-    {
-      "title": "Inside Ukraine’s $12bn scam call centre industry",
-      "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-      "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT"
-    },
-    {
-      "title": "En Serbie, une élection présidentielle jouée d’avance",
-      "summary": "Radomir Saicic, candidat de la Liste étudiante, fait figure de grand favori de l’élection présidentielle serbe du 27 décembre. Peu importe que le scrutin s’apparente à une simple formalité : il constitue une nouvelle étape dans la prise en main des leviers du pouvoir, estime l’hebdomadaire “Vreme”.",
-      "link": "https://www.courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 05:41:13 +0100"
-    },
-    {
-      "title": "Les États-Unis déploient des avions près de Cuba",
-      "summary": "Ces mouvements surviennent sur fond de spéculations quant à une éventuelle intervention de l’armée sur l’île.",
-      "link": "https://www.ledevoir.com/monde/ameriques/1034933/etats-unis-deploient-avions-pres-cuba",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:40:00 -0500"
-    },
-    {
-      "title": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
-      "summary": "Un nuevo Gobierno supone afrontar la política exterior con nuevos embajadores&nbsp;Leer",
-      "link": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 02:18:09 +0100"
-    },
-    {
-      "title": "Hernández de Cos, el 'milagro español'  del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-      "summary": "El futuro presidente del Banco Central Europeo recibirá tras una gala el 5 de febrero el mayor poder nunca entregado en la UE a un español y esquiva de paso ser ministro.&nbsp;Leer",
-      "link": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 02:18:02 +0100"
-    },
-    {
-      "title": "Desde la Inteligencia Artificial, que se tira a la piscina (y al Mar del Norte), hasta el 'libertario' Milei que mete a Argentina en el 'rescate permanente'",
-      "summary": "Análisis de las tendencias mundiales que, tarde o temprano, afectarán a su bolsillo.&nbsp;Leer",
-      "link": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bf984fc6c83e9658b4587.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 02:18:00 +0100"
-    },
-    {
-      "title": "Dos mujeres, dos quesos y mucho talento. Así trabajan sus productos, reconocidos mundialmente, estas queseras jienenses",
-      "summary": "El Gran Reserva de Dehesa de los Llanos y el Olavidia de Quesos y Besos han obtenido, con casi una década de diferencia, el máximo galardón de los World Cheese Awards. Detrás de sus cortezas hay dos maestras queseras jienenses con maneras distintas de transformar la leche en una pieza excepcional&nbsp;Leer",
-      "link": "https://www.elmundo.es/metropoli/gastronomia/2026/12/27/6b11881bfc6c83634c8b4594.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 01:33:20 +0100"
-    },
-    {
-      "title": "Lula gobernará con 41 ministros, récord en la era democrática brasileña",
-      "summary": "La cifra podría crecer incluso en uno o dos más, ya que el presidente brasileño aún no cerró todas las negociaciones&nbsp;Leer",
-      "link": "https://www.elmundo.es/internacional/2026/12/27/6b3052b8e9cf4abc3e8b456e.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 00:51:56 +0100"
-    },
-    {
-      "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
-      "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 00:45:21 +0100"
-    },
-    {
-      "title": "De aquella 'catedral' de las telecomunicaciones al palacio-Ayuntamiento de Cibeles que hoy recibe más de un millón de visitas al año y ha facturado 1,4 millones en eventos culturales en 2026",
-      "summary": "La Galería de Cristal permanece ocupada durante 266 días y en CentroCentro se suceden las exposiciones culturales. Gallardón cambió el rumbo del edificio tras una reforma de 500 millones&nbsp;Leer",
-      "link": "https://www.elmundo.es/madrid/2026/12/27/6b2f926c21efa0fd328b4583.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 27 Dec 2026 00:06:47 +0100"
-    },
-    {
-      "title": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, nouveaux heurts avec la police",
-      "summary": "Des protestataires ont franchi les barrières de sécurité et bloqué l’un des principaux axes routiers de la ville.",
-      "link": "https://www.ledevoir.com/monde/moyen-orient/1034927/milliers-manifestants-tel-aviv-contre-gouvernement-nouveaux-heurts-police",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 17:53:06 -0500"
-    },
-    {
-      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-      "summary": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threatAfter Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties.The US has deployed hundreds of troops to Guantánamo Bay, a military base at the south-ea",
-      "link": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:47:40 GMT"
-    },
-    {
-      "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
-      "summary": "En République démocratique du Congo (RDC), les pluies diluviennes qui se sont abattues cette semaine sur Kinshasa ont provoqué des débordements de rivières et des effondrements de maisons, principalement dans l'ouest de la capitale. Alors que le gouvernement a annoncé des mesures de relogement et des travaux d'urgence, les habitants s'organisent pour venir en aide aux familles sinistrées. Le derni",
-      "link": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:41:35 GMT"
-    },
-    {
       "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
       "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff.",
       "link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
@@ -1101,42 +1425,6 @@
         "geopolitique"
       ],
       "pubDate": "Sat, 26 Dec 2026 22:24:46 +0000"
-    },
-    {
-      "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
-      "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine. Le président cubain, Miguel Diaz-Canel, a de son côté affirmé samedi que, en cas d’attaque lancée par les Etats-Unis, son pays ne se rendrait pas.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:50:27 +0100"
-    },
-    {
-      "title": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
-      "summary": "El líder del PP no prevé asistir el día 15 a la cumbre del PPE en Helsinki; estará preparando el Consejo Europeo del 21&nbsp;Leer",
-      "link": "https://www.elmundo.es/espana/2026/12/26/6b2fda7dfdddff380e8b45b0.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:41:49 +0100"
-    },
-    {
-      "title": "Alcaraz, Djokovic y el polémico Six Kings Slam de Arabia Saudí: dinero fácil en un conflicto difícil",
-      "summary": "El español encabeza la millonaria exhibición que arranca este domingo en Riad pese a las advertencias internacionales de seguridad y las bajas de tres de sus participantes originales.&nbsp;Leer",
-      "link": "https://www.elmundo.es/deportes/tenis/2026/12/26/6b2fe938fdddffdb148b4576.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 22:40:47 +0100"
     },
     {
       "title": "De record en record : La France marche sur la dette",
@@ -1151,91 +1439,6 @@
       "pubDate": "Sat, 26 Dec 2026 21:35:39 +0000"
     },
     {
-      "title": "Liban : L’armée israélienne affirme avoir frappé un haut responsable militaire du Hezbollah",
-      "summary": "Les principaux médias israéliens affirment que cette frappe visait Bilal Abou Issa, chef d’état-major du Hezbollah",
-      "link": "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 21:33:09 GMT"
-    },
-    {
-      "title": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
-      "summary": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts violents entre les forces de l'ordre et les manifestants : 31 policiers ont été blessés, et 29 personnes ont été interpellées, le tout sur fond de slogans racistes.",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 21:12:54 GMT"
-    },
-    {
-      "title": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
-      "summary": "Des avions ont été déployés samedi 26 décembre sur la base aérienne de MacDill en Floride, non loin de Cuba, sur lequel Donald Trump fait peser la menace d'une opération militaire. La semaine dernière, le président avait déclaré lors d'une interview que « quelque chose de très spectaculaire » allait se produire à Cuba au cours des prochaines années, ou peut-être « plus vite ».",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 20:45:41 GMT"
-    },
-    {
-      "title": "Así es Coll de Rates, la cumbre que encandila a todos en invierno, con aglomeraciones de ciclistas que cabrean a los pueblos de la zona",
-      "summary": "En la montaña alicantica se juntan diariamente hasta medio centenar de corredores para preparar la pretemporada. Los vecinos se quejan de que colapsan la subida, les tiran chinchetas y les piden que se marchen&nbsp;Leer",
-      "link": "https://www.elmundo.es/deportes/ciclismo/2026/12/26/6b2fdeafe4d4d865418b457f.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 21:21:52 +0100"
-    },
-    {
-      "title": "Dans la série «Harry Potter», contre toute attente, la magie opère encore",
-      "summary": "Vingt-cinq ans après avoir conquis le cinéma, la saga du sorcier revient avec deux épisodes dévoilés sur HBO. Très critiquée avant sa diffusion, la série démontre, derrière ses ambitions commerciales, un soin remarquable du détail et un jeune acteur à la hauteurHalloween 1981. Dans l’obscurité, une silhouette encapuchonnée s’approche et, d’un coup de baguette, fait sauter la porte de la maison. Pa",
-      "link": "https://www.letemps.ch/culture/ecrans/dans-la-serie-harry-potter-contre-toutes-attentes-la-magie-opere-encore",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 21:05:42 +0100"
-    },
-    {
-      "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
-      "summary": "L'année 2026 restera, pour sûr, une année dorée pour le Mamelodi Sundowns sur la scène internationale. Le club de Pretoria, propriété du patron de la CAF, Patrice Motsepe, et coaché par le tacticien portugais Miguel Cardoso, a retrouvé le sommet de la Ligue des champions africaine et tutoyé les plus grands en Coupe intercontinentale, prouvant que le pays a sa place dans le football mondial.",
-      "link": "https://www.rfi.fr/fr/afrique-foot/20261226-r%C3%A9trospective-2026-ce-que-nous-avons-accompli-c-est-immense-l-ann%C3%A9e-inoubliable-du-mamelodi-sundowns",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 19:04:38 GMT"
-    },
-    {
-      "title": "Ukraine: la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l’entourage de Zelensky",
-      "summary": "En Ukraine, l'annonce de Valery Zaloujny inquiète l'entourage du président Volodymyr Zelensky. Cet ancien commandant en chef de l'armée a présenté sa démission il y a quelques jours de son poste d'ambassadeur au Royaume-Uni, et pourrait revenir dans son pays natal. Une décision qui relance les spéculations sur ses ambitions politiques.",
-      "link": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 18:12:43 GMT"
-    },
-    {
       "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
       "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
       "link": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
@@ -1246,97 +1449,6 @@
         "geopolitique"
       ],
       "pubDate": "Sat, 26 Dec 2026 17:54:02 +0000"
-    },
-    {
-      "title": "De Genève à Lugano, retour sur les dix meilleures expositions de 2026",
-      "summary": "De Thomas Hirschhorn à Genève à Franz Gertsch à Berne et Burgdorf, l'année qui s'achève a été rythmée par de belles expositionsThomas Hirschhorn a sculpté la mémoire genevoise\nL’espace de trois mois, de fin mars à début juin 2026, le Pavillon Sicli est devenu le Pavillon Simone Weil. C’est Thomas Hirschhorn qui, avec nombre d’habitants de Genève, nombre d’associations aussi, a construit cette utop",
-      "link": "https://www.letemps.ch/culture/arts/retour-sur-les-dix-meilleures-expositions-de-2026",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_internationale",
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 18:53:08 +0100"
-    },
-    {
-      "title": "La revente des cadeaux bat déjà son plein au lendemain de Noël, une pratique en vogue face à la baisse du pouvoir d'achat",
-      "summary": "Comme chaque année, les plateformes de revente en ligne enregistrent un regain d’activité après Noël. La tendance se démocratise encore davantage dans la période actuelle où, inflation oblige, de nombreux consommateurs se servent des cadeaux qui ne leur ont pas plu pour soulager leurs financesUne boîte de Lego dans son emballage, des parfums de grandes marques sous blister, des cartes à collection",
-      "link": "https://www.letemps.ch/economie/la-revente-des-cadeaux-bat-deja-son-plein-au-lendemain-de-noel-une-pratique-en-vogue-face-a-la-baisse-du-pouvoir-d-achat",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "economie",
-        "jeux_video"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 18:30:11 +0100"
-    },
-    {
-      "title": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
-      "summary": "Arrivé au pouvoir en 2017 avec un plan précis pour l’économie française, Emmanuel Macron n’est pas parvenu à inverser l’affaiblissement de la croissance. Bien au contraire, il l’a davantage fragilisée en raison des coûts sociaux et budgétaires de sa politique.",
-      "link": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 18:17:48 +0100"
-    },
-    {
-      "title": "Guerre en Ukraine : Dès la fin de la trêve de Noël, Kiev frappée et sans chauffage, Zelensky appelle à la désescalade",
-      "summary": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce samedi, la reprise des frappes russes a laissé au moins 3.000 immeubles sans chauffage à Kiev et relancé les alertes avant le Nouvel an",
-      "link": "https://www.20minutes.fr/monde/ukraine/4272157-20261226-guerre-ukraine-fin-treve-noel-kiev-frappee-chauffage-zelensky-appelle-desescalade?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 17:13:31 GMT"
-    },
-    {
-      "title": "L’Europe se réarme massivement, mais les PME françaises peuvent-elles suivre?",
-      "summary": "Dans la région française du Grand Est, les PME industrielles cherchent à tirer parti du réarmement européen qui a marqué l’année 2026. Mais accéder aux marchés suppose de répondre aux exigences des grands donneurs d’ordre et d’investir sans toujours avoir de visibilité sur les commandesDans les Ardennes, le groupement Armytec 3D rassemble des entreprises industrielles aux savoir-faire complémentai",
-      "link": "https://www.letemps.ch/monde/france/l-europe-se-rearme-massivement-mais-les-pme-francaises-peuvent-elles-suivre",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 17:28:48 +0100"
-    },
-    {
-      "title": "Irak : Un groupe pro-iranien menace l’ambassade américaine à Bagdad, Téhéran appelle à la « retenue »",
-      "summary": "Bagdad a lancé une vague d’arrestations contre les Kataeb Hezbollah, qui refusent de désarmer et menacent l’ambassade américaine. Le ministre iranien Abbas Araghchi appelle toutes les parties « à la retenue »",
-      "link": "https://www.20minutes.fr/monde/4272153-20261226-irak-groupe-pro-iranien-menace-ambassade-americaine-bagdad-teheran-appelle-retenue?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale",
-        "politique_internationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 16:23:19 GMT"
-    },
-    {
-      "title": "Chaleur extrême et intempéries meurtrières: le phénomène El Niño frappe durement l'Amérique du Sud",
-      "summary": "Des centaines de morts ont été répertoriés depuis plusieurs semaines en Equateur, au Pérou et au Paraguay en raison de pluies diluviennes liées au phénomène El Niño, à l'approche de son pic. Au Brésil, le thermomètre s'est approché des 40 degrésAu moins 17 personnes, selon un bilan publié vendredi, ont péri en Équateur dans des glissements de terrain causés par des pluies diluviennes liées au phén",
-      "link": "https://www.letemps.ch/monde/ameriques/chaleur-extreme-et-intemperies-meurtrieres-le-phenomene-el-nino-frappe-durement-l-amerique-du-sud",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale",
-        "politique_internationale",
-        "geopolitique",
-        "environnement_climat"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 17:10:02 +0100"
     },
     {
       "title": "Renouveau: ouvrir un nouveau chapitre",
@@ -1351,30 +1463,6 @@
       "pubDate": "Sat, 26 Dec 2026 15:56:10 +0000"
     },
     {
-      "title": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth qui suspend ses vols",
-      "summary": "Après une courte trêve, la contestation du Hezbollah contre le gouvernement libanais a repris ce samedi",
-      "link": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 15:49:35 GMT"
-    },
-    {
-      "title": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
-      "summary": "L'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devant la plus haute juridiction du pays l'affaire de saisie d'explosifs leur appartenant.",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 15:36:22 GMT"
-    },
-    {
       "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
       "summary": "At least four people have been killed and 25 injured across Ukraine since the first of three holiday ceasefires ended, local authorities said.",
       "link": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
@@ -1385,54 +1473,6 @@
         "geopolitique"
       ],
       "pubDate": "Sat, 26 Dec 2026 15:30:00 +0000"
-    },
-    {
-      "title": "La Suisse ne doit pas céder au chantage de Trump et des pharmas",
-      "summary": "OPINION. Le rapport du groupe de travail réunissant la Confédération et l’industrie pharmaceutique, rendu public le 11 décembre, recommande une hausse du prix des nouveaux médicaments en Suisse, du fait de la nouvelle politique de tarification aux Etats-Unis. Ce serait une grave erreur, écrit Patrick Durisch, spécialiste de la politique de santé pour Public EyeParmi les 60 mesures préconisées par ",
-      "link": "https://www.letemps.ch/opinions/la-suisse-ne-doit-pas-ceder-au-chantage-de-trump-et-des-pharmas",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 16:02:14 +0100"
-    },
-    {
-      "title": "ALM ROUND-UP : Du 21 au 25 décembre 2026",
-      "summary": "Lundi, Aujourd’hui Le Maroc examine les nouveaux métiers mondiaux du Maroc et l’objectif touristique de 2027. Mardi, le journal enquête sur les alternatives au soufre et revient sur la participation de Tanger Med dans Marsa Maroc. Mercredi, le bilan de la Sûreté nationale côtoie les transformations de l’agriculture. Jeudi, place aux opérations en devises à [&#8230;]",
-      "link": "https://aujourdhui.ma/videos/alm-round-up-du-21-au-25-decembre-2026",
-      "source": "Aujourd'hui le Maroc",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 13:08:30 +0000"
-    },
-    {
-      "title": "Les luttes sociales et écologiques des ouvriers de la donnée",
-      "summary": "Comment se battre contre l’exploitation des travailleurs et des terres par les géants du numérique? Discussion entre des activistes kényan et chilien et le sociologue Antonio Casilli.",
-      "link": "https://www.mediapart.fr/journal/culture-et-idees/261226/les-luttes-sociales-et-ecologiques-des-ouvriers-de-la-donnee",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 14:01:31 +0100"
-    },
-    {
-      "title": "Plutôt «GTA VI» ou «Orbitals»?: notre sélection des meilleurs jeux vidéo de 2026",
-      "summary": "Envie de profiter des vacances de fin d’année pour découvrir un nouveau jeu vidéo? «Le Temps» vous propose sa sélection des meilleurs titres de 2026, pour jouer seul ou à plusieursUne année tumultueuse s’achève pour l’industrie du jeu vidéo. Et malgré les vagues de licenciements toujours aussi nombreuses, chaque mois a été l’occasion de voir apparaître des dizaines de jeux de qualité. Voici donc q",
-      "link": "https://www.letemps.ch/cyber/jeux-video/plutot-gta-vi-ou-orbitals-notre-selection-des-meilleurs-jeux-video-de-2026",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "jeux_video"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 13:41:29 +0100"
     },
     {
       "title": "MUSIQUE: Berklee à Essaouira, le gnaoui au-delà des frontières musicales",
@@ -1447,32 +1487,6 @@
       "pubDate": "Sat, 26 Dec 2026 12:35:31 +0000"
     },
     {
-      "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-      "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemakingWe are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list. Politicians will collect gongs for being loyal and possibly never having done anything worthy of notice. Career civil servants will be honoured for being career ",
-      "link": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 12:00:22 GMT"
-    },
-    {
-      "title": "«Maintenant que la guerre est terminée, je veux reconstruire notre patrimoine plutôt que d’aller travailler à l’étranger»: A Alep, le retour des savoir-faire",
-      "summary": "Dévasté par la guerre puis endommagé par le séisme de 2023, Beit Wakil, joyau de l’architecture ottomane, retrouve peu à peu sa splendeur. Sur le chantier, de jeunes Syriens réapprennent des gestes artisanaux que le conflit avait presque effacésLe bruit sourd et aigu du métal frappant la pierre résonne dans le quartier de Jdeideh, à proximité de la vieille ville d’Alep, en Syrie. Derrière un haut ",
-      "link": "https://www.letemps.ch/monde/moyenorient/maintenant-que-la-guerre-est-terminee-je-veux-reconstruire-notre-patrimoine-plutot-que-d-aller-travailler-a-l-etranger-a-alep-le-retour-des-savoir-faire",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 12:39:41 +0100"
-    },
-    {
       "title": "M-AUTOMOTIV. Badr rochdi: “L’expérience client est une priorité stratégique pour nous”",
       "summary": "En se dotant d’une Direction Expérience Client et de ressources spécifiquement dédiées à la satisfaction de ses clients, M-AUTOMOTIV a fait un choix stratégique dans le secteur de la distribution automobile. \nThe post M-AUTOMOTIV. Badr rochdi: “L’expérience client est une priorité stratégique pour nous” appeared first on LesEco.ma.",
       "link": "https://leseco.ma/business/m-automotiv-badr-rochdi-lexperience-client-est-une-priorite-strategique-pour-nous.html",
@@ -1483,54 +1497,6 @@
         "politique_internationale"
       ],
       "pubDate": "Sat, 26 Dec 2026 11:31:25 +0000"
-    },
-    {
-      "title": "Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Volodymyr Zelensky",
-      "summary": "La Russie a repris ses frappes sur Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité et l'eau » selon les autorités ukrainiennes. Moscou se prépare à mener de nouvelles frappes ces prochains jours, selon les renseignements ukrainiens.",
-      "link": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 11:09:25 GMT"
-    },
-    {
-      "title": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
-      "summary": "Disponible gratuitement sur Arte.tv, « North and South », minisérie de la BBC adaptée du roman d’Elizabeth Gaskell, n’a rien perdu de son charme vingt-deux ans après sa première diffusion. La romance idéale pour les vacances de Noël",
-      "link": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 09:57:36 GMT"
-    },
-    {
-      "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-      "summary": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there was no indication it was a targeted attack on Finland.",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-      "source": "The Washington Post",
-      "lang": "en",
-      "country": "États-Unis",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 09:02:06 +0000"
-    },
-    {
-      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
-      "summary": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to surviveIn October this year, I enrolled as a student at the Islamic University of Gaza. I registered for my course in electrical engineering in a tent erected in the rubble of the town of al-Mawasi. I lived in Nuseirat, in the middle area of Gaza. I had be",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 07:00:16 GMT"
     },
     {
       "title": "De la mémoire à la transmission L’héritage : Lyoussi",
@@ -1557,46 +1523,6 @@
       "pubDate": "Fri, 25 Dec 2026 22:17:05 +0000"
     },
     {
-      "title": "La Chine promet de riposter face au «chaos» des restrictions américaines sur les puces",
-      "summary": "Ces restrictions pourraient venir raviver les tensions entre les deux premières économies mondiales.",
-      "link": "https://www.ledevoir.com/economie/techno/1034873/chine-promet-riposter-face-chaos-restrictions-americaines-puces",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "geopolitique",
-        "economie"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 12:57:14 -0500"
-    },
-    {
-      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live byReflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Onc",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "ia_tech",
-        "culture"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 17:30:01 GMT"
-    },
-    {
-      "title": "King Charles warns technology must not overtake ‘light of humanity within us’",
-      "summary": "The king used his annual Christmas speech to express concern for the role of humans amid technological advances.",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
-      "source": "The Washington Post",
-      "lang": "en",
-      "country": "États-Unis",
-      "themes": [
-        "geopolitique",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 17:06:53 +0000"
-    },
-    {
       "title": "Fès: l’artisanat au service de la réinsertion des condamnés aux peines alternatives",
       "summary": "La direction régionale de l’Artisanat et de l’Économie sociale et solidaire de Fès-Meknès et la prison locale de Ras El Ma ont conclu une convention de partenariat visant à favoriser l’insertion professionnelle des personnes condamnées aux peines alternatives.\nThe post Fès: l’artisanat au service de la réinsertion des condamnés aux peines alternatives appeared first on LesEco.ma.",
       "link": "https://leseco.ma/maroc/fes-lartisanat-au-service-de-la-reinsertion-des-condamnes-aux-peines-alternatives.html",
@@ -1607,151 +1533,6 @@
         "economie"
       ],
       "pubDate": "Fri, 25 Dec 2026 17:00:32 +0000"
-    },
-    {
-      "title": "Pope Leo shares plea to remember suffering children in Christmas speech",
-      "summary": "The American pope, marking his second Christmas as head of the Roman Catholic church, calls on believers to remember the “joy of helping others.”",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/pope-leo-xiv-asks-believers-remember-children-suffering-wars/",
-      "source": "The Washington Post",
-      "lang": "en",
-      "country": "États-Unis",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 16:19:51 +0000"
-    },
-    {
-      "title": "L’engin volant abattu en Finlande « probablement » un missile russe chargé d’explosifs",
-      "summary": "Une « grave et exceptionnelle violation de l’espace aérien », selon la ministre finlandaise des Affaires étrangères.",
-      "link": "https://www.ledevoir.com/monde/europe/1034867/engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 11:09:05 -0500"
-    },
-    {
-      "title": "IPO de Watec: les particuliers rivalisent avec les institutionnels",
-      "summary": "Sursouscrite près de 45 fois, l’introduction en Bourse de Watec a suscité une demande de 35,08 MMDH auprès de 40.902 investisseurs.\nThe post IPO de Watec: les particuliers rivalisent avec les institutionnels appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/ipo-de-watec-les-particuliers-rivalisent-avec-les-institutionnels.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 15:45:11 +0000"
-    },
-    {
-      "title": "Taux américains: le risque d’une erreur de la Fed",
-      "summary": "La persistance des tensions inflationnistes aux États-Unis conforte les anticipations de nouvelles hausses de taux en 2027. Si les grandes banques de Wall Street s’accordent largement sur un resserrement dès janvier, leurs prévisions à fin d’année divergent de 125 points de base.\nThe post Taux américains: le risque d’une erreur de la Fed appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/international/taux-americains-le-risque-dune-erreur-de-la-fed.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "geopolitique",
-        "economie"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 15:41:43 +0000"
-    },
-    {
-      "title": "Emmanuel Bouvier: “Marrakech, une très belle étape pour clôturer ce Dacia Tour”",
-      "summary": "À l’issue de la quatrième et dernière étape du Dacia Tour, organisée à Marrakech, Emmanuel Bouvier, directeur général de Dacia au Maroc, dresse le bilan à chaud de cette tournée consacrée aux leviers de croissance des entreprises.\nThe post Emmanuel Bouvier: “Marrakech, une très belle étape pour clôturer ce Dacia Tour” appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/emmanuel-bouvier-marrakech-une-tres-belle-etape-pour-cloturer-ce-dacia-tour.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 15:20:10 +0000"
-    },
-    {
-      "title": "Bourse de Casablanca: six étudiants distingués lors de la 9e édition du championnat universitaire",
-      "summary": "La 9e édition du Championnat universitaire de la Bourse a livré son verdict. Organisée du 2 novembre au 3 décembre 2026, la compétition a réuni 2.296 étudiants issus de 108 établissements d’enseignement supérieur.\nThe post Bourse de Casablanca: six étudiants distingués lors de la 9e édition du championnat universitaire appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/bourse-de-casablanca-six-etudiants-distingues-lors-de-la-9e-edition-du-championnat-universitaire.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 14:44:40 +0000"
-    },
-    {
-      "title": "Dialogue social: les ministères devront rendre compte de leurs engagements",
-      "summary": "Dans une circulaire adressée aux membres du gouvernement, Fatima Ezzahra El Mansouri demande aux différents départements ministériels de dresser le bilan de leur dialogue social en 2026 et d’établir leur programme de négociations pour 2027.\nThe post Dialogue social: les ministères devront rendre compte de leurs engagements appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/maroc/dialogue-social-les-ministeres-devront-rendre-compte-de-leurs-engagements.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 14:35:33 +0000"
-    },
-    {
-      "title": "Intelligence artificielle: de nouveaux garde-fous pour l’exploitation des données personnelles",
-      "summary": "La Commission nationale de contrôle de la protection des données à caractère personnel a lancé un appel à manifestation d’intérêt consacré aux mécanismes de contrôle des systèmes d’intelligence artificielle exploitant des données personnelles.\nThe post Intelligence artificielle: de nouveaux garde-fous pour l’exploitation des données personnelles appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/intelligence-artificielle-de-nouveaux-garde-fous-pour-lexploitation-des-donnees-personnelles.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 13:47:33 +0000"
-    },
-    {
-      "title": "Le FOMICC 2026 trace les perspectives des industries culturelles et créatives au Maroc",
-      "summary": "Forum La 4ème édition du Forum marocain des industries culturelles et créatives (FOMICC), organisée du 11 au 13 décembre à Rabat par la Fondation HIBA, a réuni près de 2.500 participants autour du développement économique du secteur. L’événement a été marqué par la signature de deux accords de coopération, notamment pour relocaliser les investissements publicitaires [&#8230;]",
-      "link": "https://aujourdhui.ma/lifestyle/le-fomicc-2026-trace-les-perspectives-des-industries-culturelles-et-creatives-au-maroc",
-      "source": "Aujourd'hui le Maroc",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 25 Dec 2026 11:40:22 +0000"
-    },
-    {
-      "title": "Les musiciens d’Angine de Poitrine remisent leurs costumes, mais pas pour longtemps",
-      "summary": "Le phénomène a donné 130 concerts dans une soixantaine de villes sur 3 continents en 2026.",
-      "link": "https://www.ledevoir.com/culture/musique/1034831/musiciens-angine-poitrine-remisent-costumes-mais-pas-longtemps",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 24 Dec 2026 12:03:20 -0500"
-    },
-    {
-      "title": "Parler d’immigration sans hausser le ton",
-      "summary": "Comment voir clair dans le dossier des travailleurs étrangers et les promesses du nouveau gouvernement péquiste.",
-      "link": "https://www.ledevoir.com/actualites/immigration/1034699/parler-immigration-hausser-ton",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "title": "Vin et musique (III): destruction, renaissance et découvertes",
-      "summary": "Troisième acte de nos rencontres annuelles avec la musicienne devenue sommelière, Michelle Bouffard.",
-      "link": "https://www.ledevoir.com/culture/musique/1034288/vin-musique-iii-destruction-renaissance-decouvertes",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500"
     },
     {
       "title": "Arts plastiques : Hachimi Idrissi réinvente son univers pictural",
@@ -1886,18 +1667,6 @@
       "pubDate": "Fri, 18 Dec 2026 16:05:37 +0000"
     },
     {
-      "title": "De 300 à 400 morts russes par jour : quel est le véritable bilan humain de la guerre en Ukraine ?",
-      "summary": "&lt;strong&gt;INFOGRAPHIE&lt;/strong&gt; - Deux groupes de hackers biélorusses et ukrainiens ont piraté l’agence nationale des statistiques, Rosstat, et eu accès au registre civil des décès des citoyens depuis 2021. Les pertes russes en Ukraine dépasseraient celles des conflits en Afghanistan et en Tchétchénie réunis.",
-      "link": "https://www.lefigaro.fr/fig-data/de-300-a-400-morts-russes-par-jour-quel-est-le-veritable-bilan-humain-de-la-guerre-en-ukraine-20261218/",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 18 Dec 2026 14:30:31 +0100"
-    },
-    {
       "title": "G20 de Miami : Le monde à l’heure des rapports de force",
       "summary": "Réunis les 14 et 15 décembre en Floride, sous la présidence de Donald Trump, les dirigeants des principales économies mondiales abordent les grands défis économiques et technologiques dans un climat de fortes tensions géopolitiques. Entre ambitions américaines, rivalités de puissance et fractures diplomatiques, ce sommet met à l’épreuve la capacité du multilatéralisme à produire des [&#8230;]",
       "link": "https://lecanardlibere.ma/le-migrateur/g20-de-miami-le-monde-a-lheure-des-rapports-de-force/",
@@ -1911,30 +1680,6 @@
         "environnement_climat"
       ],
       "pubDate": "Thu, 17 Dec 2026 14:16:37 +0000"
-    },
-    {
-      "title": "Israël : Gadi Eisenkot, le pari du changement après l’ère Netanyahu",
-      "summary": "L’arrivée de Gadi Eisenkot à la tête du gouvernement israélien ouvre une nouvelle séquence politique. Mais entre promesses de réconciliation, impératifs sécuritaires et pressions de la coalition, le nouveau Premier ministre devra démontrer que le changement de visage peut aussi devenir un changement de cap. Laila Lamrani Le 10 décembre 2026, la Knesset a porté [&#8230;]",
-      "link": "https://lecanardlibere.ma/le-migrateur/israel-gadi-eisenkot-le-pari-du-changement-apres-lere-netanyahu/",
-      "source": "Le Canard Libéré",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 17 Dec 2026 14:00:24 +0000"
-    },
-    {
-      "title": "Comment trouver du travail à l’ère de l’IA ? Notre palmarès des métiers refuges face aux algorithmes",
-      "summary": "EXCLUSIF - Comment s’orienter à l’heure où l’intelligence artificielle rebat les cartes du marché du travail ? Découvrez notre classement des emplois les moins susceptibles d’être remplacés par la machine, leurs salaires, et les conseils d’experts pour s’orienter.",
-      "link": "https://www.lefigaro.fr/vie-professionnelle/comment-trouver-du-travail-a-l-ere-de-l-ia-notre-palmares-des-metiers-refuges-face-aux-algorithmes-20261020",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Tue, 15 Dec 2026 15:56:32 +0100"
     },
     {
       "title": "The War Room newsletter: Songs of war",
@@ -2217,40 +1962,65 @@
       "pubDate": "Thu, 27 Feb 2020 08:27:18 +0200"
     },
     {
-      "title": "HelloFresh victime d'une cyberattaque: des données clients compromises",
-      "summary": "Des pirates informatiques ont réussi à s’introduire dans les systèmes de données de HelloFresh, volant des informations à plusieurs clients.",
-      "link": "https://www.journaldemontreal.com/2026/12/26/hellofresh-victime-dune-cyberattaque-des-donnees-clients-compromises",
-      "source": "Journal de Montréal",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 09:16:32 EST"
-    },
-    {
-      "title": "Reprise des frappes russes: des milliers d'immeubles sans chauffage à Kyïv",
-      "summary": "Des milliers d'immeubles de Kyïv se retrouvent sans chauffage après la reprise des frappes russes sur l'Ukraine dès la fin du cessez-le-feu de Noël.",
-      "link": "https://www.journaldemontreal.com/2026/12/26/reprise-des-frappes-russes-des-milliers-dimmeubles-sans-chauffage-a-kyiv",
-      "source": "Journal de Montréal",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Sat, 26 Dec 2026 09:05:10 EST"
-    },
-    {
-      "title": "Milei prédit la « fin inévitable » de l’inflation en Argentine",
-      "summary": "Le président Javier Milei a prédit la « fin inévitable » de l’inflation en Argentine dans un message de Noël.",
-      "link": "https://www.journaldemontreal.com/2026/12/25/milei-predit-la--fin-inevitable--de-linflation-en-argentine",
+      "title": "Trump qualifie la Fed d'«ennemi» pire que la Russie ou la Chine",
+      "summary": "Donald Trump a estimé dimanche que la banque centrale américaine, la Fed, représentait «le plus grand et le plus dangereux ennemi» des États-Unis.",
+      "link": "https://www.journaldemontreal.com/2026/12/27/trump-qualifie-la-fed-dennemi-pire-que-la-russie-ou-la-chine",
       "source": "Journal de Montréal",
       "lang": "fr",
       "country": "Canada",
       "themes": [
         "economie"
       ],
-      "pubDate": "Fri, 25 Dec 2026 17:46:24 EST"
+      "pubDate": "Sun, 27 Dec 2026 19:47:53 EST"
+    },
+    {
+      "title": "«Avengers: Doomsday» écrase la concurrence au box-office nord-américain",
+      "summary": "Le film «Avengers : Doomsday» a écrasé la concurrence au box-office nord-américain, engrangeant 118 millions de dollars pendant le week-end de Noël",
+      "link": "https://www.journaldemontreal.com/2026/12/27/avengers-doomsday-ecrase-la-concurrence-au-box-office-nord-americain",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 16:12:00 EST"
+    },
+    {
+      "title": "Arnold Schwarzenegger déplore la superficialité de Noël",
+      "summary": "L'acteur de Terminator et de La Course au jouet déplore que certaines personnes ne prennent pas le temps de faire leurs cadeaux de Noël.",
+      "link": "https://www.journaldemontreal.com/2026/12/27/arnold-schwarzenegger-deplore-la-superficialite-de-noel",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 14:26:29 EST"
+    },
+    {
+      "title": "Des monuments religieux d’une église de Saint-Léonard vandalisés",
+      "summary": "La police de Montréal enquête sur des vols de statues survenus en décembre à l’église Notre-Dame-du-Mont-Carmel, à Saint-Léonard.",
+      "link": "https://www.journaldemontreal.com/2026/12/26/des-monuments-religieux-de-saint-leonard-gravement-vandalise",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sat, 26 Dec 2026 16:30:49 EST"
+    },
+    {
+      "title": "Haïti: deux anciens présidents et la veuve d'un ex-président assassiné écartés de la course présidentielle",
+      "summary": "En Haïti, deux anciens présidents, Michel Martelly et Jocelerme Privert ont vu leurs candidatures à l'élection présidentielle de 2027 rejetées.",
+      "link": "https://www.journaldemontreal.com/2026/12/27/haiti-deux-anciens-presidents-et-la-veuve-dun-ex-president-assassine-ecartes-de-la-course-presidentielle",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sun, 27 Dec 2026 21:23:40 EST"
     }
   ]
 }
