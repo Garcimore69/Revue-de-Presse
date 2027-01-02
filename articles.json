@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:20:07.622877+00:00",
+  "generated_at": "2027-01-02T11:52:24.141049+00:00",
   "themes": {
     "politique_nationale": "Politique nationale",
     "politique_internationale": "Politique internationale",
@@ -12,9 +12,193 @@
   },
   "articles": [
     {
-      "title": "Bernard Quintin après les incidents lors du Nouvel An : « J’attends la plus grande sévérité de la part des autorités judiciaires »",
-      "summary": "Bernard Quintin après les incidents lors du Nouvel An : « J’attends la plus grande sévérité de la part des autorités judiciaires »\n\n\t\n  \n  Le ministre de l’Intérieur au Heysel avec un policier, lors du réveillon. - Belga  \n\n\tLe ministre de l’Intérieur et de la Sécurité, Bernard Quintin (MR), s’est félicité vendredi que la nuit de la Saint Sylvestre a été, dans l’ensemble du pays, nettement plus ca",
-      "link": "http://www.lesoir.be/791197/article/2027-01-01/bernard-quintin-apres-les-incidents-lors-du-nouvel-jattends-la-plus-grande",
+      "title": "EN DIRECT - Guerre au Moyen-Orient : Israël dit mener des frappes «de grande ampleur» sur le site d’enrichissement d’uranium de Natanz en Iran",
+      "summary": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite.",
+      "link": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:49:02 +0100"
+    },
+    {
+      "title": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
+      "summary": "The US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
+      "link": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:39:03 GMT"
+    },
+    {
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+      "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is availableFull report: US and Israel launch airstrikes against IranAnalysis: Trump lashes out with madness and fireWhat we know so far about the latest strikesIncoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Ru",
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:38:04 GMT"
+    },
+    {
+      "title": "«Appel à la désescalade» : la communauté internationale condamne fermement la reprise des hostilités au Moyen-Orient",
+      "summary": "Alors que les États-Unis et Israël ont lancé dans la nuit de vendredi à samedi des frappes conjointes contre l’Iran, entraînant des représailles dans toute la région, la communauté internationale s’inquiète de l’escalade militaire et appelle à la résolution du conflit par la voie diplomatique.",
+      "link": "https://www.lefigaro.fr/international/appel-a-la-desescalade-la-communaute-internationale-condamne-fermement-la-reprise-des-hostilites-au-moyen-orient-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:36:25 +0100"
+    },
+    {
+      "title": "Is it safe to travel to Dubai? Latest Middle East advice after Trump strikes Iran",
+      "summary": "Several flights have been cancelled and airspace has been closed amid renewed tensions",
+      "link": "https://www.independent.co.uk/travel/news-and-advice/emirates-dubai-flights-fcdo-travel-advice-b3111253.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:34:44 GMT"
+    },
+    {
+      "title": "En Israël, Gadi Eisenkot un général aux commandes contre l’Iran",
+      "summary": "L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois.",
+      "link": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:33:35 +0100"
+    },
+    {
+      "title": "La fille cachée de Clint Eastwood sort du silence après le décès de l’acteur",
+      "summary": "La fille cachée de Clint Eastwood sort du silence après le décès de l’acteur\n\n\t\n  \n  BelgaImage.  \n\n\tLaurie Murray, première enfant de l’acteur américain Clint Eastwood, a rendu hommage à son père dans l’émission « Inside Edition ». L’acteur et réalisateur américain est décédé le 22 décembre dernier à l’âge de 96 ans.\n  \n\n\n\n        \n    \n    \nAu cours de son passage dans « Inside Edition », elle a",
+      "link": "http://www.lesoir.be/791318/article/2027-01-02/la-fille-cachee-de-clint-eastwood-sort-du-silence-apres-le-deces-de-lacteur",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:33:32 +0000"
+    },
+    {
+      "title": "DANS L’UNIVERS DE… Anne Jacobs, l’art des grandes sagas",
+      "summary": "Des dynasties industrielles aux demeures chargées de souvenirs, des fortunes familiales menacées aux femmes déterminées à s’affranchir des conventions de leur époque, la romancière allemande Anne Jacobs fait de la grande Histoire la toile de fond de destins intimes.\nThe post DANS L’UNIVERS DE&#8230; Anne Jacobs, l’art des grandes sagas appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/culture/dans-lunivers-de-anne-jacobs-lart-des-grandes-sagas.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:30:55 +0000"
+    },
+    {
+      "title": "Au Kenya, Neremy vend ses poulets sur WhatsApp",
+      "summary": "Neremy Mboya ne peut plus se passer de son smartphone. Comme elle, des milliers d’agriculteurs kényans se servent d’outils numériques pour vendre, apprendre et partager leurs pratiques. Une transformation radicale qui modifie aussi bien le crédit que l’adaptation au climat et les inégalités de genre, observe “Daily Nation”.",
+      "link": "https://www.courrierinternational.com/article/agriculture-au-kenya-neremy-vend-ses-poulets-sur-whatsapp_285176",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "environnement_climat",
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:30:08 +0100"
+    },
+    {
+      "title": "Trump is setting fire to the Middle East with the sweaty delight of an arsonist",
+      "summary": "Trump is a lame duck president from next week and he’s making sure that Congress is too busy trying to control his conflicts than impeach him Sam Kiley, World affairs editor, explains",
+      "link": "https://www.independent.co.uk/news/world/middle-east/trump-iran-war-israel-congress-senate-b3111280.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:27:54 GMT"
+    },
+    {
+      "title": "Trump strikes Iran: Three scenarios for what happens next",
+      "summary": "Donald Trump’s latest strikes marked a major escalation in the conflict after months of stalemate",
+      "link": "https://www.independent.co.uk/news/world/middle-east/trump-iran-strikes-regime-change-war-b3111276.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:25:57 GMT"
+    },
+    {
+      "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
+      "summary": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle compte notamment sur l’arme de la résolution contraignante pour empêcher le président d’attaquer de nouveau Cuba, et pour mettre fin à la guerre au Moyen-Orient. Une volonté réaffirmée après l’attaque menée en Iran avec Israël, dans la nuit du 1er au 2 j",
+      "link": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062_1",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:08:35 +0100"
+    },
+    {
+      "title": "Saison oléicole 2026-2027 : un recul de 40 % sur fond de hausse des coûts de production",
+      "summary": "Les exc&#233;dents du Fonds de Promotion de l&#8217;Huile d&#8217;Olive Conditionn&#233;e ont atteint pr&#232;s de 594 millions de dinars sur la p&#233;riode 2019-2025. C&#8217;est ce qu&#8217;a r&#233;v&#233;l&#233; Fathi Ben Khalifa, conseiller &#233;conomique et porte-parole de l&#8217;Union Tunisienne de l&#8217;Agriculture et de la P&#234;che (Utap), lors de son intervention,&#160; sur les on",
+      "link": "https://www.lapresse.tn/2027/01/02/saison-oleicole-2026-2027-un-recul-de-40-sur-fond-de-hausse-des-couts-de-production/",
+      "source": "La Presse (Tunisie)",
+      "lang": "fr",
+      "country": "Tunisie",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:07:08 +0000"
+    },
+    {
+      "title": "Roman: quand une journée raconte toute une vie",
+      "summary": "À l’heure où une année s’achève et qu’une autre s’apprête à commencer, intéressons-nous à ces écrivains qui ont choisi de resserrer le temps.\nThe post Roman: quand une journée raconte toute une vie appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/culture/roman-quand-une-journee-raconte-toute-une-vie.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:06:37 +0000"
+    },
+    {
+      "title": "Guerre au Moyen-Orient - QatarEnergy suspend toutes ses opérations portuaires \"jusqu'à nouvel ordre\"",
+      "summary": "Guerre au Moyen-Orient - QatarEnergy suspend toutes ses opérations portuaires \"jusqu'à nouvel ordre\"\n\n\tTous les navires, y compris les pétroliers et les méthaniers, ont reçu l'ordre de quitter \"immédiatement\" les ports de Ras Laffan et de Mesaieed, a précisé le groupe dans un communiqué.   Il a indiqué réagir à \"la menace directe\" pesant sur les ports de la région. \"La sécurité et la sûreté de nos",
+      "link": "http://www.lesoir.be/791315/article/2027-01-02/guerre-au-moyen-orient-qatarenergy-suspend-toutes-ses-operations-portuaires",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:06:26 +0000"
+    },
+    {
+      "title": "« Le régime iranien exporte la terreur bien au-delà de ses frontières » : Maxime Prévot réagit aux frappes en Iran",
+      "summary": "« Le régime iranien exporte la terreur bien au-delà de ses frontières » : Maxime Prévot réagit aux frappes en Iran\n\n\t\n  \n  Illustration. - BELGA.  \n\n\tLa reprise des hostilités entre les Etats-Unis et l’Iran représente une escalade militaire qui demande une réponse coordonnée de la communauté internationale, réagit samedi matin le ministre belge des Affaires étrangères, Maxime Prévot.\n  \n\n\n\n       ",
+      "link": "http://www.lesoir.be/791314/article/2027-01-02/le-regime-iranien-exporte-la-terreur-bien-au-dela-de-ses-frontieres-maxime",
       "source": "Le Soir",
       "lang": "fr",
       "country": "Belgique",
@@ -22,7 +206,1417 @@
         "politique_nationale",
         "geopolitique"
       ],
-      "pubDate": "Fri, 01 Jan 2027 13:16:33 +0000"
+      "pubDate": "Sat, 02 Jan 2027 11:04:50 +0000"
+    },
+    {
+      "title": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends",
+      "summary": "Moscow and Kyiv accuse each other of violating truce thousands of ‌times",
+      "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-casualties-truce-b3111286.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:03:28 GMT"
+    },
+    {
+      "title": "Irak : l’ambassade de Tunisie appelle les ressortissants tunisiens à la vigilance",
+      "summary": "L&#8217;ambassade de Tunisie &#224; Bagdad a appel&#233;, samedi 2 janvier 2027, les ressortissants tunisiens &#233;tablis en Irak &#224; observer la plus grande vigilance, face &#224; l&#8217;escalade militaire et &#224; l&#8217;&#233;volution rapide de la situation s&#233;curitaire dans la r&#233;gion. Dans un communiqu&#233; publi&#233; sur sa page officielle, la repr&#233;sentation diplomatiqu",
+      "link": "https://www.lapresse.tn/2027/01/02/irak-lambassade-de-tunisie-appelle-les-ressortissants-tunisiens-a-la-vigilance/",
+      "source": "La Presse (Tunisie)",
+      "lang": "fr",
+      "country": "Tunisie",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:03:01 +0000"
+    },
+    {
+      "title": "Jack O’Connell on fatherhood: ‘It punctured this reserve of endless love’",
+      "summary": "British actor, who stars in Danny Boyle’s new film ‘Ink’, says holding his daughter for the first time was a ‘spiritual’ experience",
+      "link": "https://www.independent.co.uk/arts-entertainment/films/news/jack-oconnell-daughter-girlfriend-ink-film-release-date-b3111285.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:01:27 GMT"
+    },
+    {
+      "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+      "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon saysWhen Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the US’s laws. Instead, the 119th Congress concluded two years later with a stark rebuke of the president and a trail of unmet",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:00:47 GMT"
+    },
+    {
+      "title": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+      "summary": "« Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens », a insisté le ministre de l’intérieur.",
+      "link": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:00:36 +0100"
+    },
+    {
+      "title": "Testé pour vous : Motorola Moto Watch Ultra",
+      "summary": "Testé pour vous : Motorola Moto Watch Ultra\n\n\t\n  \n    \n\n\tActive dans les montres connectées depuis 2014, Motorola avait tourné le dos à Wear OS, le système de Google, en 2021. Elle le jugeait trop lent, trop gourmand et trop coûteux et lui préférait son propre logiciel, taillé pour des modèles abordables axés sur le sport et la santé. Mais Wear OS a mûri et, ces derniers mois, la marque y est reve",
+      "link": "http://www.lesoir.be/791312/article/2027-01-02/teste-pour-vous-motorola-moto-watch-ultra",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:00:21 +0000"
+    },
+    {
+      "title": "Au sein de l’empire Castel, les différentes branches de la famille se déchirent désormais",
+      "summary": "INFO LE FIGARO - Deux des cinq branches familiales ont obtenu que la fille du fondateur, Romy Castel ne puisse plus agir, pour le moment, pour se défaire du directeur général. Un épisode de plus dans un conflit dantesque chez le géant mondial de la bière.",
+      "link": "https://www.lefigaro.fr/societes/au-sein-de-l-empire-castel-les-differentes-branches-de-la-famille-se-dechirent-desormais-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 12:00:00 +0100"
+    },
+    {
+      "title": "ATP Hong Kong : Zizou Bergs connaît son premier adversaire de la saison 2027",
+      "summary": "ATP Hong Kong : Zizou Bergs connaît son premier adversaire de la saison 2027\n\n\t\n  \n  BELGA  \n\n\tZizou Bergs lancera sa saison 2027 par un duel contre le Russe Roman Safiullin au premier tour du tournoi de tennis ATP 250 de Hong Kong, épreuve sur surface dure, qui débute lundi. Bergs, 44e mondial, n’a jamais rencontré Safiullin, 29 ans et 74e mondial, sur le circuit.En cas de qualification pour le d",
+      "link": "http://www.lesoir.be/791311/article/2027-01-02/atp-hong-kong-zizou-bergs-connait-son-premier-adversaire-de-la-saison-2027",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:57:51 +0000"
+    },
+    {
+      "title": "Iran : une guerre illégale dont tout le monde sortira perdant",
+      "summary": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l’Iran le 1er janvier. Téhéran a riposté et ciblé les monarchies du Golfe. Le régime des mollahs pourrait aussi activer le Hezbollah et c’est le Liban, une nouvelle fois, qui en paierait le prix, écrit Anthony Samrani dans “l’Orient-le-Jour”.  Il dénonce l’absence de statégie de Donald Trump qui prend le risque d’une extension régional",
+      "link": "https://www.courrierinternational.com/article/vu-du-liban-iran-une-guerre-illegale-dont-tout-le-monde-sortira-perdant_299346",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:57:26 +0100"
+    },
+    {
+      "title": "Rochdi Bernoussi: “Un musée ne se résume ni à un bâtiment ni à une collection”",
+      "summary": "Que nous racontent les monnaies que les livres d’histoire nous disent moins ? Comment faire vivre un patrimoine, transmettre des savoirs et donner au public l’envie de fréquenter les musées ? À l’heure où Bank Al-Maghrib redessine sa présence muséale, Rochdi Bernoussi, directeur du Département Musées, nous invite à explorer les coulisses de ses collections, les métiers du patrimoine et les mutatio",
+      "link": "https://leseco.ma/culture/rochdi-bernoussi-un-musee-ne-se-resume-ni-a-un-batiment-ni-a-une-collection.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:44:12 +0000"
+    },
+    {
+      "title": "« Star Academy » : qui sont les invités du prime des 25 ans ?",
+      "summary": "« Star Academy » : qui sont les invités du prime des 25 ans ?\n\n\t\n  \n  TF1.  \n\n\tDes anciens candidats à chaque date de la tournée, un concert exceptionnel avec d’anciens élèves emblématiques, un « prime » spécial gagnants en novembre (et ils étaient tous là) et ce n’est pas fini, car à la « Star Academy », les anniversaires ça se fête et ça se refête, note La Voix du Nord.\n  \n\n\n\n        \n    \n    \n",
+      "link": "http://www.lesoir.be/791310/article/2027-01-02/star-academy-qui-sont-les-invites-du-prime-des-25-ans",
+      "source": "Le Soir",
+      "lang": "fr",
+      "country": "Belgique",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:39:02 +0000"
+    },
+    {
+      "title": "Podcast – «La coparentalité, c’est comme l’Union européenne: un superbe projet mais beaucoup de travail!»: Deux papas, deux mamans, une seule famille extraordinaire",
+      "summary": "Il y a 1000 façons de faire famille, et celle qu’ont choisie Holta et Delphine bouscule les normes sociétales. Désireuses de devenir mères, elles ont décidé de s’associer à un couple d’hommes gays pour avoir et élever ensemble un enfant. Elles racontent ce choix au micro de «Brise Glace»Comme n’importe quel couple, Holta et Delphine s’aiment et rêvent de fonder une famille. Mais là où certaines fe",
+      "link": "https://www.letemps.ch/podcasts/podcast-la-coparentalite-c-est-comme-l-union-europeenne-un-superbe-projet-mais-beaucoup-de-travail-deux-papas-deux-mamans-une-seule-famille-extraordinaire",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:34:50 +0100"
+    },
+    {
+      "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+      "summary": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
+      "link": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:34:02 +0100"
+    },
+    {
+      "title": "Use of ‘mother of all bombs’ marks turning point in Iran war",
+      "summary": "The GBU-43 is the most powerful non-nuclear bomb in the US military arsenal",
+      "link": "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:33:21 GMT"
+    },
+    {
+      "title": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+      "summary": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS, spécialiste du traitement automatique des langues, dans une tribune au « Monde ».",
+      "link": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:30:03 +0100"
+    },
+    {
+      "title": "Bank Al-Maghrib: huit décennies à collectionner l’histoire",
+      "summary": "On connaît Bank Al-Maghrib pour ses réserves, ses décisions de politique monétaire et son rôle dans l’économie nationale. Beaucoup moins pour les trésors qu’elle conserve.\nThe post Bank Al-Maghrib: huit décennies à collectionner l’histoire appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/culture/bank-al-maghrib-huit-decennies-a-collectionner-lhistoire.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:21:42 +0000"
+    },
+    {
+      "title": "Man jailed for Starmer arson plot deported from Britain",
+      "summary": "Roman Lavrynovych acted on orders from a shadowy figure known as ‘El Money’",
+      "link": "https://www.independent.co.uk/news/uk/crime/keir-starmer-arson-roman-lavrynovych-b3111272.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:20:43 GMT"
+    },
+    {
+      "title": "Mort du footballeur Steve Stacey, premier professionnel d'origine noire américaine au Royaume-Uni",
+      "summary": "La presse britannique a appris, en fin de semaine, le décès de l'ancien footballeur professionnel anglais Steve Stacey, le 24 décembre dernier en Australie où il s'était établi de longue date. Fils d'un G.I., ce « Brown Baby » de la Seconde Guerre mondiale avait été le premier joueur d'origine noire américaine à pouvoir intégrer les ligues professionnelles outre-Manche.",
+      "link": "https://www.rfi.fr/fr/sports/20270102-mort-du-footballeur-steve-stacey-premier-professionnel-d-origine-noire-am%C3%A9ricaine-au-royaume-uni",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:15:49 GMT"
+    },
+    {
+      "title": "Pointé du doigt par le manager général des Warriors, Kristaps Porzingis, transféré chez les Wizards, lui a répondu",
+      "summary": "Vivement critiqué pour sa longue absence par Mike Dunleavy Jr., manager général des Golden State Warriors, Kristaps Porzingis, tout juste transféré chez les Wizards, lui a adressé une réponse sur le réseau social X, rappelant que son état de santé ne lui permettait pas de jouer.",
+      "link": "https://www.lequipe.fr/Basket/Actualites/Pointe-du-doigt-par-le-manager-general-des-warriors-kristaps-porzingis-transfere-chez-les-wizards-lui-a-repondu/1754250#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 11:14:05 +0100"
+    },
+    {
+      "title": "Middle East flights cancelled amid renewed conflict",
+      "summary": "",
+      "link": "https://www.independent.co.uk/bulletin/news/flights-to-middle-east-doha-b3111268.html",
+      "source": "The Independent",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:05:54 GMT"
+    },
+    {
+      "title": "‘When they speak Inuktitut, it’s hard not to be moved’: why North of North is the pride of the Arctic",
+      "summary": "As well as making its Indigenous heroine a star, the Netflix sitcom set in northernmost part of Canada has made Inuit people feel seenWhen Anna Lambe was growing up in the remote Canadian Arctic, she could not see herself reflected in popular culture.Indigenous representation was so lacking that she, an Inuk child, could only turn to Dora the Explorer, the seven-year-old Latina cartoon character. ",
+      "link": "https://www.theguardian.com/world/2027/jan/02/north-of-north-pride-arctic-canada-indigenous-inuit",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:47 GMT"
+    },
+    {
+      "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+      "summary": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in regionIn the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the country’s national electricity grid, the only sources of light are candles, kerosene lamps and the short-lived beams from battery-powered torches.At a salon run by Co",
+      "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:46 GMT"
+    },
+    {
+      "title": "Lyricist Bernie Taupin: ‘After surviving my youth, nothing scares me about ageing’",
+      "summary": "The Elton John collaborator on being saved from drowning, X-ray vision, and splitting his pants in front of Princess MargaretBorn in Lincolnshire, Bernie Taupin, 76, began collaborating with Elton John in 1967. Their long partnership produced hits such as Tiny Dancer, Candle in the Wind and I’m Still Standing, and their accolades include the 2020 Academy Award for Best Original Song for (I’m Gonna",
+      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique",
+        "ia_tech",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:45 GMT"
+    },
+    {
+      "title": "En escapade à La Chaux-de-Fonds, Capitale culturelle 2027? Dix bonnes adresses où manger et boire un verre",
+      "summary": "Janvier ouvre les festivités de la première Capitale culturelle suisse. Durant toute l’année, des centaines de milliers de visiteurs sont attendus dans la cité horlogère – et certains arpenteront une ville qu’ils connaissent peu. Petit guide pour se restaurer entre deux découvertesCafé ABC\n\n\n\n  \n      \n          \n  \n  \n  \n  \n  \n\n        \n      \n    \n      \n    \n  \n  © DR\n\nLe Centre de culture ABC,",
+      "link": "https://www.letemps.ch/culture/en-escapade-a-la-chaux-de-fonds-capitale-culturelle-2027-dix-bonnes-adresses-ou-manger-et-boire-un-verre",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_internationale",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:59:03 +0100"
+    },
+    {
+      "title": "Colombie : L’armée bombarde des narcotrafiquants, au moins 31 morts… Que s’est-il passé dans la nuit du Nouvel An ?",
+      "summary": "L’armée colombienne a mené un raid aérien contre des narcotrafiquants dans le nord du pays, ce vendredi, faisant au moins 31 morts",
+      "link": "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:55:22 GMT"
+    },
+    {
+      "title": "Las justificaciones de Trump para la 'nueva' guerra con Irán: la amenaza de armas químicas y fentanilo aerosolizado",
+      "summary": "El secretario de Defensa, Pete Hegseth, asegura que los servicios de inteligencia revelaban que Irán tenía planes para usar \"armas químicas en ciudades estadounidenses\"&nbsp;Leer",
+      "link": "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:52:56 +0100"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+      "summary": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:40:05 +0100"
+    },
+    {
+      "title": "Technologie: des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue",
+      "summary": "Google a révélé mardi qu’un pirate avait copié des secrets de fabrication de modèles d’intelligence artificielle (IA) du groupe, dont le plus puissant, ravivant les craintes sur la protection de cette technologie à risques, convoitée par les États comme par les criminels.\nThe post Technologie: des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue appeared first on Les",
+      "link": "https://leseco.ma/international/technologie-des-secrets-de-lia-de-google-copies-par-un-pirate-lampleur-du-vol-reste-inconnue.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:40:05 +0000"
+    },
+    {
+      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+      "summary": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:38:19 GMT"
+    },
+    {
+      "title": "« La mère de toutes les bombes »… C’est quoi la bombe GBU-43, utilisée par les Etats-Unis contre l’Iran ?",
+      "summary": "L’armée américaine a confirmé avoir largué sa plus puissante bombe conventionnelle sur une île iranienne. Mais de quoi s’agit-il ?",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4273066-20270102-mere-toutes-bombes-quoi-bombe-gbu-43-utilisee-etats-unis-iran?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:29:12 GMT"
+    },
+    {
+      "title": "Trump dit vouloir “la victoire” en Iran, mais qu’est-ce que cela signifie ?",
+      "summary": "Le président des États-Unis a parlé au “New York Times” après les nouveaux bombardements qui ont visé l’Iran dans la nuit du 1er au 2 janvier. C’est lui qui serait à l’initiative de cette reprise de la guerre à grande échelle. Ses objectifs restent cependant flous.",
+      "link": "https://www.courrierinternational.com/article/vu-des-etats-unis-trump-dit-vouloir-la-victoire-en-iran-mais-qu-est-ce-que-cela-signifie_299313",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:26:21 +0100"
+    },
+    {
+      "title": "Bourse: Tokyo et Séoul se sont envolées de plus de 20% en 2026 grâce aux puces IA",
+      "summary": "Les places boursières asiatiques ont hésité mercredi avec des volumes restreints, pour leur dernier jour de cotation d’une année 2026 marquée par une envolée de plus de 20% pour Tokyo et Séoul grâce au boom des semi-conducteurs alimentant l’IA.\nThe post Bourse: Tokyo et Séoul se sont envolées de plus de 20% en 2026 grâce aux puces IA appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/international/bourse-tokyo-et-seoul-se-sont-envolees-de-plus-de-20-en-2026-grace-aux-puces-ia.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie",
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:25:10 +0000"
+    },
+    {
+      "title": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+      "summary": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez les derniers développements après ces attaques.",
+      "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:20:04 +0100"
+    },
+    {
+      "title": "Casablanca-Settat: la SRM ouvre neuf guichets pour les professionnels de l’immobilier",
+      "summary": "Guichets dédiés, plateforme numérique, simulateur et guide pratique : la Société régionale multiservices Casablanca-Settat (SRM-CS) a détaillé, lundi, les services qu’elle destine aux professionnels de l’immobilier.\nThe post Casablanca-Settat: la SRM ouvre neuf guichets pour les professionnels de l’immobilier appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/business/casablanca-settat-la-srm-ouvre-neuf-guichets-pour-les-professionnels-de-limmobilier.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:12:15 +0000"
+    },
+    {
+      "title": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
+      "summary": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse d'exécution de l'intelligence artificielle. Un défi pour les États et les entreprises qui doivent dépenser toujours plus pour se protéger. Le spécialiste de la cybercriminali",
+      "link": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:06:58 GMT"
+    },
+    {
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversariesUS-Israel attacks on Iran – latest updatesIf there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week.Trump has responded to hi",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:01:35 GMT"
+    },
+    {
+      "title": "Jordan Bardella piégé par ses propres partages sur X",
+      "summary": "Une plongée dans le compte officiel du président du RN sur le réseau social confirme l’environnement idéologique dans lequel il baignait lorsqu’il militait au Front national en 2013. Au moment même où il alimentait des conversations antisémites dont il nie toujours être l’auteur.",
+      "link": "https://www.mediapart.fr/journal/france/020127/jordan-bardella-piege-par-ses-propres-partages-sur-x",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:01:17 +0100"
+    },
+    {
+      "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
+      "summary": "Donald Trump wants the UFC to stage fights on military bases. After the US strikes on Cuba, could the promotion take its show to Guantánamo Bay?At approximately 3.10am Havana time on Monday 28 December 2026, four US air force F-35A aircraft operating under US Southern Command struck a military facility and naval shipyard in the Casablanca district at the mouth of Havana harbor. According to the US",
+      "link": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:00:44 GMT"
+    },
+    {
+      "title": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+      "summary": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent.",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:12 +0100"
+    },
+    {
+      "title": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
+      "summary": "A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par un attelage droite-extrême droite.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:10 +0100"
+    },
+    {
+      "title": "Comment l’Europe fortifie ses frontières face à la Russie",
+      "summary": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales.",
+      "link": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 10:00:09 +0100"
+    },
+    {
+      "title": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
+      "summary": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés pendant cette trêve.",
+      "link": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 08:39:49 GMT"
+    },
+    {
+      "title": "Pensée pour des «opérations psychologiques» : qu’est-ce que la GBU-43, la «mère de toutes les bombes» utilisée par Donald Trump en Iran ?",
+      "summary": "DÉCRYPTAGE - Le président américain avait déjà été le premier, en 2017, à faire usage de cette ogive, la plus puissante de l’arsenal conventionnel américain. L’armée a indiqué ce samedi l’avoir lancée pour frapper une île iranienne.",
+      "link": "https://www.lefigaro.fr/international/pensee-pour-des-operations-psychologiques-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-trump-menace-d-utiliser-en-iran-20261015",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:31:53 +0100"
+    },
+    {
+      "title": "«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
+      "summary": "Les États-Unis et Israël ont lancé l’opération «True Alliance» avec des bombardements massifs contre l’Iran dans la nuit de vendredi à samedi. Le régime a répliqué en ciblant tous les pays de la région.",
+      "link": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:18:54 +0100"
+    },
+    {
+      "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+      "summary": "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires.",
+      "link": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 09:18:22 +0100"
+    },
+    {
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisisA global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned.If talks are successful, the new UN Framework Convention on International Tax ",
+      "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "environnement_climat"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 08:00:45 GMT"
+    },
+    {
+      "title": "David Lisnard ou l’ubérisation de la communication politique",
+      "summary": "OPINION. Avec David Lisnard, candidat sorti du chapeau en quelques mois, il s’est bel et bien passé quelque chose. Donné à 2% en juin, il s’impose désormais comme un potentiel troisième homme dans les sondages. Une progression spectaculaire, largement portée par les réseaux sociaux et l’intelligence artificielle, écrit le conseiller en communication Quentin DeleruelleLors de son grand meeting du 1",
+      "link": "https://www.letemps.ch/opinions/david-lisnard-ou-l-uberisation-de-la-communication-politique",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 08:33:18 +0100"
+    },
+    {
+      "title": "Colombie: au moins 31 membres d'un groupe armé tués dans un bombardement de l'armée",
+      "summary": "Le président colombien d'extrême droite, Abelardo de la Espriella, a annoncé vendredi 1er janvier la mort d'au moins 31 membres d'un groupe armé lors d'un bombardement de l'armée dans le nord du pays. Malgré l'offensive militaire engagée depuis son arrivée au pouvoir en août dernier, la Colombie connaît une forte recrudescence des violences.",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-colombie-au-moins-31-membres-d-un-groupe-arm%C3%A9-tu%C3%A9s-dans-un-bombardement-de-l-arm%C3%A9e",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 07:27:33 GMT"
+    },
+    {
+      "title": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
+      "summary": "Quelques jours après avoir frappé Cuba, les États-Unis de Donald Trump ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Une opération menée de concert avec Israël et son nouveau premier ministre Gadi Eisenkot.",
+      "link": "https://www.mediapart.fr/journal/international/020127/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran",
+      "source": "Mediapart",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 08:17:43 +0100"
+    },
+    {
+      "title": "10 alternative city breaks: readers’ favourite European getaways",
+      "summary": "From medieval La Mancha and Sardinia’s seaside capital to Malmö’s contemporary art scene, here are some of your urban highlightsCheck out thousands more readers’ travel tips hereÅlesund is one of the most beautiful stops on Norway’s spectacular west coast, despite being devastated by fire in 1904. We reached the small, rebuilt art nouveau city via the breathtaking winding roads of the Trollstigen ",
+      "link": "https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 07:00:43 GMT"
+    },
+    {
+      "title": "Présidentielle : les sondages prennent-ils trop de place dans la campagne ?",
+      "summary": "Et si les sondages biaisaient une élection ? A quatre mois de l’élection présidentielle, les intentions de vote scandent chaque jour la campagne politique et médiatique. Dans ce cinquième épisode du podcast vidéo « L’Heure de la présidentielle », Julie Carriat, journaliste au « Monde », et Mathieu Gallard, directeur d’études chez Ipsos, analysent l’influence de ces enquêtes.",
+      "link": "https://www.lemonde.fr/videos/video/2027/01/02/presidentielle-les-sondages-prennent-ils-trop-de-place-dans-la-campagne_6827464_1669088.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 08:00:15 +0100"
+    },
+    {
+      "title": "Volcans actifs, ruines mayas, cités coloniales : découvrir le Guatemala et tous ses secrets",
+      "summary": "Théâtre d’une sanglante guerre civile (1960-1996), le petit pays d’Amérique centrale a longtemps fait fuir les touristes. Conquis par son premier périple sur place, ce journaliste brésilien de “Folha de São Paulo” veut convaincre ses lecteurs de tenter le voyage.",
+      "link": "https://www.courrierinternational.com/article/voyage-volcans-actifs-ruines-mayas-cites-coloniales-decouvrir-le-guatemala-et-tous-ses-secrets_292463",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 07:55:15 +0100"
+    },
+    {
+      "title": "Dakar 2027: comment la géopolitique redessine encore la carte du rallye",
+      "summary": "L'édition 2027 du rallye-raid auto et moto Dakar ne se déroulera pas comme prévu en Arabie saoudite. La géopolitique régionale a eu raison du maintien de l'événement, et ce n'est pas la première fois dans l'histoire de cette course mythique.",
+      "link": "https://www.rfi.fr/fr/sports/20270102-dakar-2027-comment-la-g%C3%A9opolitique-redessine-encore-la-carte-du-rallye",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:29:21 GMT"
+    },
+    {
+      "title": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+      "summary": "Une quarantaine de skaters et de trottinettistes installés entre Goma et Bukavu s’apprêtent à fêter leur première année d’existence en tant que « crew ». Surnommés les Kivu Riders, eux qui n’ont connu que la guerre dans leur région ont trouvé dans ce club une nouvelle famille et une nouvelle forme de solidarité.",
+      "link": "https://www.rfi.fr/fr/afrique/20270102-rdc-dans-les-kivu-une-nouvelle-forme-de-solidarit%C3%A9-s-organise-autour-du-skate-et-de-la-trottinette",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:11:39 GMT"
+    },
+    {
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last yearUS and Israel attack Iran – latest updatesIt bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre.Ten months after launching a war that he believed would herald the downfall of Te",
+      "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:02:31 GMT"
+    },
+    {
+      "title": "I found my teenage son stockpiling for the end of the world. It’s time to reflect on how much we tell young people | Allison Saunders",
+      "summary": "It used to be a parent’s job to carefully pull back the curtain on the world. Now children are bombarded with terrifying informationLast week, I was reading Harry Potter to my youngest child (Harry had just got his wand from Ollivanders) and I went searching for the souvenir wand we had bought at the Warner Bros Studio years ago. After checking the obvious places, I tried my teenage son’s wardrobe",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/02/teenage-son-stockpiling-end-of-world-young-people-parent-children",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:00:44 GMT"
+    },
+    {
+      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AIThe rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the global clamour for guardrails. These are jus",
+      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique",
+        "ia_tech",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:00:43 GMT"
+    },
+    {
+      "title": "Jack O’Connell on class, career choices and channelling a legendary tabloid editor: ‘The intoxication of money and power is very addictive’",
+      "summary": "From Oscar-winning Sinners to 28 Years Later, the East Midlands actor has played more than his share of villains and sociopaths. He talks about his new dad era, why it’s tough for working-class actors and how he got in the head of the Sun’s Larry LambThe music is pumping in&nbsp;the east London photo studio and Jack O’Connell is making the most of it. In fact, there’s a touch of rock star swagger ",
+      "link": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:00:40 GMT"
+    },
+    {
+      "title": "Guinée: le mouvement présidentiel largement majoritaire du premier Sénat de l'histoire du pays",
+      "summary": "La Cour suprême guinéenne a confirmé, jeudi 31 décembre, les résultats des premières élections sénatoriales de l'histoire du pays. À l'issue du scrutin indirect du 20 décembre, le mouvement du président Mamadi Doumbouya remporte plus des trois quarts des sièges attribués.",
+      "link": "https://www.rfi.fr/fr/afrique/20270102-guin%C3%A9e-le-mouvement-pr%C3%A9sidentiel-largement-majoritaire-du-premier-s%C3%A9nat-de-l-histoire-du-pays",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:32:09 GMT"
+    },
+    {
+      "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+      "summary": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+      "source": "Le Monde",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 06:30:02 +0100"
+    },
+    {
+      "title": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+      "summary": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle. Dopées par les ventes de puces électroniques dont la demande mondiale ne cesse de progresser, les exportations du pays ont bondi, en 2026, de plus de 68%, leur plus forte progression depuis 53 ans.",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:01:59 GMT"
+    },
+    {
+      "title": "‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe",
+      "summary": "With France, Germany, Spain and others on rightward paths, prospect of a markedly less friendly continent feels existential for KyivLooming over Kyiv and the Dnipro River, the Ukrainian Motherland monument stands 102 metres (335ft) tall. The stainless steel figure once held aloft Soviet symbols until they were replaced in 2023 with the Ukrainian trident after Russia’s full-scale invasion.On this y",
+      "link": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_internationale",
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:00:39 GMT"
+    },
+    {
+      "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+      "summary": "The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my adviceFrom the White House through the Foreign Office to the European Commission, there is an atmosphere of gloomy resignation as officials brief their superiors on what to expect from the world in 2027. The three great breakthroughs the international community needs are unl",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale",
+        "geopolitique",
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:00:39 GMT"
+    },
+    {
+      "title": "Penguin Random House owner targets AI earnings boost",
+      "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+      "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:00:20 GMT"
+    },
+    {
+      "title": "Western brands confront new reality in China",
+      "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+      "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:00:10 GMT"
+    },
+    {
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "summary": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "ia_tech",
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:00:10 GMT"
+    },
+    {
+      "title": "Les États-Unis et Israël lancent une attaque conjointe contre l’Iran, “ravivant une guerre coûteuse”",
+      "summary": "Après des mois de tensions et d’échecs diplomatiques, les États-Unis et Israël ont lancé une nouvelle offensive contre Téhéran, dernier acte d’un conflit impopulaire, comme le souligne une partie de la presse. La république islamique a riposté par des tirs de missiles.",
+      "link": "https://www.courrierinternational.com/article/moyen-orient-les-etats-unis-et-israel-lancent-une-attaque-conjointe-contre-l-iran-ravivant-une-guerre-couteuse_299247",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:37:30 +0100"
+    },
+    {
+      "title": "Les microséries chinoises, un succès commercial mondial dopé à l’IA",
+      "summary": "Les microséries, dont les épisodes de quelques dizaines de secondes sont destinés à être visionnés sur un téléphone portable, sont en plein boom en Chine et s’exportent massivement, se réjouit la presse chinoise. Une réussite économique dopée à l’intelligence artificielle. Mais le secteur manque encore de maturité pour servir à Pékin de vecteur d’influence.",
+      "link": "https://www.courrierinternational.com/article/culture-les-microseries-chinoises-un-succes-commercial-mondial-dope-a-l-ia_291591",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 05:24:12 +0100"
+    },
+    {
+      "title": "L’armée américaine a utilisé la « mère de toutes les bombes » contre l’Iran",
+      "summary": "La GBU-43 est une bombe à effet de souffle massif connue sous l’acronyme anglais MOAB.",
+      "link": "https://www.ledevoir.com/monde/moyen-orient/1035824/armee-americaine-utilise-mere-toutes-bombes-contre-iran",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 23:16:00 -0500"
+    },
+    {
+      "title": "Trump pins legacy on revival of Iran war",
+      "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 04:08:13 GMT"
+    },
+    {
+      "title": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+      "summary": "Au Burkina Faso, une vingtaine de civils - dont plusieurs enfants - ont été tués par l'armée burkinabè lundi 28 décembre à Tataye, dans le nord du pays, près de la frontière malienne, selon des informations vérifiées par la rédaction en mandenkan et fulfulde de RFI.",
+      "link": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 03:52:24 GMT"
+    },
+    {
+      "title": "En frappant l’Iran, Trump engage la confrontation avec le nouveau Congrès démocrate",
+      "summary": "Le chef des démocrates à la Chambre des représentants assure qu’ils présenteront une loi pour stopper le conflit.",
+      "link": "https://www.ledevoir.com/monde/etats-unis/1035821/frappant-iran-trump-engage-confrontation-nouveau-congres-democrate",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 22:40:36 -0500"
+    },
+    {
+      "title": "Grèce : C’est désormais officiel, les réseaux sociaux sont interdits aux moins de 15 ans",
+      "summary": "La loi, approuvée par le Parlement grec en octobre et entrée en vigueur ce 1er janvier, impose une vérification de l’âge sur les réseaux sociaux et prévoit des sanctions si les entreprises ne s’y conforment pas",
+      "link": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 03:02:37 GMT"
+    },
+    {
+      "title": "David Khalfa : «Après les nouvelles frappes en Iran, il y a un risque réel d’escalade horizontale et d’extension géographique du conflit»",
+      "summary": "ENTRETIEN - Le chercheur analyse les conséquences de cette nouvelle campagne militaire «intensive, massive et multidimensionnelle» lancée par les États-Unis et Israël.",
+      "link": "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 03:42:56 +0100"
+    },
+    {
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "summary": "US president announces ‘missile, aerial, and drone attack’, with Iran responding. by targeting Israel and America’s gulf alliesUS and Israel attack Iran – latest updatesThe US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gu",
+      "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 02:14:50 GMT"
+    },
+    {
+      "title": "Dellafuente vuelve más libre que nunca: \"Vivir como un artista es una mentira; yo soy un trabajador de la música\"",
+      "summary": "Reacio a las entrevistas, el granadino rompe su silencio para hablar de un 2027 lleno de sorpresas: \"Nunca había tenido tantas canciones nuevas para sacar, va a ser un año bisagra\"&nbsp;Leer",
+      "link": "https://www.elmundo.es/la-lectura/2027/01/01/6b2bcbd6e4d4d8201f8b459c.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 01:27:55 +0100"
+    },
+    {
+      "title": "EN DIRECT Guerre au Moyen-Orient : Le site d'enrichissement d'uranium de Natanz visé et près de 100 morts en Iran...",
+      "summary": "Suivez toute l’actualité du conflit au Moyen-Orient en ce samedi 2 janvier après les nouvelles attaques menées par les Etats-Unis et Israël contre l’Iran",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 23:55:22 GMT"
+    },
+    {
+      "title": "Las 10 exposiciones más esperadas de 2027",
+      "summary": "El año empieza con fuerza con la primera muestra en España de Nadya Tolokonnikova, fundadora de las Pussy Riot. Vendrán nuevos descubrimientos de artistas olvidadas, la moda de Paco Rabanne y una exposición-fiesta de los 30 años del Guggenheim&nbsp;Leer",
+      "link": "https://www.elmundo.es/la-lectura/2027/01/02/6b27c6c0e9cf4a995c8b4591.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Sat, 02 Jan 2027 00:51:39 +0100"
+    },
+    {
+      "title": "Guerre au Moyen-Orient : Les Etats-Unis et Israël lancent une nouvelle série de frappes contre l’Iran",
+      "summary": "Les Etats-Unis et Israël ont lancé de nouvelles frappes contre l’Iran. Des explosions ont été entendues à Téhéran, Machhad et Ispahan dans la nuit de vendredi à samedi",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 23:26:12 GMT"
+    },
+    {
+      "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+      "summary": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu d'illusions sur l'effectivité de cette nouvelle trêve.",
+      "link": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 22:19:14 GMT"
+    },
+    {
+      "title": "CULTURE : Quand le Maroc raconte  le Maroc",
+      "summary": "Intérêt Capitale mondiale du livre en 2026, Rabat a placé la lecture au cœur du rayonnement culturel du Royaume. Le succès du Salon international de l’édition et du livre montre aussi combien le public marocain s’intéresse à la création et aux récits qui le concernent. Le choix par l’Unesco de Rabat comme capitale mondiale du [&#8230;]",
+      "link": "https://aujourdhui.ma/culture/culture-quand-le-maroc-raconte-le-maroc",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 21:58:03 +0000"
+    },
+    {
+      "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "summary": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura&nbsp;Leer",
+      "link": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 22:43:58 +0100"
+    },
+    {
+      "title": "Charlotte Eisner (Bolt): \"La tecnología para los coches sin conductor está preparada   y la situación mejoraría si hubiera una única regulación en Europa\"",
+      "summary": "La responsable lamenta la falta de cohesión de las políticas europeas y subraya que en el mundo de los coches autónomos los conductores profesionales seguirán teniendo un rol \"esencial\"&nbsp;Leer",
+      "link": "https://www.elmundo.es/economia/empresas/2027/01/01/6b350059e9cf4ab6338b45aa.html",
+      "source": "El Mundo",
+      "lang": "es",
+      "country": "Espagne",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 22:40:43 +0100"
+    },
+    {
+      "title": "Political violence rose in 2026, data shows. This year could be worse.",
+      "summary": "The conditions that caused global violence to intensify last year have not resolved, amid ongoing wars and the spread of drone attacks.",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/political-violence-rose-2026-data-shows-this-year-could-be-worse/",
+      "source": "The Washington Post",
+      "lang": "en",
+      "country": "États-Unis",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 21:34:05 +0000"
+    },
+    {
+      "title": "En France, la Saint-Sylvestre moins agitée que l’année dernière, mais l’usage de mortiers d’artifice explose",
+      "summary": "Le ministère de l’Intérieur recense 821 véhicules incendiés, contre 1173 l’an passé. Mais les autorités déplorent plus de 1100 tirs de mortiers, malgré la saisie de 43 000 engins et le déploiement de 93 000 policiers et gendarmesLa nuit de la Saint-Sylvestre a été «moins agitée dans les quartiers que l’année dernière», a indiqué vendredi le ministère de l’Intérieur, annonçant 821 véhicules brûlés,",
+      "link": "https://www.letemps.ch/monde/france/en-france-la-saint-sylvestre-moins-agitee-que-l-annee-derniere-mais-l-usage-de-mortiers-d-artifice-explose",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 21:58:25 +0100"
+    },
+    {
+      "title": "Louie Pérez, cofondateur de Los Lobos et batteur du tube «La Bamba», est mort à 73 ans",
+      "summary": "Le musicien américain, compositeur et batteur du groupe de Los Angeles, est décédé jeudi. Avec Los Lobos, il a exploré l’identité mexicaine-américaine à travers un mélange de rock, blues et musiques latinesLouie Pérez, co-fondateur du groupe Los Lobos, connu pour son tube latino «La Bamba», est mort à l’âge de 73&nbsp;ans, selon le site internet de sa formation musicale. L’artiste américain est dé",
+      "link": "https://www.letemps.ch/culture/musiques/louie-perez-cofondateur-de-los-lobos-et-batteur-du-tube-la-bamba-est-mort-a-73-ans",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 21:30:18 +0100"
+    },
+    {
+      "title": "«Quiztopia: le Quiz du peuple», une singulière dystopie japonaise en série sur Netflix",
+      "summary": "Des citoyens jouent leur destin dans un jeu TV: rappelant mais aussi se distanciant de récentes références telles que «Squid Game», la grosse sortie japonaise du moment de Netflix a un air de paranoïa des années 1970En 2026, on peut être surpris de voir des dystopies qui reposent encore sur le pouvoir suprême de la vieille télévision, à l’heure où les masses paraissent atomisées par les réseaux. S",
+      "link": "https://www.letemps.ch/culture/ecrans/quiztopia-le-quiz-du-peuple-une-singuliere-dystopie-japonaise-en-serie",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "ia_tech",
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 21:06:00 +0100"
+    },
+    {
+      "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+      "summary": "Granma site in Havana is used to maintain and store weaponry but has another role repairing kitchen stoves and manufacturing metal goodsEager to show Cuba is no threat to the US, flotilla captain Lazaro Hernandez Gomez of the Revolutionary Navy led a group of journalists through the shattered buildings of the Granma military base on the outskirts of Havana on Friday. He acknowledged drones were ma",
+      "link": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 19:55:31 GMT"
+    },
+    {
+      "title": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
+      "summary": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la faire basculer vers l'extrême droite.",
+      "link": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_internationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 19:51:34 GMT"
+    },
+    {
+      "title": "A l’occasion des 50 ans de ses «Happy Diamonds», Chopard a fêté ses noces d’or avec la joaillerie",
+      "summary": "Avec ses diamants se déplaçant librement, la collection «Happy Diamonds» est l’un des best-sellers de Chopard. Mais plus qu’un succès commercial, cette ligne qui a fêté en 2026 son jubilé témoigne de la trajectoire horlogère et joaillière de la marqueHier au bras de «la femme Chopard» à l’allure cinématique typique des années 1970, ils ornent aujourd’hui poignets et cou des mannequins Bella Hadid ",
+      "link": "https://www.letemps.ch/economie/horlogerie-joaillerie/a-l-occasion-des-50-ans-de-ses-happy-diamonds-chopard-fete-ses-noces-d-or-avec-la-joaillerie",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 20:19:41 +0100"
+    },
+    {
+      "title": "Révolution numérique : Le Maroc veut aussi fabriquer de l’intelligence",
+      "summary": "Ambition Avec la feuille de route Maroc IA 2030, le Royaume se donne pour ambition de tirer de la révolution numérique une valeur ajoutée produite localement. L’enjeu est d’élargir le rôle des entreprises et des compétences marocaines dans cette nouvelle économie. La question que pose l’intelligence artificielle au Maroc dépasse celle de la vitesse d’adoption [&#8230;]",
+      "link": "https://aujourdhui.ma/high-tech/revolution-numerique-le-maroc-veut-aussi-fabriquer-de-lintelligence",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie",
+        "ia_tech"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 18:53:42 +0000"
+    },
+    {
+      "title": "En Suisse comme chez nos voisins, les feux d’artifice ont fait des ravages pour le Nouvel An",
+      "summary": "Le tir de feux d’artifice, engins pyrotechniques et autres pétards ont fait de nombreux blessés. En novembre dernier, les Suisses ont voté pour une interdiction, les Pays-Bas la pratiquent déjà pour des résultats mitigésCe Nouvel An donne-t-il raison aux Suisses, qui, lors des dernières votations du 29&nbsp;novembre 2026, ont décidé de limiter l’utilisation de feux artifices? A lire les communiqué",
+      "link": "https://www.letemps.ch/suisse/en-suisse-comme-chez-nos-voisins-les-feux-d-artifice-ont-fait-des-ravages-pour-le-nouvel-an",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "politique_internationale",
+        "environnement_climat"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 19:36:18 +0100"
+    },
+    {
+      "title": "Après cinq ans de guerre, un paysage littéraire russe toujours plus étouffé par la censure",
+      "summary": "Entre thématiques mises à l’index et auteurs classés «agents de l’étranger», les interdictions se multiplient en Russie depuis le début de l’invasion à grande échelle de l’Ukraine en 2022. La résistance s’organise en ligne, et à l’étrangerIl n’y a pas si longtemps encore, dans une maison basse aux volets verts de la ville d’Oulan-Oudé, en Sibérie, se trouvait une librairie indépendante: Svoya Komn",
+      "link": "https://www.letemps.ch/monde/europe/apres-cinq-ans-de-guerre-un-paysage-litteraire-russe-toujours-plus-etouffe-par-la-censure",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "geopolitique",
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 19:33:00 +0100"
+    },
+    {
+      "title": "Quel avenir pour les relations entre le Canada et les États-Unis ?",
+      "summary": "Les dirigeants démocrates ont mentionné que mettre fin à la guerre commerciale avec le Canada serait une priorité absolue.",
+      "link": "https://www.ledevoir.com/economie/1035803/quel-avenir-relations-entre-canada-etats-unis",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 13:33:00 -0500"
+    },
+    {
+      "title": "Guerre en Ukraine : Fin du GNL russe en Europe, la Finlande pointe son ennemi, Moscou et Kiev s’accusent sur la trêve",
+      "summary": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce vendredi, alors que le conflit rentre dans sa cinquième année, les deux pays s’accusent de ne pas respecter la trêve du Nouvel An et l’Europe arrête le GNL russe",
+      "link": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve?at_medium=display&at_campaign=149",
+      "source": "20 Minutes",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 18:16:08 GMT"
+    },
+    {
+      "title": "«Hâte de 2027», «une année de renouveau», «une nouvelle page» : à quatre mois de la présidentielle, les candidats se lancent dans la bataille des vœux",
+      "summary": "Alors que l’élection présidentielle arrive à grands pas, l’exercice des vœux pour l’année à venir est l’occasion pour les prétendants à l’Élysée d’exprimer aux Français leurs aspirations et leurs espoirs.",
+      "link": "https://www.lefigaro.fr/elections/presidentielles/hate-de-2027-une-annee-de-renouveau-une-nouvelle-page-a-quatre-mois-des-presidentielles-les-candidats-se-lancent-dans-la-bataille-des-voeux-20270101",
+      "source": "Le Figaro",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 19:11:08 +0100"
+    },
+    {
+      "title": "Des assistants personnels IA à utiliser avec précaution, selon des experts",
+      "summary": "Ces outils posent des risquent pour la protection de la vie privée et des renseignements personnels.",
+      "link": "https://www.ledevoir.com/economie/techno/1035800/assistants-personnels-ia-utiliser-precaution-selon-experts",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 13:02:47 -0500"
+    },
+    {
+      "title": "Chine: les défis de Xi Jinping en 2027 avant de viser un quatrième mandat",
+      "summary": "Cela fait 15 ans qu'il dirige la Chine... Et Xi Jinping compte bien rempiler pour cinq ans de plus. D'ailleurs, dans ses vœux de fin d'année, il a donné rendez-vous aux Chinois à l'automne 2027 pour le 21e congrès du Parti communiste. L'année s'annonce chargée : purges au sommet, économie qui s'essouffle, tensions commerciales qui pourraient repartir de plus belle...",
+      "link": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20270101-chine-les-d%C3%A9fis-de-xi-jinping-en-2027-avant-de-viser-un-quatri%C3%A8me-mandat",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "politique_internationale",
+        "geopolitique",
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 17:59:13 GMT"
+    },
+    {
+      "title": "Inflation : au Portugal, on ne s’invite plus autant à dîner qu’avant",
+      "summary": "La flambée des prix alimentaires contribue à éroder une tradition bien ancrée au Portugal, celle de recevoir chez soi. Au-delà des considérations économiques, les chercheurs s’interrogent sur les ressorts et les conséquences de ce recul de la sociabilité, explique “Noticias Magazine”, à Lisbonne.",
+      "link": "https://www.courrierinternational.com/article/societe-inflation-au-portugal-on-ne-s-invite-plus-autant-a-diner-qu-avant_290535",
+      "source": "Courrier International",
+      "lang": "fr",
+      "country": "France",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 18:34:10 +0100"
+    },
+    {
+      "title": "Hacker pour protéger: Martha Root, la hackeuse allemande déguisée en Power Ranger",
+      "summary": "Martha Root fait partie des hackeurs et hackeuses dits « éthiques », c'est-à-dire des pirates informatiques qui mettent leurs compétences au service de la protection d'autrui. Le 30 décembre, l'Allemande a expliqué avoir infiltré et détourné une plateforme qui commercialisait des vidéos intimes de femmes filmées à leur insu, afin d'y faire le ménage.",
+      "link": "https://www.rfi.fr/fr/europe/20270101-hacker-pour-prot%C3%A9ger-martha-root-la-hackeuse-allemande-d%C3%A9guis%C3%A9e-en-power-ranger",
+      "source": "RFI",
+      "lang": "fr",
+      "country": "France/Afrique",
+      "themes": [
+        "ia_tech",
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 17:20:17 GMT"
+    },
+    {
+      "title": "Le groupe The Who annonce un nouvel album pour le printemps 2027, le premier depuis sept ans",
+      "summary": "Le groupe britannique, qui a vendu plus de 100 millions de disques depuis 1964, reste aujourd’hui composé de Pete Townshend et Roger Daltrey. Les deux musiciens octogénaires poursuivent l’aventure, malgré le décès des autres membresLe groupe britannique The Who va sortir un nouvel album en 2027, son premier depuis sept ans, a annoncé le guitariste Pete Townshend sur les réseaux sociaux. Le musicie",
+      "link": "https://www.letemps.ch/culture/musiques/le-groupe-the-who-annonce-un-nouvel-album-pour-le-printemps-2027-le-premier-depuis-sept-ans",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 18:13:53 +0100"
+    },
+    {
+      "title": "Kiev et Moscou s’accusent de violer le cessez-le-feu",
+      "summary": "Des attaques russes ont fait six morts et 15 blessés en Ukraine.",
+      "link": "https://www.ledevoir.com/monde/europe/1035794/kiev-moscou-accusent-violer-cessez-feu",
+      "source": "Le Devoir",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 11:45:00 -0500"
+    },
+    {
+      "title": "Rétro 2026/ Lamia Tazi. Les nouvelles frontières de Sothema",
+      "summary": "Pour célébrer ses cinquante ans, Sothema s’est offert un nouveau relais de croissance. Le 17 décembre 2026, le groupe pharmaceutique présidé par Lamia Tazi annonce avoir finalisé l’acquisition de la totalité du capital de Ramo Pharm, spécialiste marocain des compléments alimentaires.\nThe post Rétro 2026/ Lamia Tazi. Les nouvelles frontières de Sothema appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/maroc/retro-2026-lamia-tazi-les-nouvelles-frontieres-de-sothema.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 16:03:22 +0000"
+    },
+    {
+      "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+      "summary": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage. It’s time to confront himIn the age of Donald Trump, western leaders have repeatedly talked of the importance of international law and the rules-based order. Careful not to criticise the leader of the world’s most powerful nation – a vengeful, narcissistic bully who is willin",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 16:00:23 GMT"
+    },
+    {
+      "title": "Malgré sa promesse originelle, Emmanuel Macron a échoué à endiguer le Rassemblement national",
+      "summary": "A peine élu en 2017, Emmanuel Macron promettait de tout faire pour que les Français n’aient «plus aucune raison de voter pour les extrêmes». Mais 10 ans plus tard, le parti de Marine Le Pen n’a jamais semblé aussi proche de lui succéder à l'ÉlyséeLe soir de son élection, depuis la cour du Musée du Louvre à Paris, Emmanuel Macron a formulé une promesse. «Je veux enfin avoir un mot pour ceux qui ont",
+      "link": "https://www.letemps.ch/monde/france/malgre-sa-promesse-originelle-emmanuel-macron-a-echoue-a-endiguer-le-rassemblement-national",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "politique_nationale",
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 17:00:00 +0100"
+    },
+    {
+      "title": "Argentina’s Milei leans on Trump friendship in push to win Falklands from U.K.",
+      "summary": "Argentina has never relinquished its claims to the British-controlled islands. President Javier Milei says his ties to the White House could change the equation.",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/",
+      "source": "The Washington Post",
+      "lang": "en",
+      "country": "États-Unis",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 15:37:39 +0000"
+    },
+    {
+      "title": "Rétro 2026/ Nasser Seddiqi. La nouvelle dimension de la place casablancaise",
+      "summary": "Il aura consacré une partie de sa carrière à préparer, du côté du régulateur, l’avènement d’un marché dont il allait finalement présider au lancement à la tête de la Bourse de Casablanca.\nThe post Rétro 2026/ Nasser Seddiqi. La nouvelle dimension de la place casablancaise appeared first on LesEco.ma.",
+      "link": "https://leseco.ma/maroc/retro-2026-nasser-seddiqi-la-nouvelle-dimension-de-la-place-casablancaise.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 15:01:05 +0000"
+    },
+    {
+      "title": "POUVOIR D’ACHAT : La croissance à l’épreuve  du panier",
+      "summary": "Indicateurs Les comptes des ménages publiés en décembre 2026 apportent un éclairage précieux sur l’évolution du revenu disponible et du pouvoir d’achat. Ils invitent à regarder la croissance à travers ce qu’elle permet aux familles de consommer, d’épargner et d’investir. Parmi les nombreuses statistiques macroéconomiques publiées au cours de l’année, une série présente un intérêt [&#8230;]",
+      "link": "https://aujourdhui.ma/economie/pouvoir-dachat-la-croissance-a-lepreuve-du-panier",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 14:49:07 +0000"
+    },
+    {
+      "title": "Trump, Cuba and a recipe for global conflict",
+      "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+      "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 14:19:19 GMT"
+    },
+    {
+      "title": "Le Bikini Test, qui fête ses 35 ans en 2027, est le symbole d’une culture alternative chaux-de-fonnière en pleine mutation",
+      "summary": "L’emblématique salle de concert se trouve en difficulté après avoir longtemps été un épicentre de la vitalité artistique chaux-de-fonnière. Elle a marqué des générations de musiciens qui constatent aujourd’hui que la ville doit protéger ses friches pour conserver les énergies qui la font vivreIl est des soirées qui marquent l’existence d’une salle de concert. A Bikini Test, lieu emblématique de la",
+      "link": "https://www.letemps.ch/culture/le-bikini-test-qui-fete-ses-35-ans-en-2027-est-le-symbole-d-une-culture-alternative-chaux-de-fonniere-en-pleine-mutation",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "culture"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 15:17:50 +0100"
+    },
+    {
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testingChina has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact.The draft 81-article AI law includes measures to prevent extreme risks, ",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian",
+      "lang": "en",
+      "country": "Royaume-Uni",
+      "themes": [
+        "ia_tech"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 14:11:33 GMT"
+    },
+    {
+      "title": "Rétro 2026/ Fouzi Lekjaa. Bien au-delà des équilibres budgétaires",
+      "summary": "Il lui aura fallu tout juste une semaine pour étrenner ses nouvelles fonctions devant le Parlement. Nommé le 16 octobre 2026 à la tête du ministère de l’Économie, des Finances et de la Performance publique, Fouzi Lekjaa présente, le 23 du même mois, le premier Projet de loi de finances du gouvernement de Fatima Ezzahra El Mansouri.\nThe post Rétro 2026/ Fouzi Lekjaa. Bien au-delà des équilibres bud",
+      "link": "https://leseco.ma/maroc/retro-2026-fouzi-lekjaa-bien-au-dela-des-equilibres-budgetaires.html",
+      "source": "Les Inspirations Éco",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "politique_nationale",
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 13:59:54 +0000"
+    },
+    {
+      "title": "Gestion hydrique : La double leçon de l’eau",
+      "summary": "Préservation des acquis Le redressement des retenues des barrages et de la production céréalière en 2026 a rappelé l’importance de l’eau dans l’économie nationale. Il confirme aussi la pertinence des investissements engagés pour mieux sécuriser cette ressource. Le volume retenu dans les barrages est l’un des chiffres qui illustrent le plus nettement le changement intervenu [&#8230;]",
+      "link": "https://aujourdhui.ma/economie/gestion-hydrique-la-double-lecon-de-leau",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 13:45:08 +0000"
+    },
+    {
+      "title": "Souss-Massa : la SDR SMART Tourisme élargit son champ d’intervention",
+      "summary": "Avec 206 projets accompagnés, dont 139 déjà opérationnels, la Société de développement régional dépasse ses objectifs initiaux. Sa nouvelle feuille de route 2027-2032 intègre la gestion des infrastructures touristiques et le développement de l’économie bleue. &#160; SMART Tourisme s’apprête à franchir un nouveau cap. La Société de développement régional (SDR), dédiée à la promotion des [&#8230;]",
+      "link": "https://aujourdhui.ma/actualite/souss-massa-la-sdr-smart-tourisme-elargit-son-champ-dintervention",
+      "source": "Aujourd'hui le Maroc",
+      "lang": "fr",
+      "country": "Maroc",
+      "themes": [
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 13:32:58 +0000"
+    },
+    {
+      "title": "La guerre Russie-Ukraine de 2026 à 2027: une année d’escalade, et les limites d’une paix imposée par la force",
+      "summary": "OPINION. La guerre entrera dans sa 6e année en février. Le conflit gagne toujours en intensité et s’étend géographiquement; le nombre de victimes est en nette hausse et les deux camps continuent de penser que seul le recours continu à la force finira par apporter la paix, écrit la chercheuse Oksana MyshlovskaL’année qui s’achève a été marquée par une escalade considérable de la guerre entre la Rus",
+      "link": "https://www.letemps.ch/opinions/la-guerre-russie-ukraine-de-2026-a-2027-une-annee-d-escalade-et-les-limites-d-une-paix-imposee-par-la-force",
+      "source": "Le Temps",
+      "lang": "fr",
+      "country": "Suisse",
+      "themes": [
+        "geopolitique",
+        "economie"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 14:22:17 +0100"
     },
     {
       "title": "La frontière avec l’Éthiopie, nouveau front de la guerre au Soudan",
@@ -47,175 +1641,6 @@
         "geopolitique"
       ],
       "pubDate": "Fri, 01 Jan 2027 14:07:56 +0100"
-    },
-    {
-      "title": "La grosse tuile pour le Real Madrid : Thibaut Courtois de retour entre les perches seulement fin janvier",
-      "summary": "La grosse tuile pour le Real Madrid : Thibaut Courtois de retour entre les perches seulement fin janvier\n\n\t\n  \n  Thibaut Courtois a quitté le terrain d’entraînement en boitant bas. - Photo News  \n\n\tUne mauvaise réception, une cheville qui se racrapote et une année qui se referme dans la douleur. Thibaut Courtois espérait évidemment offrir une autre image qu’un visage grimaçant aux quelque 4.000 su",
-      "link": "http://www.lesoir.be/791196/article/2027-01-01/la-grosse-tuile-pour-le-real-madrid-thibaut-courtois-de-retour-entre-les-perches",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "jeux_video"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 13:06:33 +0000"
-    },
-    {
-      "title": "North Korea’s Kim Jong Un vows ‘unshakable’ support for Putin in New Year’s message",
-      "summary": "Kim linked the pledge to the treaty on comprehensive strategic partnership that the two countries signed in June 2024, which includes a clause on mutual military assistance",
-      "link": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 13:03:05 GMT"
-    },
-    {
-      "title": "Exoplanètes, fouilles archéologiques ou traitements contre Ebola : les rendez-vous scientifiques de l’année 2027",
-      "summary": "Entre exploration spatiale et urgences climatiques ou sanitaires, tour d’horizon des temps forts scientifiques de l’année qui commence.",
-      "link": "https://www.lefigaro.fr/sciences/exoplanetes-fouilles-archeologiques-ou-traitements-contre-ebola-les-rendez-vous-scientifiques-de-l-annee-2027-20270101",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "environnement_climat"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 14:00:00 +0100"
-    },
-    {
-      "title": "Camille Lou annonce être enceinte de son premier enfant",
-      "summary": "Camille Lou annonce être enceinte de son premier enfant\n\n\t\n  \n  BelgaImage  \n\n\tL’année 2027 commence en beauté pour Camille Lou. Ce 1er janvier, l’actrice a annoncé sur son compte Instagram attendre un heureux événement.\n  \n\n\n\n        \n    \n    \nCamille Lou a partagé avec son époux, Romain Laulhé, une photo d’eux deux, prenant la pose à côté de leur sapin de Noël, laissant apparaître le ventre ron",
-      "link": "http://www.lesoir.be/791192/article/2027-01-01/camille-lou-annonce-etre-enceinte-de-son-premier-enfant",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:59:23 +0000"
-    },
-    {
-      "title": "Que faire ces 2 et 3 janvier ?",
-      "summary": "Que faire ces 2 et 3 janvier ?\n\n\t\n  \n  Magic Cabaret  \n\n\tMagie à Tour & TaxisAvec la nouvelle création du Magic Cabaret. Avec « Odyssea », on suit le périple de trois enfants lancés dans un monde inconnu, où ils croiseront différents personnages. Au programme : magie, danse, chants, arts du cirque… qui se croisent et s’unissent pour un spectacle magique, mis en scène par Emmanuelle Lamberts. Le sp",
-      "link": "http://www.lesoir.be/791191/article/2027-01-01/que-faire-ces-2-et-3-janvier",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:55:26 +0000"
-    },
-    {
-      "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
-      "summary": "À Zanzibar, en Tanzanie, un nouveau pont de 2,2 km construit par des entreprises chinoises est inauguré lundi 4 janvier. Il permet aux habitants de l’île d’Uzi de rejoindre l’île principale, quelle que soit la marée. Du Mozambique au Sénégal, la Chine a multiplié les constructions, faisant des ponts une vitrine de sa présence sur le continent africain. Il s’agit d’une vraie diplomatie des ponts po",
-      "link": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:48:32 GMT"
-    },
-    {
-      "title": "Eat soups and curries to keep warm in cold weather, council says",
-      "summary": "The council told residents that eating warmer foods ‘keep your body warm’",
-      "link": "https://www.independent.co.uk/news/uk/home-news/storm-eric-cold-weather-medway-council-curries-soups-b3111047.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:45:41 GMT"
-    },
-    {
-      "title": "Cost of living to rise £1,100 in 2027 creating New Year headache for Burnham",
-      "summary": "The prime minister has said he wants to create ‘breathing space’ for Britons but new analysis shows the scale of the task he has on his hands",
-      "link": "https://www.independent.co.uk/news/uk/politics/cost-of-living-inflation-andy-burnham-new-year-b3111000.html",
-      "source": "The Independent",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:33:35 GMT"
-    },
-    {
-      "title": "« C’était atroce » : ce que l’on sait de l’explosion qui a fait une vingtaine de blessés en France",
-      "summary": "« C’était atroce » : ce que l’on sait de l’explosion qui a fait une vingtaine de blessés en France\n\n\t\n  \n    \n\n\tUne explosion survenue lors de l’allumage d’un traditionnel feu de joie du Nouvel An dans l’Oise a blessé plus de vingt personnes et pulvérisé des fenêtres d’immeubles à proximité, dans la nuit de jeudi à vendredi.\n  \n\n\n\n        \n    \n    \nDix-sept personnes, principalement jeunes, ont é",
-      "link": "http://www.lesoir.be/791190/article/2027-01-01/cetait-atroce-ce-que-lon-sait-de-lexplosion-qui-fait-une-vingtaine-de-blesses-en",
-      "source": "Le Soir",
-      "lang": "fr",
-      "country": "Belgique",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:33:13 +0000"
-    },
-    {
-      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-      "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
-      "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 13:30:28 +0100"
-    },
-    {
-      "title": "Royaume-Uni: le gouvernement interdit la vente de tabac aux personnes nées après 2009, une mesure inédite",
-      "summary": "Au Royaume-Uni, le gouvernement veut empêcher les jeunes générations de devenir des fumeurs à l'âge adulte, et adopte ce vendredi 1er janvier 2027 une mesure radicale : leur interdire définitivement l'achat de tabac, même lorsqu'ils auront atteint 18 ans.",
-      "link": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:20:13 GMT"
-    },
-    {
-      "title": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
-      "summary": "Le président du Sénégal veut croire en une année 2027 « moins rude » que la précédente, marquée par des tensions politiques sur la gestion de l'importante dette du pays et sur le déblocage d’un prêt du FMI de 2 milliards de dollars. Avec son obtention « s'éloigne l'incertitude qui pesait depuis 2 ans sur nos finances et à travers elle, sur chacun de vous », a assuré Bassirou Diomaye Faye durant so",
-      "link": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:07:05 GMT"
-    },
-    {
-      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
-      "summary": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard workThe Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty.Spain are putting pressure on Cape Verde in their opening game of t",
-      "link": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:00:18 GMT"
-    },
-    {
-      "title": "Le dinar tunisien reprend des couleurs face à l’euro, mais perd près de 9 % face au dollar",
-      "summary": "L&#8217;ann&#233;e 2026 s&#8217;est achev&#233;e sur une &#233;volution contrast&#233;e des principaux indicateurs mon&#233;taires et financiers de la Tunisie, marqu&#233;e par une appr&#233;ciation du dinar face &#224; l&#8217;euro, un recul du taux moyen du march&#233; mon&#233;taire (TMM) et une contraction des r&#233;serves en devises, selon les derni&#232;res donn&#233;es publi&#233;es par la",
-      "link": "https://www.lapresse.tn/2027/01/01/le-dinar-tunisien-reprend-des-couleurs-face-a-leuro-mais-perd-pres-de-9-face-au-dollar/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:45:47 +0000"
     },
     {
       "title": "«Un changement oui, mais la guerre non»: à Cuba, après le bombardement américain, la population vit un réveillon tourmenté",
@@ -244,117 +1669,6 @@
       "pubDate": "Fri, 01 Jan 2027 11:30:16 GMT"
     },
     {
-      "title": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
-      "summary": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur. Un symbole de l’impasse dans laquelle se trouve l’organisation.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:30:04 +0100"
-    },
-    {
-      "title": "Tunisie-Algérie : 30 projets de recherche conjoints financés à partir de 2027",
-      "summary": "La Tunisie et l&#8217;Alg&#233;rie s&#8217;appr&#234;tent &#224; engager, &#224; partir de 2027, la r&#233;alisation de 30 projets de recherche conjoints dans des secteurs strat&#233;giques, allant de l&#8217;intelligence artificielle &#224; l&#8217;&#233;nergie, en passant par l&#8217;environnement et l&#8217;&#233;conomie circulaire. Cofinanc&#233;s par les deux pays sur une p&#233;riode de troi",
-      "link": "https://www.lapresse.tn/2027/01/01/tunisie-algerie-30-projets-de-recherche-conjoints-finances-a-partir-de-2027/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "environnement_climat",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:21:00 +0000"
-    },
-    {
-      "title": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
-      "summary": "En visite éclair en Guyane pour le réveillon, le Premier ministre Sébastien Lecornu a défendu le bilan d’Emmanuel Macron, à quatre mois de la présidentielle",
-      "link": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:19:18 GMT"
-    },
-    {
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
-      "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:17:08 GMT"
-    },
-    {
-      "title": "Plus de 16,8 milliards de dinars de recettes touristiques et de revenus du travail au 20 décembre",
-      "summary": "Les recettes touristiques et les revenus du travail des Tunisiens &#224; l&#8217;&#233;tranger ont totalis&#233; 16 841,1 millions de dinars au 20 d&#233;cembre 2026, contre 16 433,2 millions de dinars durant la m&#234;me p&#233;riode de 2025, enregistrant une progression de pr&#232;s de 2,5 %, selon les indicateurs mon&#233;taires et financiers publi&#233;s par la Banque centrale de [&#8230;]\nL’a",
-      "link": "https://www.lapresse.tn/2027/01/01/plus-de-168-milliards-de-dinars-de-recettes-touristiques-et-de-revenus-du-travail-au-20-decembre/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:10:34 +0000"
-    },
-    {
-      "title": "«On sait ce que l’on perd, pas ce que l’on gagne»: en Guyane, Sébastien Lecornu défend son action",
-      "summary": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal.",
-      "link": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:08:09 +0100"
-    },
-    {
-      "title": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
-      "summary": "La medida, contemplada en una ley aprobada por el Parlamento griego en octubre pasado, obliga a las plataformas digitales a verificar que sus usuarios tengan al menos 15 años o vayan a cumplirlos durante el año natural&nbsp;Leer",
-      "link": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:06:22 +0100"
-    },
-    {
-      "title": "Investir, exporter, attirer : les trois axes de la diplomatie économique tunisienne",
-      "summary": "Les efforts d&#233;ploy&#233;s par la diplomatie &#233;conomique tunisienne, conjugu&#233;s aux politiques nationales mises en &#339;uvre, ont contribu&#233; &#224; soutenir plusieurs secteurs strat&#233;giques, notamment, &#224; travers l&#8217;attraction des investissements &#233;trangers, la promotion des exportations et le rayonnement de la destination touristique tunisienne, a indiqu&#233; le",
-      "link": "https://www.lapresse.tn/2027/01/01/investir-exporter-attirer-les-trois-axes-de-la-diplomatie-economique-tunisienne/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:05:46 +0000"
-    },
-    {
-      "title": "Avant de frapper la Suisse, la tempête Eric balaie la France",
-      "summary": "Les rafales atteignent jusqu’à 130 km/h sur les côtes de l’ouest de la France. La vigilance orange pour de forts vents a été décrétée notamment pour les départements de l'Ain, l'Isère, la Haute-Savoie et la SavoieLa tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu’à 130&nbsp;km/h sur les côtes Ouest, de fortes précipitations",
-      "link": "https://www.letemps.ch/monde/france/avant-de-frapper-la-suisse-la-tempete-eric-balaie-la-france",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 12:05:32 +0100"
-    },
-    {
       "title": "Rétro 2026/ Fatima Ezzahra El Mansouri. Une première au sommet de l’Exécutif",
       "summary": "Le 29 septembre 2026 restera une date dans l’histoire politique du Maroc. En nommant Fatima Ezzahra El Mansouri à la tête du gouvernement, le Roi Mohammed VI confie, pour la première fois dans l’histoire du Royaume, les rênes de l’Exécutif à une femme.\nThe post Rétro 2026/ Fatima Ezzahra El Mansouri. Une première au sommet de l’Exécutif appeared first on LesEco.ma.",
       "link": "https://leseco.ma/maroc/retro-2026-fatima-ezzahra-el-mansouri-une-premiere-au-sommet-de-lexecutif.html",
@@ -368,390 +1682,6 @@
       "pubDate": "Fri, 01 Jan 2027 10:52:54 +0000"
     },
     {
-      "title": "Tunisie : nouvelle nomination à la présidence du gouvernement",
-      "summary": "Imen Wahbi, conseill&#232;re des services publics, a &#233;t&#233; charg&#233;e des fonctions de directrice d&#8217;administration centrale au sein de la direction g&#233;n&#233;rale des affaires &#233;conomiques, financi&#232;res et sociales de la pr&#233;sidence du gouvernement. Cette nomination intervient en vertu d&#8217;un arr&#234;t&#233; de la cheffe du gouvernement en date du 30 d&#233;cem",
-      "link": "https://www.lapresse.tn/2027/01/01/tunisie-nouvelle-nomination-a-la-presidence-du-gouvernement/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:48:53 +0000"
-    },
-    {
-      "title": "Des métiers verts aux emplois d’avenir : à Hammamet, un tiers-lieu réinvente la transition écologique",
-      "summary": "Face &#224; l&#8217;urgence climatique, le Tiers-Lieu de Comp&#233;tences Environnementales (TLCE), port&#233; par le projet MERAVIGLIA et financ&#233; par le programme europ&#233;en Interreg NEXT MED, r&#233;unit formations pratiques, innovation et r&#233;seaux d&#8217;acteurs pour r&#233;pondre aux r&#233;alit&#233;s du terrain. Cet espace hybride ambitionne de transformer les d&#233;fis &#233;c",
-      "link": "https://www.lapresse.tn/2027/01/01/des-metiers-verts-aux-emplois-davenir-a-hammamet-un-tiers-lieu-reinvente-la-transition-ecologique/",
-      "source": "La Presse (Tunisie)",
-      "lang": "fr",
-      "country": "Tunisie",
-      "themes": [
-        "environnement_climat"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:47:04 +0000"
-    },
-    {
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of EbolaThe Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Re",
-      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:45:20 GMT"
-    },
-    {
-      "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
-      "summary": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement la nouvelle année, des habitants rencontrés dans la capitale cubaine et alentour témoignent de leurs espoirs et de leurs difficultés.",
-      "link": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:40:40 +0100"
-    },
-    {
-      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "summary": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shellEurope’s largest new year fireworks display lit up London’s sky and 100,000 people gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”.The 12-minute display featured the music of the late singer Bonnie Tyler, and ended with the voic",
-      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:35:02 GMT"
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-      "summary": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
-      "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 11:19:12 +0100"
-    },
-    {
-      "title": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
-      "summary": "Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palestinien Hamas.",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:08:10 GMT"
-    },
-    {
-      "title": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
-      "summary": "Distorted basslines, deadpan vocals, juddering synths and electronic noise combine in an edgy and experimental racket born from the city’s DIY scene• Read all our culture tips for 2027From Leeds, UK\n \n Recommended if you like Cabaret Voltaire, LCD Soundsystem, Factory Floor\n \n Up next New single Messages/Be Seen due soonAs both members of Kiosk happily admit, they knew what they wanted to do some ",
-      "link": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:00:18 GMT"
-    },
-    {
-      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-      "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under TroublesThe sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom.It was tucked into the Downing Street declaration, a joint statement by the British and Irish governments that was announced to the ",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:00:15 GMT"
-    },
-    {
-      "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
-      "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke.The band announced the news on their website, writing: “For more than five decades, we shared a life of music, f",
-      "link": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:59:43 GMT"
-    },
-    {
-      "title": "Vallée de la mort de l’IA: il ne suffit pas de trouver, il faut ensuite développer, et la Suisse doit aller plus vite!",
-      "summary": "OPINION. Au WEF, au futur sommet de Genève, la Suisse qui innove joue son rôle dans le débat sur la place de l’IA dans nos sociétés; tout en conservant ses circuits de confiance, elle ferait bien d’accélérer le circuit de la maturité technologique entre recherche et marché, écrit Alois Zwinggi, président et CEO du Forum économique mondialLa Suisse est un moteur de l’innovation grâce à sa recherche",
-      "link": "https://www.letemps.ch/opinions/vallee-de-la-mort-de-l-ia-il-ne-suffit-pas-de-trouver-il-faut-ensuite-developper-et-la-suisse-doit-aller-plus-vite",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_internationale",
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:26:50 +0100"
-    },
-    {
-      "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
-      "summary": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle également à la prudence sur les routes.",
-      "link": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:25:23 +0100"
-    },
-    {
-      "title": "Cameroun: «La paix doit régner avant, pendant et après les élections», déclare Paul Biya pour 2027",
-      "summary": "Paul Biya, 94 ans, a tenu ce 31 décembre 2026 son traditionnel discours de fin d'année. Économie, droits des femmes, sécurité, révision constitutionnelle, législatives et municipales : en près de 20 minutes, Le président camerounais a fait le tour des sujets majeurs du pays. Quelques jours après la mort d'une quinzaine de militaires dans le nord du pays et les exactions répétées des sécessionniste",
-      "link": "https://www.rfi.fr/fr/afrique/20270101-cameroun-la-paix-doit-r%C3%A9gner-avant-pendant-et-apr%C3%A8s-les-%C3%A9lections-d%C3%A9clare-paul-biya-pour-2027",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:21:09 GMT"
-    },
-    {
-      "title": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
-      "summary": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 10:00:14 +0100"
-    },
-    {
-      "title": "Où voyager en 2027 ? Notre sélection de 30 destinations incontournables",
-      "summary": "EXCLUSIF - Réouvertures de musée, grands anniversaires, effervescence culturelle… Le Figaro a fait le tour du monde pour identifier les lieux où il fera bon poser ses valises en France et à l’étranger cette année.",
-      "link": "https://www.lefigaro.fr/voyages/ou-voyager-en-2027-notre-selection-de-30-destinations-incontournables-20270101",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:45:00 +0100"
-    },
-    {
-      "title": "Le Royaume-Uni réintègre le programme Erasmus+, six ans après en être sorti avec le Brexit",
-      "summary": "Le Royaume-Uni revient dans Erasmus+ ce 1er janvier 2027, six ans après en être sorti avec le Brexit. Ce programme d'échange permet de se former ou d'enseigner dans un autre pays participant, tout en bénéficiant d'un accompagnement financier. Un retour qui marque un nouveau rapprochement entre Londres et l'Union européenne.Selon le gouvernement, plus de 100 000 personnes pourraient en profiter la ",
-      "link": "https://www.rfi.fr/fr/europe/20270101-le-royaume-uni-r%C3%A9int%C3%A8gre-le-programme-erasmus-six-ans-apr%C3%A8s-en-%C3%AAtre-sorti-avec-le-brexit",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale",
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 08:32:14 GMT"
-    },
-    {
-      "title": "En Europe, onze pays aux urnes en 2027 et un coup de barre à droite ?",
-      "summary": "Les deux tiers de la population de l’Union européenne sont concernés par des élections présidentielles, législatives ou régionales en 2027. Un supercycle électoral propre à déplacer le centre de gravité politique du continent, anticipe la presse européenne.",
-      "link": "https://www.courrierinternational.com/article/politique-en-europe-onze-pays-aux-urnes-en-2027-et-un-coup-de-barre-a-droite_298953",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:13:12 +0100"
-    },
-    {
-      "title": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
-      "summary": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:10:40 +0100"
-    },
-    {
-      "title": "Donald Trump hausse les taxes sur les voitures produites au Canada et ravive la guerre commerciale",
-      "summary": "Une mesure «totalement injustifiée», fulmine le premier ministre canadien Mark Carney après le passage des taxes frappant les automobiles importées aux Etats-Unis de 25% à 35%Donald Trump a signé jeudi deux décrets, le premier pour faire passer à 35% la surtaxe douanière appliquée aux automobiles provenant du Canada, le second créant un taux minoré à 10% pour tout constructeur investissant pour pr",
-      "link": "https://www.letemps.ch/monde/ameriques/donald-trump-hausse-les-taxes-sur-les-voitures-produites-au-canada-et-ravive-la-guerre-commerciale",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale",
-        "politique_internationale",
-        "geopolitique",
-        "economie"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:09:49 +0100"
-    },
-    {
-      "title": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
-      "summary": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
-      "link": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "environnement_climat"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 09:00:02 +0100"
-    },
-    {
-      "title": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
-      "summary": "Pour certains, c’est une décision qui intervient bien trop tard, pour d’autres, elle est précipitée: depuis ce vendredi 1er janvier, l’Union européenne (UE) n’importe plus de gaz naturel liquéfié russe, dont l’Europe était extrêmement dépendante avant le début de la guerre en Ukraine. Ce premier jour de janvier marque donc l’une des dernières étapes avant le sevrage total.",
-      "link": "https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 07:40:20 GMT"
-    },
-    {
-      "title": "Could we fix the climate crisis by 2050? This is what it would take",
-      "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find outImagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the r",
-      "link": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_internationale",
-        "environnement_climat"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 07:00:13 GMT"
-    },
-    {
-      "title": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
-      "summary": "Alors que des élections sont prévues dans sept Etats membres cette année, et que les partis populistes sont hauts dans les sondages, l’Union européenne a de plus en plus de mal à prendre des décisions politiques.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 08:00:09 +0100"
-    },
-    {
-      "title": "Lors de ses vœux du Nouvel An, le président chinois Xi Jinping affiche sa confiance",
-      "summary": "À l’aube d’une année décisive pour son avenir politique, Xi Jinping affiche sa confiance. Dans ses vœux du Nouvel An, le président chinois a vanté la résistance de son économie et les prouesses technologiques du pays. Avec en ligne de mire le congrès du Parti communiste à l’automne 2027, qui devrait lui ouvrir la voie à un quatrième mandat.",
-      "link": "https://www.rfi.fr/fr/asie-pacifique/20270101-lors-de-ses-v%C5%93ux-du-nouvel-an-le-pr%C3%A9sident-chinois-xi-jinping-affiche-sa-confiance",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:56:53 GMT"
-    },
-    {
-      "title": "La Lituanie prend la présidence tournante de l'UE avec la sécurité et la défense en ligne de mire",
-      "summary": "À compter de ce vendredi 1er janvier et jusqu'au 30 juin 2027, la Lituanie prend la suite de l'Irlande à la présidence tournante du Conseil de l'Union européenne, avec pour devise : « Union in Action, Action in Union ». Un mot d'ordre qui traduit la volonté d'une Europe unie et efficace. Ce sera l'occasion aussi, pour le pays balte, de mettre au cœur des débats européens les enjeux du nord-est de ",
-      "link": "https://www.rfi.fr/fr/europe/20270101-la-lituanie-prend-la-pr%C3%A9sidence-tournante-de-l-ue-avec-la-s%C3%A9curit%C3%A9-et-la-d%C3%A9fense-en-ligne-de-mireu-centr",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:27:20 GMT"
-    },
-    {
-      "title": "North Eagles, l’horloger du Jura bernois qui veut larguer ses montres connectées sur les théâtres d’opérations militaires",
-      "summary": "La Suisse a largement abandonné le terrain de la smartwatch. Sauf North Eagles, une petite entreprise familiale de la Neuveville (BE) qui tente une percée dans l’armée. Son smartphone de poignet pourrait même intéresser les douaniers et les pompiersIl y a des enseignements dont on se passerait bien. La guerre en Ukraine, par exemple, a montré avec quelle facilité un smartphone peut devenir une arm",
-      "link": "https://www.letemps.ch/economie/innovation/north-eagles-l-horloger-du-jura-bernois-qui-veut-larguer-ses-montres-connectees-sur-les-theatres-d-operations-militaires",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 07:18:27 +0100"
-    },
-    {
-      "title": "My job at a factory in China in the 1980s was bad. But I had what many today would envy | Lijia Zhang",
-      "summary": "New technologies – from electric vehicles to solar panels – have helped China’s economy boom. The country’s workers deserve a greater share of that wealthIn 1980, the year I turned 16, my mother handed me an inheritance I had never asked for: her job at a state-owned factory in Nanjing that produced intercontinental missiles. She retired early so I could take her place.“Be grateful!” she said.Liji",
-      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/china-factory-job-1980s-electric-vehicles-solar-panels",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:00:14 GMT"
-    },
-    {
-      "title": "‘Bawling, I told my husband: I’m gonna get fired’: Sarah Greene, the Bad Sisters badass, on explosive new show Grown Ups",
-      "summary": "The star reveals how she ‘lost her mind’ while shooting Netflix’s adaptation of Marian Keyes’s story, playing a grieving widow lusting after her dead husband’s brother• See the 20 must-see TV shows of 2027• More from the 2027 culture preview‘She’s very complex. She can be very selfish. She’s maybe not the most likable of characters. She’s made some questionable choices.” Sarah Greene is smiling im",
-      "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:00:12 GMT"
-    },
-    {
-      "title": "The 52 must-see TV shows for 2027",
-      "summary": "The biggest show on Earth is back, along with more horny hockey antics, the next Normal People and a genius Charlie Brooker spoof. Plus, the return of Michaela Coel – and the last ever Line of Duty• More from the 2027 culture previewDaisy May Cooper and Selin Hizli’s hilarious thriller has been a wild ride so far, full of grief, sex, blackmail and murder. One can only assume this is the direction ",
-      "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-52-must-see-tv-shows-for-2027",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:00:11 GMT"
-    },
-    {
-      "title": "Ces rendez-vous immanquables qui vont marquer 2027",
-      "summary": "Millénaire de Guillaume le Conquérant, élections présidentielles décisives, cinquantenaire de Star Wars et « l’éclipse du siècle ». RFI a sélectionné pour vous huit rendez-vous politiques, culturels ou sportifs pour cette année 2027.",
-      "link": "https://www.rfi.fr/fr/monde/20270101-ces-rendez-vous-immanquables-qui-vont-marquer-2027",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique",
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:56:01 GMT"
-    },
-    {
-      "title": "Les fonds en déshérence, une affaire d’Etat qui a modifié la politique étrangère de la Suisse",
-      "summary": "Les dossiers confidentiels de l’année 1996, déclassifiés ce 1er janvier, montrent les dessous d’une des affaires les plus compliquées de l’après-guerre: celle des fonds en déshérence. Le Conseil fédéral a mis du temps à réagirAux yeux du Conseil fédéral, 1996 devait être une année faste, caractérisée par l’ouverture des marchés asiatiques, surtout chinois, aux entreprises suisses, et par la présid",
-      "link": "https://www.letemps.ch/suisse/les-fonds-en-desherence-une-affaire-d-etat-qui-a-modifie-la-politique-etrangere-de-la-suisse",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 06:41:45 +0100"
-    },
-    {
       "title": "En images : Eclipse, Coupes du monde, Star Wars… Ce qu’on peut attendre de réjouissant en 2027",
       "summary": "Si les perspectives ne sont pas forcément joyeuses pour l’année à venir, tout ne sera cependant pas si triste, notamment du côté de la culture et du sport",
       "link": "https://www.20minutes.fr/diaporama/diaporama-4272738-images-eclipse-coupes-monde-star-wars-peut-attendre-rejouissant-2027?at_medium=display&at_campaign=149",
@@ -763,215 +1693,6 @@
         "culture"
       ],
       "pubDate": "Fri, 01 Jan 2027 05:07:36 GMT"
-    },
-    {
-      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-      "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
-      "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT"
-    },
-    {
-      "title": "Experience: I spent new year trapped overnight in a cable car",
-      "summary": "A storm raged, people started joking about making wills – and we waited to be rescuedThe Sandia Peak aerial tramway is a pretty famous tourist destination in Albuquerque – a 2.7 mile cable car ride that takes visitors from the edge of the city to the top of the 10,000-ft mountain that rises above it. I’d lived in Albuquerque for 15 years before I took the ride for the first time. I was on my way t",
-      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:00:12 GMT"
-    },
-    {
-      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-      "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generationThe UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales.On Friday, it became illegal to sell cigarettes and other tobacco products",
-      "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:00:10 GMT"
-    },
-    {
-      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
-      "summary": "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading inIt’s that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for 2027 (with the knowledge that I might be wrong – and that trying to project months ahead is sometimes a futile exercise.) As t",
-      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT"
-    },
-    {
-      "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-      "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
-      "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "economie",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT"
-    },
-    {
-      "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
-      "summary": "À compter du 1er janvier 2027, l’Afrique du Sud et le Rwanda perdent leur accès préférentiel au marché américain dans le cadre de l’AGOA, un dispositif commercial destiné à soutenir les exportations des pays africains. Une décision de Donald Trump qui intervient dans un contexte de fortes tensions diplomatiques avec les deux pays.",
-      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 04:58:26 GMT"
-    },
-    {
-      "title": "Gucci has ‘unlimited aura’ online – so why aren’t people buying?",
-      "summary": "Gucci Morty meme was hugely popular but may reflect the brand’s shifting cultural cloutGucci finished up 2026 at the top of the news cycle – and the memes.On 15 December – two weeks before Luca de Meo, the CEO of Gucci parent company Kering, apologised for describing top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows” – an internet character called Gucci Morty w",
-      "link": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 04:47:55 GMT"
-    },
-    {
-      "title": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
-      "summary": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé qu’il n’y avait “rien d’imminent”, mais a jugé que Téhéran “se comportait mal”.",
-      "link": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:30:08 +0100"
-    },
-    {
-      "title": "Les vignerons français lèvent leur verre au “French January”",
-      "summary": "L’association professionnelle Vin & Société a décidé de lancer une initiative pour contrer le “Dry January”, qui invite à s’abstenir de boissons alcoolisées durant le premier mois de l’année. Le “French January” engage une petite guerre de communication qui cache de grands enjeux économiques, estime “The Times”.",
-      "link": "https://www.courrierinternational.com/article/vu-du-royaume-uni-les-vignerons-francais-levent-leur-verre-au-french-january_296182",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 05:08:10 +0100"
-    },
-    {
-      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-      "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 03:19:36 GMT"
-    },
-    {
-      "title": "Guerre en Ukraine : Pour ses vœux, Zelensky tacle Trump et promet la victoire face à la « poule russe »",
-      "summary": "Dans son discours pour le Nouvel An, Volodymyr Zelensky a assuré que l’Ukraine « l’emportera » face à la Russie de Vladimir Poutine",
-      "link": "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 01:52:57 GMT"
-    },
-    {
-      "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
-      "summary": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
-      "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-      "source": "Le Monde",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale",
-        "ia_tech"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 02:32:27 +0100"
-    },
-    {
-      "title": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
-      "summary": "Le hacker « 0xRuby » a revendiqué jeudi soir une cyberattaque contre le site de la ville de Bourges, où il s’est directement adressé au ministre de l’Intérieur Laurent Nuñez",
-      "link": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 00:50:28 GMT"
-    },
-    {
-      "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
-      "summary": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de la Direction du renseignement militaire ukrainien (HUR), auraient prêté main-forte aux Forces de soutien rapide (FSR), les paramilitaires soudanais en guerre contre l'armée",
-      "link": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 00:22:40 GMT"
-    },
-    {
-      "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-      "summary": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis de conduire.",
-      "link": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 23:53:06 GMT"
-    },
-    {
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.Canadian core ​automobile pa",
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 23:20:27 GMT"
-    },
-    {
-      "title": "Mujeres contra Trump: quiénes son las nueve demócratas que lideran la marea azul",
-      "summary": "La ola demócrata que barrió Estados Unidos en las elecciones de midterm y que supuso un serio varapalo al presidente tiene nombre femenino. Las conocemos, una a una.&nbsp;Leer",
-      "link": "https://www.elmundo.es/yodona/actualidad/2027/01/01/6b322e29e4d4d8e4588b457d.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Fri, 01 Jan 2027 00:02:34 +0100"
     },
     {
       "title": "Trump names Lee Zeldin acting United Nations ambassador",
@@ -997,58 +1718,7 @@
         "environnement_climat",
         "ia_tech"
       ],
-      "pubDate": "Thu, 31 Dec 2026 16:29:59 -0500"
-    },
-    {
-      "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
-      "summary": "Le Front pour la refondation de la nation (FRN) et le gouvernement de la République démocratique du Congo ont annoncé ce jeudi 31 décembre, dans un communiqué, un accord pour un cessez-le-feu d'une durée d'un mois « renouvelable par accord des parties ». Selon le communiqué, la « pause humanitaire » est entrée en vigueur à 22h (heure locale, 21h TU).",
-      "link": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
-      "source": "RFI",
-      "lang": "fr",
-      "country": "France/Afrique",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 21:25:01 GMT"
-    },
-    {
-      "title": "Photomaton vivant, haie de drapeaux et Swatch exclusive: à La Chaux-de-Fonds, l'artiste Tobias Gutmann a puisé la sève d’une ville de caractère",
-      "summary": "Des 36 oriflammes qui accueillent les visiteurs, inspirés du «style sapin», à une montre aux couleurs de la Capitale culturelle dévoilée ce 2 janvier, le Zurichois est parti à la rencontre de la cité horlogère et de ses habitants – pour des œuvres qui célèbrent la beauté de l’instantDepuis novembre, un sapin flotte devant la Salle de musique de La&nbsp;Chaux-de-Fonds. Pas de guirlandes mais des br",
-      "link": "https://www.letemps.ch/culture/photomaton-vivant-haie-de-drapeaux-et-swatch-exclusive-a-la-chaux-de-fonds-l-artiste-tobias-gutmann-a-puise-la-seve-d-une-ville-de-caractere",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 21:23:01 +0100"
-    },
-    {
-      "title": "Vœux d’Emmanuel Macron : Que faut-il retenir de la dernière allocution du président ?",
-      "summary": "Jeudi soir, le chef de l'Etat a défendu le bilan de ses dix années à l’Elysée et appelé les Français à l’unité à l’approche de l’élection présidentielle de 2027",
-      "link": "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 20:14:55 GMT"
-    },
-    {
-      "title": "Dans ses derniers vœux, Emmanuel Macron défend son bilan et pave la voie à un avenir politique",
-      "summary": "Le président français a consacré une dizaine de minutes à dresser le bilan de ses deux mandats, tout en laissant planer l’hypothèse, en creux, d’un retour à l’Élysée en 2032. À 49 ans, il affirme sa «fidélité» à la FranceAttention, ce ne sont pas des adieux. Comme le veut la tradition et pour la dixième fois consécutive, Emmanuel Macron a prononcé ce jeudi son discours de vœux aux Français. Au sei",
-      "link": "https://www.letemps.ch/monde/france/dans-ses-derniers-voeux-emmanuel-macron-defend-son-bilan-et-pave-la-voie-a-un-avenir-politique",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale",
-        "geopolitique",
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 21:13:48 +0100"
+      "pubDate": "Thu, 31 Dec 2026 16:29:00 -0500"
     },
     {
       "title": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
@@ -1063,54 +1733,6 @@
       "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000"
     },
     {
-      "title": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
-      "summary": "El partido que Sánchez dejó descabezado con su dimisión acudirá a la ronda de contactos para la investidura de Feijóo por \"respeto institucional\"&nbsp;Leer",
-      "link": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 19:06:37 +0100"
-    },
-    {
-      "title": "Bodhana Sivanandan, la niña prodigio del ajedrez que se ha convertido en una cuestión de Estado en Reino Unido",
-      "summary": "A los 11 años, Sivanandan lidera la selección inglesa y cuenta con el apoyo del Gobierno británico para alcanzar su sueño: ser campeona del mundo.&nbsp;Leer",
-      "link": "https://www.elmundo.es/deportes/2026/12/31/6b355de4fc6c839f0a8b45aa.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 19:03:21 +0100"
-    },
-    {
-      "title": "Sécurité, énergie, Europe: revivez l’année écoulée sous l’œil des chroniqueurs du «Temps»",
-      "summary": "OPINION. Ils prennent régulièrement rendez-vous dans les pages Débat du «Temps» et sur notre site web pour y livrer leur regard sur l’actualité. De l’accord sur le Mercosur à la présidentielle française en passant par le Palais fédéral, florilège des textes élaborés par les chroniqueurs du «Temps»Des voix en désaccord sur nos relations avec l’Union européenne\n\n\n\n  \n      \n          \n  \n  \n  \n  \n  ",
-      "link": "https://www.letemps.ch/opinions/securite-energie-europe-revivez-l-annee-ecoulee-sous-l-oeil-des-chroniqueurs-du-temps",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_internationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 19:00:57 +0100"
-    },
-    {
-      "title": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
-      "summary": "Un gran volumen de datos de los propios agentes muestra que utilizaron chatbots en prácticamente todas las fases de una operación que afectó a más de 1.400 víctimas y que, según el FBI, robó 400 millones de dólares&nbsp;Leer",
-      "link": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 18:57:06 +0100"
-    },
-    {
       "title": "Rétro 2026/ Mohamed Benchaaboun. Les nouvelles frontières de Maroc Telecom",
       "summary": "Deux opérations de croissance externe coup sur coup. L’une au Bénin, l’autre au Maroc, dans la cybersécurité. Mohamed Benchaaboun aura réservé aux derniers jours de décembre deux des annonces les plus significatives de sa première année civile complète aux commandes de Maroc Telecom.\nThe post Rétro 2026/ Mohamed Benchaaboun. Les nouvelles frontières de Maroc Telecom appeared first on LesEco.ma.",
       "link": "https://leseco.ma/maroc/retro-2026-mohamed-benchaaboun-les-nouvelles-frontieres-de-maroc-telecom.html",
@@ -1121,130 +1743,6 @@
         "economie"
       ],
       "pubDate": "Thu, 31 Dec 2026 17:33:09 +0000"
-    },
-    {
-      "title": "Otro Mundial femenino... ¿con Rubiales de presidente?",
-      "summary": "La selección de Sonia Bermúdez aspira a revalidar en Brasil el título conquistado en Australia en 2023, empañado por el famoso \"piquito\" del entonces máximo dirigente de la RFEF&nbsp;Leer",
-      "link": "https://www.elmundo.es/deportes/futbol/futbol-femenino/2026/12/31/6b2aac0621efa03c478b45c8.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 18:21:39 +0100"
-    },
-    {
-      "title": "Un mundo llevado 'al límite' empieza a contar cada dólar invertido en IA",
-      "summary": "Hasta el dinero conoce límites. 2027 será el año de empezar a recuperar lo sembrado. El auge de los populismos y las tensiones de deuda serán parte de este fin de ciclo&nbsp;Leer",
-      "link": "https://www.elmundo.es/economia/macroeconomia/2026/12/31/6b2bf4e8e85eced1358b456e.html",
-      "source": "El Mundo",
-      "lang": "es",
-      "country": "Espagne",
-      "themes": [
-        "ia_tech"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 18:10:17 +0100"
-    },
-    {
-      "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
-      "summary": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle prépare notamment une résolution pour empêcher le président d’attaquer de nouveau Cuba, et mettre fin à la guerre en Iran.",
-      "link": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale",
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 17:30:13 +0100"
-    },
-    {
-      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-      "summary": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progressEvery hobby community seems to have that one app that everyone is on: for runners, it’s Strava, for film buffs, Letterboxd, and for readers, it has historically been Goodreads. At this time of year, users flock to the app to set their reading goals for the c",
-      "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 16:15:00 GMT"
-    },
-    {
-      "title": "Farid Mezouar: “Le MASI aurait dû finir l’année au moins  à l’équilibre”",
-      "summary": "L’exercice 2026 a mis un terme à trois années de hausse ininterrompue à la Bourse de Casablanca où le MASI a cédé près de 14%.\nThe post Farid Mezouar: “Le MASI aurait dû finir l’année au moins  à l’équilibre” appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/farid-mezouar-le-masi-aurait-du-finir-lannee-au-moins-a-lequilibre.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 16:06:53 +0000"
-    },
-    {
-      "title": "Après dix ans, l’héritage inachevé du macronisme, cette aventure novatrice",
-      "summary": "En 2017, Emmanuel Macron promettait une offre politique innovante: dépasser le clivage gauche-droite, ouvrir la politique à la société civile… Dix ans, une génération d’élus révélés et un renouveau du spectre politique plus tard, le bilan de cette aventure est contrastéLe 16&nbsp;novembre dernier, Emmanuel Macron était bien le seul à fêter les dix&nbsp;ans de sa première déclaration de candidature",
-      "link": "https://www.letemps.ch/monde/france/apres-dix-ans-l-heritage-inacheve-du-macronisme-cette-aventure-novatrice",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale",
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 17:06:07 +0100"
-    },
-    {
-      "title": "La ministre Anand a discuté des frappes américaines contre Cuba avec Marco Rubio",
-      "summary": "Le Canada souhaite que la diplomatie soit privilégiée et que toute nouvelle action militaire soit évitée.",
-      "link": "https://www.ledevoir.com/politique/canada/1035740/ministre-anand-discute-frappes-americaines-contre-cuba-marco-rubio",
-      "source": "Le Devoir",
-      "lang": "fr",
-      "country": "Canada",
-      "themes": [
-        "politique_nationale",
-        "politique_internationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 11:04:57 -0500"
-    },
-    {
-      "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
-      "summary": "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need fundingFive-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge the bullets, bombs and missiles. Displaced again and again, and with food available only intermittently, she ",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 16:00:01 GMT"
-    },
-    {
-      "title": "Rétro 2026/ Naziha Belkeziz. La proximité comme marque de fabrique",
-      "summary": "Deux ans après avoir pris les commandes de la Banque Centrale Populaire, Naziha Belkeziz imprime progressivement sa marque à l’institution.\nThe post Rétro 2026/ Naziha Belkeziz. La proximité comme marque de fabrique appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/maroc/naziha-belkeziz-la-mise-en-oeuvre-de-la-charte-de-linvestissement-des-tpme-gagne-a-etre-portee-au-plus-pres-des-territoires-et-des-entrepreneurs.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:47:41 +0000"
-    },
-    {
-      "title": "La Lituanie prend les rênes de l’UE pour six mois, mais “elle n’a que quelques semaines pour agir”",
-      "summary": "La dernière présidence lituanienne du Conseil de l’Union européenne, en 2013, avait coïncidé avec le gel de l’accord d’association Ukraine-UE, point de départ de la révolution de Maïdan et des tensions avec la Russie. Treize ans plus tard, l’appui à Kiev figure en tête des priorités de Vilnius, au milieu d’un calendrier aussi périlleux que surchargé.",
-      "link": "https://www.courrierinternational.com/article/defi-la-lituanie-prend-les-renes-de-l-ue-pour-six-mois-mais-elle-n-a-que-quelques-semaines-pour-agir_299082",
-      "source": "Courrier International",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 16:40:11 +0100"
     },
     {
       "title": "Iran’s foreign minister says country is primed for more war in 2027",
@@ -1259,140 +1757,6 @@
       "pubDate": "Thu, 31 Dec 2026 15:30:00 +0000"
     },
     {
-      "title": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
-      "summary": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
-      "link": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231",
-      "source": "Le Figaro",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 16:22:45 +0100"
-    },
-    {
-      "title": "Blé tendre: les semences comme levier de compétitivité",
-      "summary": "Le blé tendre est essentiel à l’alimentation des Marocains et aux équilibres du marché céréalier. Pour limiter les effets des mauvaises campagnes, le pays doit disposer de semences adaptées à ses conditions de culture.\nThe post Blé tendre: les semences comme levier de compétitivité appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/ble-tendre-les-semences-comme-levier-de-competitivite.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:19:27 +0000"
-    },
-    {
-      "title": "Infrastructures: l’entretien absorbe plus de 45% du budget routier",
-      "summary": "Chaque année, trois milliards de dirhams sont consacrés à l’entretien et à la réhabilitation de 2.000 km de routes au Maroc.\nThe post Infrastructures: l’entretien absorbe plus de 45% du budget routier appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/business/infrastructures-lentretien-absorbe-plus-de-45-du-budget-routier.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:13:26 +0000"
-    },
-    {
-      "title": "Rétro 2026/ Moncef Belkhayat. L’ambition du changement d’échelle",
-      "summary": "Six introductions en Bourse à l’horizon 2030. Il fallait oser afficher une telle ambition dès les premiers jours de l’année. Moncef Belkhayat l’a fait.\nThe post Rétro 2026/ Moncef Belkhayat. L’ambition du changement d’échelle appeared first on LesEco.ma.",
-      "link": "https://leseco.ma/maroc/retro-2026-moncef-belkhayat-lambition-du-changement-dechelle.html",
-      "source": "Les Inspirations Éco",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:09:46 +0000"
-    },
-    {
-      "title": "La France mobilise 93 000 policiers pour un réveillon de la Saint-Sylvestre sous haute sécurité",
-      "summary": "Le ministre de l’Intérieur Laurent Nuñez a annoncé un dispositif «très réactif» après un automne de contestation sociale. Plus de 9000 mortiers d’artifice ont été saisis lors de contrôles préventifs depuis NoëlUn dispositif de sécurité «très renforcé» de «93&nbsp;000» policiers et gendarmes sera déployé jeudi soir en France pour le réveillon de la Saint-Sylvestre, a annoncé le gouvernement. Le min",
-      "link": "https://www.letemps.ch/monde/france/la-france-mobilise-93-000-policiers-pour-un-reveillon-de-la-saint-sylvestre-sous-haute-securite",
-      "source": "Le Temps",
-      "lang": "fr",
-      "country": "Suisse",
-      "themes": [
-        "politique_nationale"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:44:22 +0100"
-    },
-    {
-      "title": "Guerre en Ukraine: Alexeï Sakhnine, le très contesté opposant russe adoubé par LFI",
-      "summary": "Pour démontrer son absence de complaisance avec Vladimir Poutine, La France insoumise met en avant Alexeï Sakhnine, opposant russe réfugié en France, qu’elle aide matériellement. Mais ses positions sur l’Ukraine, jugées proches de celles du Kremlin, lui valent la défiance de militants de gauche russes et ukrainiens.",
-      "link": "https://www.mediapart.fr/journal/international/311226/guerre-en-ukraine-alexei-sakhnine-le-tres-conteste-opposant-russe-adoube-par-lfi",
-      "source": "Mediapart",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 15:36:38 +0100"
-    },
-    {
-      "title": "Budget 2027 : Double peine pour les chômeurs, qui seront davantage taxés sur leurs indemnités de licenciement",
-      "summary": "Dans le budget 2027, une mesure prévoit de baisser le plafond d’exonération des indemnités de licenciement déjà taxables, et de rendre imposables les indemnités perçues dans le cadre d’un plan social",
-      "link": "https://www.20minutes.fr/economie/4272880-20261231-budget-2027-double-peine-chomeurs-davantage-taxes-indemnites-licenciement?at_medium=display&at_campaign=149",
-      "source": "20 Minutes",
-      "lang": "fr",
-      "country": "France",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 14:25:32 GMT"
-    },
-    {
-      "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-      "summary": "Trump will now negotiate with the Cuban government under the barrel of a gun, the way he did with Venezuela’s after the seizure of MaduroDonald Trump has now attacked another country – Cuba. Yet none of his strained justifications – Cuba’s supposed military threat, the Cuban government’s repression, Trump’s quest for a “free Cuba” or an updated version of the Monroe doctrine – justify this crimina",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "politique_internationale",
-        "geopolitique"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 14:00:53 GMT"
-    },
-    {
-      "title": "HCP: Une croissance économique de 4,3% au T3-2026",
-      "summary": "L’arrêté des comptes nationaux du troisième trimestre (T3) 2026 fait ressortir une croissance de l’économie nationale de 4,3% au lieu de 4,2% durant le même trimestre de l’année précédente, selon le Haut-Commissariat au Plan (HCP). « Cette évolution recouvre des dynamiques sectorielles contrastées. Les activités non agricoles ont enregistré un ralentissement de leur croissance, passant de [&#8230;",
-      "link": "https://aujourdhui.ma/economie/hcp-une-croissance-economique-de-43-au-t3-2026",
-      "source": "Aujourd'hui le Maroc",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "economie"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 12:52:10 +0000"
-    },
-    {
-      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscapeThe snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, t",
-      "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "geopolitique",
-        "ia_tech"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 12:00:50 GMT"
-    },
-    {
-      "title": "Coco Makmak – Big Time de retour à Casablanca et Rabat",
-      "summary": "HUMOUR  Après deux représentations à guichets fermés en 2025, Coco Makmak signe son retour avec Big Time, un one-woman-show de 1h15 mêlant humour incisif, franc-parler et regard décalé sur les contradictions culturelles. Tabous familiaux, mariages mixtes et chocs des cultures : l’humoriste aborde sans détour les sujets qui dérangent, bouscule les idées reçues et transforme [&#8230;]",
-      "link": "https://aujourdhui.ma/lifestyle/coco-makmak-big-time-de-retour-a-casablanca-et-rabat",
-      "source": "Aujourd'hui le Maroc",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 11:27:54 +0000"
-    },
-    {
       "title": "Guerre en Ukraine : Kiev accuse la Russie de rompre la trêve avec plus de 3.000 attaques de drones",
       "summary": "Revivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce jeudi 31 décembre 2026",
       "link": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an?at_medium=display&at_campaign=149",
@@ -1403,19 +1767,6 @@
         "geopolitique"
       ],
       "pubDate": "Thu, 31 Dec 2026 06:08:45 GMT"
-    },
-    {
-      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-      "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play outAs a science-fiction writer with a background in tech, I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic. The key to figuring out which is which is understanding human desire.You cannot overestimate how insat",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-      "source": "The Guardian",
-      "lang": "en",
-      "country": "Royaume-Uni",
-      "themes": [
-        "ia_tech",
-        "culture"
-      ],
-      "pubDate": "Thu, 31 Dec 2026 06:00:42 GMT"
     },
     {
       "title": "Les changements climatiques, ça se passe maintenant",
@@ -1440,18 +1791,6 @@
         "ia_tech"
       ],
       "pubDate": "Thu, 31 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-      "summary": "The North Korean leader spoke warmly of his personal relationship with President Donald Trump but sharply criticized U.S. policy toward his country.",
-      "link": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
-      "source": "The Washington Post",
-      "lang": "en",
-      "country": "États-Unis",
-      "themes": [
-        "geopolitique"
-      ],
-      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000"
     },
     {
       "title": "Trump-la-mort ou les trumperies du Trump-l’œil (5/6)",
@@ -1648,18 +1987,6 @@
         "economie"
       ],
       "pubDate": "Sun, 20 Dec 2026 13:44:57 +0000"
-    },
-    {
-      "title": "Yasmine Aboudrar : Une stratège aux commandes de Casablanca Finance City",
-      "summary": "À 44 ans, Yasmine Aboudrar prend les rênes de Casablanca Finance City (CFC), succédant à Saïd Ibrahimi, qui a dirigé l’institution depuis sa création. Nommée par le Roi Mohammed VI le 14 décembre 2026, cette native de Rabat apporte à la place financière casablancaise un profil alliant formation d’excellence, expérience internationale et solide culture bancaire. [&#8230;]",
-      "link": "https://lecanardlibere.ma/lentretien-a-peine-fictif/yasmine-aboudrar-une-stratege-aux-commandes-de-casablanca-finance-city/",
-      "source": "Le Canard Libéré",
-      "lang": "fr",
-      "country": "Maroc",
-      "themes": [
-        "culture"
-      ],
-      "pubDate": "Sun, 20 Dec 2026 13:42:40 +0000"
     },
     {
       "title": "The War Room newsletter: Songs of war",
@@ -1942,28 +2269,65 @@
       "pubDate": "Thu, 27 Feb 2020 08:27:18 +0200"
     },
     {
-      "title": "«J’avais l’impression d’être mieux comprise par cette machine» : une Québécoise a obtenu un diagnostic rapide de cancer grâce à ChatGPT",
-      "summary": "Une mère de famille a obtenu rapidement un diagnostic de cancer de l’ovaire grâce à l’intelligence artificielle, à sa grande surprise.",
-      "link": "https://www.journaldemontreal.com/2026/12/31/javais-limpression-detre-mieux-comprise-par-cette-machine--une-quebecoise-a-obtenu-un-diagnostic-rapide-de-cancer-grace-a-chatgpt",
+      "title": "L'armée américaine confirme avoir utilisé sa plus puissante bombe conventionnelle en Iran",
+      "summary": "Plusieurs explosions ont été entendues tôt samedi matin à Téhéran et dans plusieurs autres villes d'Iran.",
+      "link": "https://www.journaldemontreal.com/2027/01/01/explosions-a-teheran-et-dans-plusieurs-autres-villes-diran",
       "source": "Journal de Montréal",
       "lang": "fr",
       "country": "Canada",
       "themes": [
-        "ia_tech"
+        "geopolitique"
       ],
-      "pubDate": "Thu, 31 Dec 2026 00:00:00 EST"
+      "pubDate": "Fri, 01 Jan 2027 18:08:10 EST"
     },
     {
-      "title": "QUIZ | Êtes-vous un fin connaisseur en culture?",
-      "summary": "Amusez-vous!",
-      "link": "https://www.journaldemontreal.com/2026/12/26/quiz--etes-vous-un-fin-connaisseur-en-culture",
+      "title": "Turbulence, confrontation et dégraissage : voici ce que nous réserve la politique québécoise en 2027",
+      "summary": "Après une année 2026 marquée par le passage de trois premiers ministres différents, les Québécois devront encore s’attendre à des mois turbulents.",
+      "link": "https://www.journaldemontreal.com/2026/12/31/turbulence-confrontation-et-degraissage--voici-ce-que-nous-reserve-la-politique-quebecoise-en-2027",
       "source": "Journal de Montréal",
       "lang": "fr",
       "country": "Canada",
       "themes": [
-        "culture"
+        "politique_nationale"
       ],
-      "pubDate": "Fri, 01 Jan 2027 01:00:00 EST"
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 EST"
+    },
+    {
+      "title": "Guerre commerciale: est-ce la fin des négociations «de gouvernement à gouvernement»?",
+      "summary": "Le rehaussement des tarifs sur le secteur automobile marque un tournant dans la guerre commerciale, selon l'ancienne ambassadrice Louise Blais.",
+      "link": "https://www.journaldemontreal.com/2027/01/01/guerre-commerciale-est-ce-la-fin-des-negociations-de-gouvernement-a-gouvernement",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_nationale",
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 14:59:12 EST"
+    },
+    {
+      "title": "Collision mortelle sur la route 116 à Warwick au petit matin du jour de l’An: l’alcool pourrait être en cause",
+      "summary": "Un homme dans la trentaine meurt dans une collision à Warwick. L'autre conducteur arrêté pour conduite avec facultés affaiblies.",
+      "link": "https://www.journaldemontreal.com/2027/01/01/collision-mortelle-sur-la-route-116-a-warwick-au-petit-matin-du-jour-de-lan-lalcool-pourrait-etre-en-cause",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "geopolitique"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 09:32:26 EST"
+    },
+    {
+      "title": "«Aucun siège»: Christine Fréchette fait une apparition dans une publicité de St-Hubert",
+      "summary": "L’ex-première ministre Christine Fréchette est en vedette dans une publicité de fin d’année des restaurants St-Hubert.",
+      "link": "https://www.journaldemontreal.com/2027/01/01/aucun-siege-christine-frechette-fait-une-apparition-dans-une-publicite-de-st-hubert",
+      "source": "Journal de Montréal",
+      "lang": "fr",
+      "country": "Canada",
+      "themes": [
+        "politique_nationale"
+      ],
+      "pubDate": "Fri, 01 Jan 2027 08:23:02 EST"
     }
   ]
 }
